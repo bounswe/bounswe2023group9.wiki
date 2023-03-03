@@ -1,5 +1,4 @@
-## Personal Information
-I am a junior Computer Engineering student at Boğaziçi University.
+I am Ahmed Bera Pay, a junior Computer Engineering student at Boğaziçi University.
 ## Skills and Interests
 <details open><summary>Programming Languages and Frameworks</summary>
 
