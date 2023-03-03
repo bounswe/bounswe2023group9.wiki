@@ -3,18 +3,22 @@ I am a junior computer engineering student at Boğaziçi University. I am intere
 
 ## Skills and Interests
 <details open><summary>Skills</summary>
+
 * Robotics (Arduino - Raspberry Pi)
 * Game Development
 * Android Development
 * Low Level Programming
 * Shell Programming
+
 </details>
 
 <details open><summary>Interests</summary>
+
 * Skateboarding
 * Dancing
 * Mountaineering
 * History
+
 </details>
 
 ## Programming Languages and Frameworks
