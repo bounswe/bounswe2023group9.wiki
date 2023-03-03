@@ -3,5 +3,5 @@
 <details open><summary>Group Members</summary>
 
 
-* [Hakan Emre Aktas](https://github.com/hakanaktas0/trial/wiki/Hakan-Emre-Aktas)
+* [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas)
 </details>
