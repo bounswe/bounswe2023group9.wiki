@@ -1,10 +1,5 @@
 ##  Personal Information
 Hi! I am Ali Mert, a junior Computer Engineering student who is pursuing a double major with Physics. In my free time, I stress over my future and think I will never really amount to anything.
-## Interests
-
-* Computational Astrophysics
-* Russian Literature
-* Cinema
 
 </details>
 
