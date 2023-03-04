@@ -1,4 +1,4 @@
-## Who We Are
+
 We are a team working on a cooperative, structured, and incremental science platform  in the computer engineering department at Boğaziçi University.
 
 ## Team Members
