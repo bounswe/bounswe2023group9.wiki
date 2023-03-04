@@ -13,3 +13,10 @@ I found it fantastic to run a game on a microcontroller which costs only a few d
 Mehmet Süzer
 
 ***
+## [lux](https://github.com/lux-org/lux)
+Data visualization is one of the necessary jobs of the data science and artificial intelligence project(all projects which requires handling data). It could be used for presentation and also choosing of how to handle data. Lux is an interactive tool which create graphs, charts and other different visualization methods of the given data and attributes for both visualization and exploration. Compare to classical visualization approach, it can create multiple interactive charts with just few lines of codes and give us to choose better representation of data without thinking and trying all types of visualization. Along with the ease of use , it also enables exportation of graph both static HTML or programmatically access in Jupyter Notebook. Most interesting part about this framework for me is in addition to traditional visualization tools it supports geographically visualization for some type of data. 
+
+[Here is short introduction](https://www.youtube.com/watch?v=qmnYP-LmbNU&ab_channel=DorisLee)
+
+Ahmet Abdullah Susuz
+***
