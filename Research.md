@@ -20,3 +20,16 @@ Data visualization is one of the necessary jobs of the data science and artifici
 
 Ahmet Abdullah Susuz
 ***
+
+## [lightning](https://github.com/Lightning-AI/lightning)
+
+lightning(or pytorch-lightning) is an open-source project created to make development of machine learning models easier. It has many features to ease the process of realizing models. It handles some usually unneeded parts of PyTorch so that users can focus on what matters to them. It also provides surprisingly easy use of distributed environments which is crucial when the model to be trained is large. It is built on top of PyTorch and doesn't include much abstractions on top of it so anyone who knows how to use PyTorch can use it with ease.
+
+The project is open-source so everyone can contribute by opening issues and pull requests. The project is maintained not by a corporation, but by a group of professionals and public contributors which I find great. It is one of the reasons why I picked this repository. Another reason is the way it is documented, It has a nice [getting started](https://pytorch-lightning.readthedocs.io/en/stable/starter/introduction.html) page, an easy [installation](https://pytorch-lightning.readthedocs.io/en/stable/starter/installation.html), an understandable API reference(which is hard to find nowadays), and even a roadmap that starts from [basic](https://pytorch-lightning.readthedocs.io/en/stable/levels/core_skills.html) to [expert](https://pytorch-lightning.readthedocs.io/en/stable/levels/expert.html). It also includes many tutorials not just about the project but also about general machine learning practices. They also have [contribution guidelines](https://pytorch-lightning.readthedocs.io/en/stable/generated/CONTRIBUTING.html) to keep the project consistent(project has some core principles). Entire documentation is built using GitHub Pages. The discussions page is very active and issues get fixes reasonably fast.
+
+I often use this framework when I need to test something fast because it really quickens the process. I also learned a lot from its documentation which as I stated is very comprehensive. It also has TensorBoard support which I think is an important feature that PyTorch lacks.
+
+Hakan Emre Aktas
+***
+
+
