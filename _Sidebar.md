@@ -7,6 +7,7 @@
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay)
 * [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-%C5%9E%C3%BCkr%C3%BC-Uyduran)
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-Süzer)
+* [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz)
 
 </details>
 
