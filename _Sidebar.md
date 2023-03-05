@@ -9,6 +9,7 @@
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-Süzer)
 * [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz)
 * [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Ali-Mert-Geben)
+* [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/Oğuz-Pançuk)
 
 </details>
 
