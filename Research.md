@@ -32,4 +32,13 @@ I often use this framework when I need to test something fast because it really 
 Hakan Emre Aktas
 ***
 
+## [pytesseract](https://github.com/madmaze/pytesseract)
+
+Tesseract is an optical character recognition (OCR) engine that is widely used to convert scanned images of text into machine-readable text. Tesseract is capable of recognizing text in more than 100 languages, and it uses advanced algorithms to analyze the shapes and patterns of text characters in order to accurately convert them into digital text. It is often used in applications such as document digitization, text recognition in images, and automated data entry.
+
+Pytesseract is a Python wrapper for Tesseract, the open-source optical character recognition (OCR) engine. It provides an easy-to-use interface for developers to integrate Tesseract into their Python projects. With pytesseract, developers can extract text from images or scanned documents and use it in their Python applications. It supports more than 100 languages and can be used to recognize text in various formats, including JPEG, PNG, GIF, BMP, TIFF, and PDF. Pytesseract also offers various configuration options to fine-tune the OCR process and improve the accuracy of text recognition.
+
+Oğuz Pançuk
+***
+
 
