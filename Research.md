@@ -89,3 +89,16 @@ Work flow is not apperant since the issues are not used at all. Contributors use
 
 Zülal Molla
 ***
+## [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
+Oh My Zsh is a free and open-source framework that provides a suite of plugins and themes for configuring and personalizing the Zsh shell. These plugins offer advanced functionality, such as syntax highlighting and git integration, while the themes enable users to customize the look and feel of their terminal.
+
+* The README page is well-designed and easy to read. It provides a clear and concise explanation of how to install and use the product, including how to uninstall it, which is a valuable addition. Also, it includes a FAQ section and a section addressing common issues, which is helpful for troubleshooting. 
+
+* Wiki page is automatically published from another repository which sounds cool. There are 23 well-designed pages and each has a self-explanatory name!
+
+* The project has around 4.5k (216 open) issues. However, only one milestone has been created for the project and it was completed over 10 years ago.
+
+* The issues are categorized using 36 labels but colors of labels are not distinct enough, and sub-labels share the same colors which might lead to confusion.
+
+Leyla Yayladere
+***
