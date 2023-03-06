@@ -45,12 +45,16 @@ Oğuz Pançuk
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Since we are supposed to implement a graph ADT in our project, examining an API currently used to satisfy similar software requirements may provide a better understanding.      
 <u>**Overview**</u> <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The Graph API is named after the idea of a "social graph" — a representation of the information on Facebook. It's composed of nodes, edges, and fields. Typically you use nodes to get data about a specific object, use edges to get collections of objects on a single object, and use fields to get data about a single object or each object in a collection. <br />
-<u>**What I like...**</u>  <br />
+<u>**What I liked...**</u>  <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Pagination](https://developers.facebook.com/docs/graph-api/results) becomes inevitable when single response contains many objects. Meta suggests a very lightweight, pointer-like method. <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Batch requests](https://developers.facebook.com/docs/graph-api/batch-requests) <br />
-<u>**What I don't like...**</u>  <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Batch requests](https://developers.facebook.com/docs/graph-api/batch-requests) allows multiple API calls within a single HTTP request. If it takes too long to complete all the requests within the batch, the result is a partially-completed batch where successful requests responded by status code 200 and unsuccessful ones by null. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Nested request](https://developers.facebook.com/docs/graph-api/guides/field-expansion#nested-requests) is provided via the field expansion feature of the Graph API which allows programmer to nest multiple graph queries into a single call. This gives space to create sophisticated queries to execute various algorithms for information retrival. <br />
+<u>**What I didn't like...**</u>  <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Field aliases](https://developers.facebook.com/docs/graph-api/guides/field-expansion#field-aliases) let programmer change the name of the field to be retrieved. Although this provides using fields already present in the application logic, great attention must be paid using because it's stated that many endpoints do not support aliasing (Programmer pays the burden finding out which are those by trail and error, documentation doesn't involve a list). An example query which results in an error is given below. <br />
+`$ curl -i -X GET "https://graph.facebook.com/me?fields=id,name.as(my_name)"`
+<br />
 <u>**Conclusion**</u>  <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Graph API docs are very well prepared and lets you immediately dive in by providing special [explorer tool](https://developers.facebook.com/tools/explorer). We can also notice that an immense number of properties arise from graphs which are just simple connections of nodes and makes us remember: Simple is the best!  
 
 <p align="right">Arda Arslan</p>
 
