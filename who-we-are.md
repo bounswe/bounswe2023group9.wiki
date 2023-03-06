@@ -8,7 +8,7 @@ We are a team working on a cooperative, structured, and incremental science plat
 * [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan)
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla)
-* [Leyla Yayladere](http://www.github.com/)
+* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 * [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/Ömer-Şükrü-Uyduran)
 * [Rafet Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/O%C4%9Fuz-Pan%C3%A7uk)
 * [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz)
