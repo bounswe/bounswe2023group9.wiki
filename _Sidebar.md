@@ -12,6 +12,7 @@
 * [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/Oğuz-Pançuk)
 * [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Zülal-Molla)
+* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
 </details>
 
