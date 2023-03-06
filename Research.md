@@ -40,5 +40,21 @@ Pytesseract is a Python wrapper for Tesseract, the open-source optical character
 
 Oğuz Pançuk
 ***
+## [Graph API by Meta](https://developers.facebook.com/docs/graph-api/)
+<u>**Motivation**</u> <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Since we are supposed to implement a graph ADT in our project, examining an API currently used to satisfy similar software requirements may provide a better understanding.      
+<u>**Overview**</u> <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The Graph API is named after the idea of a "social graph" — a representation of the information on Facebook. It's composed of nodes, edges, and fields. Typically you use nodes to get data about a specific object, use edges to get collections of objects on a single object, and use fields to get data about a single object or each object in a collection. <br />
+<u>**What I like...**</u>  <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Pagination](https://developers.facebook.com/docs/graph-api/results) becomes inevitable when single response contains many objects. Meta suggests a very lightweight, pointer-like method. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -[Batch requests](https://developers.facebook.com/docs/graph-api/batch-requests) <br />
+<u>**What I don't like...**</u>  <br />
+<u>**Conclusion**</u>  <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<p align="right">Arda Arslan</p>
+
+***
+
 
 
