@@ -69,3 +69,13 @@ Ahmed Bera PAY
 
 ***
 
+## [Fast-F1](https://github.com/theOehrly/Fast-F1)
+Formula One is a high-speed, high-tech motorsport that requires teams to make quick and accurate decisions about things like tyre selection and car setup. In order to make such decisions, teams rely on vast amount of data about car performance, including engine power, tire wear, fuel consumption that they can collect thanks to the advent of new technologies. Fast-F1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry. Data is available after sessions, information and data from older seasons are also present. The ReadMe file in this repository provides clear and concise instructions on how to utilize and plot the data using just a few lines of code. The guide is written in simple terms, making it easy for even those with limited experience to understand and follow along. 
+
+Although we may not have access to the same level of detailed information as the teams and their engineers, Fast-F1 provides an accessible way for outsiders to comprehend the sport. Using the available data, I can manipulate, compare, and analyze things like different drivers' speed and lap times, aided by the visualizations tools offered by Fast-F1. Through this process, I gain a deeper understanding of the decisions made by the teams in addition to the strengths and weaknesses of the cars. Formula 1 distinguishes itself from many other sports through its extensive use of data and the need for quick decision-making. As a fan and a future computer scientist, having access to such a wealth of information and being able to explore and analyze it further adds to my appreciation of the sport. By immersing myself in the data from Fast-F1, I develop a deeper understanding and love for Formula 1, as I come to appreciate the immense skill, strategy, and teamwork required to succeed in this high-stakes and fast-paced environment.
+
+[An article with examples about how to use Fast-F1](https://pandeyparul.medium.com/accessing-formula-1-races-historical-data-using-python-b7c80e544f50)
+
+Ali Mert Geben
+
+***
