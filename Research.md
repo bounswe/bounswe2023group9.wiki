@@ -60,5 +60,12 @@ Oğuz Pançuk
 
 ***
 
+## [ControlNet](https://github.com/lllyasviel/ControlNet)
+With the growth of data and the development open source artificial intelligence applications like ChatGPT,  many AI tools have become popular. This project addresses the visual side of artificial intelligence. ControlNet is basically the implementation of an article named [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/pdf/2302.05543.pdf) and it provides various variations of an uploaded image. ControlNet is a neural network structure. It produces alternative images as outputs when a canny edge image and a descriptive prompt are given as inputs.
 
+I really liked that the README part of the project has brief explanations and diagrams of the underlying algorithms and approaches. It is also really nice to list the news about the project and the dates of the added features. In addition, many example results are included. Demo opportunities are also offered to developers with sample scripts. On the other hand, I was not satisfied with the code files as they did not have certain structural groupings and explanatory comments.
+
+Ahmed Bera PAY
+
+***
 
