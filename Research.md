@@ -81,10 +81,10 @@ Ali Mert Geben
 ***
 ## [Spark](https://github.com/apache/spark)
 Apache Spark is a unified analytics engine for large-scale data processing by The Apache Software Foundation. It provides high-level APIs in several languages such as Python, SQL, Scala, Java, R. It also provides an optimized engine for general computation graphs for data analysis. 
-# Things that I like:
+* Things that I like:
 The repository is built by the efforts of almost two thousands of developers. 
 There are a lot of example programs to try the engine. In addition, given instructions to setup the environment and run the example programs are easy to understand. Also, some sample tests are provided and a guidance on how to run tests is shared. Code comments are clean and comprehensive.
-# Things that I don't like:
+* Things that I don't like:
 Work flow is not apperant since the issues are not used at all. Contributors use JIRA platform to create and organize issues but this makes the repository unclear.
 
 Zülal Molla
