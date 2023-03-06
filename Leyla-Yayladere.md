@@ -18,6 +18,15 @@ Hey there! I'm Leyla, a senior computer engineering student at Boğaziçi Univer
 
 </details>
 
+<details open><summary>Language Skills</summary>
+
+* English (Advanced)
+* German (Intermediate)
+* Russian (Beginner)
+* Turkish (Native)
+
+</details>
+
 ## Programming Languages and Frameworks
 * Java
 * Python
