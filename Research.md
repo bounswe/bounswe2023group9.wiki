@@ -103,9 +103,9 @@ Oh My Zsh is a free and open-source framework that provides a suite of plugins a
 Leyla Yayladere
 ***
 ## [rapid-design-methods-for-developing-hardware-accelerators](https://github.com/intel/rapid-design-methods-for-developing-hardware-accelerators)
-This repository of [intel](https://github.com/intel) provides code and documentation to help programmers and hardware engineers to use multi-core processor + FPGA systems efficiently. It is very challenging to allocate and use the resources of the FPGA efficiently due to the latency and the bandwidth of the link between the two. Especially reading data from the DRAM slows down the system pretty much. The implemented rapid design methods in the repository enables us to allocate and use the resources very efficiently and easily.
+This repository of [intel](https://github.com/intel) provides code and documentation to help programmers and hardware engineers to use multi-core processor + FPGA systems efficiently. It is very challenging to allocate and use the resources of the FPGA efficiently due to the latency and the bandwidth of the link between the two. Especially reading data from the DRAM slows down the system pretty much. The implemented rapid design methods in the repository enables us to allocate and utilize that resources very efficiently.
 
-The repo has a really good documentation and wiki. Therefore, one can easily learn how to set-up and use. However, the repo has been archived and discontinued on Jan 7, 2023. It will not be updated anymore.
+The repo has a really good documentation and wiki. Tutorials, reference guides, and even some comprehensive design examples are supplied. Therefore, one can easily learn how to set-up, use, and more. However, the repo has been archived and discontinued on Jan 7, 2023. It will not be updated anymore.
 
 Ömer Şükrü Uyduran
 ***
