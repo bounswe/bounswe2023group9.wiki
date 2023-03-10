@@ -1,8 +1,8 @@
 # Welcome to Wiki
-## Group Members
-<details open><summary>Group Members</summary>
 
+## 🏠 [Home](https://github.com/bounswe/bounswe2023group9/wiki)
 
+## 👥 Group Members
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas)
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay)
 * [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-%C5%9E%C3%BCkr%C3%BC-Uyduran)
@@ -14,7 +14,15 @@
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Zülal-Molla)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
-</details>
+## 🔭 Research
+* [Favourite GitHub Repositories]()
 
+## ✏️ Meeting Notes
+* [Meeting #1 | 08.03.2023]()
 
+## 🧾 Requirements
+* [Requirements]()
+
+## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
+* [Meeting Note Template]()
