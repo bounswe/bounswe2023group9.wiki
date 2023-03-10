@@ -15,7 +15,7 @@
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
 ## 🔭 Research
-* [Favourite GitHub Repositories]()
+* [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories)
 
 ## ✏️ Meeting Notes
 * [Meeting #1 | 08.03.2023]()
