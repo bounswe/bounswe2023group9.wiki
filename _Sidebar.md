@@ -18,7 +18,7 @@
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories)
 
 ## ✏️ Meeting Notes
-* [Meeting #1 | 08.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/Meeting-Notes#1)
+* [Meeting #1 | 08.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
 
 ## 🧾 Requirements
 * [Requirements]()
