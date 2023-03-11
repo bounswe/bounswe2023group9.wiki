@@ -9,7 +9,7 @@
 
 📝 **Note Taker**: Name Surname
 
-👥 Attendees:
+👥 **Attendees**:
 
 - [ ] Ahmed Bera Pay
 - [ ] Ahmet Abdullah Susuz
