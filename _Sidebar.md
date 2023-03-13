@@ -22,7 +22,7 @@
 
 ## 🧾 Requirements
 * [Requirements]()
-* [Similar Projects]()
+* [Similar Projects](https://github.com/bounswe/bounswe2023group9/wiki/Similar-Projects)
 * [Questions about Requirements]()
 
 
