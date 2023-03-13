@@ -44,7 +44,7 @@
 |-----------------|------------------|------------------|------------------|------------------|
 | 1 | Documentation of asked questions | Leyla Yayladere<br>Zülal Molla | [#14](https://github.com/bounswe/bounswe2023group9/issues/14) | 14/03/2023 |
 | 2 | Documentation of similar projects | Hakan Emre Aktaş  | [#13](https://github.com/bounswe/bounswe2023group9/issues/13) | 14/03/2023 |
-| 3 | Documentation of projects | everyone | [#15](https://github.com/bounswe/bounswe2023group9/issues/15) | 14/03/2023 |
+| 3 | Documentation of project requirements | everyone | [#15](https://github.com/bounswe/bounswe2023group9/issues/15) | 14/03/2023 |
 
 
 ## Next Meeting
