@@ -23,7 +23,7 @@
 ## 🧾 Requirements
 * [Requirements]()
 * [Similar Projects](https://github.com/bounswe/bounswe2023group9/wiki/Similar-Projects)
-* [Questions about Requirements]()
+* [Questions about Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements)
 
 
 ## 📄 Templates
