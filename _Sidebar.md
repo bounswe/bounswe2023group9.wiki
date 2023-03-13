@@ -22,6 +22,8 @@
 
 ## 🧾 Requirements
 * [Requirements]()
+* [Questions about Requirements]()
+
 
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
