@@ -19,6 +19,8 @@
 
 ## ✏️ Meeting Notes
 * [Meeting #1 | 08.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
+* [Meeting #2 | 13.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%232)
+
 
 ## 🧾 Requirements
 * [Requirements]()
