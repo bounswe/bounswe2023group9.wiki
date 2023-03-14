@@ -7,7 +7,7 @@
 
 🕐 **Duration**: 1h 30m
 
-📝 **Note Taker**: Leyla Yayladere, Zülal Molla
+📝 **Note Taker**: Leyla Yayladere, Zülal Molla, Mehmet Süzer
 
 👥 **Attendees**:
 
@@ -24,20 +24,16 @@
 - [x] Zülal Molla 
 
 ## Agenda Items
-   ### New
    1. Ask Utkan Hoca [the questions](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements) about the project requirements
-   2.
-   3.
-
-   ### Old
-   1.
-   2.
-   3.
+   2. Ask Utkan Hoca what his expectations about the project are
+   3. Clarify ambiguous parts of the original description of the project
+   4. Learn how the traditional scientific process is carried out by scientists
+   5. Decide what features our platform should have in order to improve and accelerate the traditional approach
 
 ## Discussion Items
-1.
-2.
-3.
+   1. Agreed to discuss about some requirements in a later meeting
+   2. Decided some requirements of the project
+   3. Started searching similar projects 
 
 ## Action Items
 | # | **Details** | **Assignee(s)** | **Related Issue** | **Deadline** |
@@ -48,7 +44,6 @@
 
 
 ## Next Meeting
-* next meeting date
-* next meeting agenda items
+* next meeting date and agenda items are to be determined 
 
 
