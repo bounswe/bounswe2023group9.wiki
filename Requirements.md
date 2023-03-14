@@ -21,5 +21,6 @@
    * 2.2 Theorem and proof nodes should be linkable to their derived theorem and proof nodes.
    * 2.3 Scientific claim nodes should be falsifiable.
    * 2.4 Theorem nodes should be able to be worked by multiple users.
-4. The platform should have a control structure for errors. 
-5. Annotations should be compliant with W3C annotation standards.
+4. The platform should have a control structure for errors.
+5. The platform should have a resolution structure for disputes. 
+6. Annotations should be compliant with W3C annotation standards.
