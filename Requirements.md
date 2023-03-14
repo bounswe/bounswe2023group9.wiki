@@ -1,3 +1,10 @@
+### Glossary 
+* **Node:** An object that stores any bit of knowledge, proof, or stage of the progress. It can be a theorem, conjecture, or a corollary. 
+* **Edge:** Reference between nodes.
+* **Scientist:** User who can submit nodes and link external or internal materials to nodes.
+* **Reviewer:** User who can review the submitted nodes to be accepted or rejected.
+* **Visitor:** User who can only view the platform content.
+### General Requirements
 1. Platform should have different types of users such as reviewers, admins, visitors, scientists.
    * 1.1 Scientist profiles should be authenticated
       * 1.1.1 Scientists should be able to submit nodes and references to some previous nodes
