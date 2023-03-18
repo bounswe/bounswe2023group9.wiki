@@ -30,4 +30,5 @@ I am Ahmed Bera Pay, a junior Computer Engineering student at Boğaziçi Univers
 
 ## Contact Information
 * [GitHub](http://www.github.com/Bera0422)
+* [LinkedIn](https://www.linkedin.com/in/ahmed-bera/)
 * Email address: ahmed.pay@boun.edu.tr
