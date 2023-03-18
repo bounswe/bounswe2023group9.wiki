@@ -38,7 +38,7 @@
 ## Action Items
 | # | **Details** | **Assignee(s)** | **Related Issue** | **Deadline** |
 |-----------------|------------------|------------------|------------------|------------------|
-| 1 | Preliminary work and documentation of the requirements | Ahmed Bera Pay, Ahmet Abdullah Susuz, Ali Mert Geben, Arda Arslan, Ömer Şükrü Uyduran, Zülal Molla | [Requirements should be documented](https://github.com/bounswe/bounswe2023group9/issues/12) | 18/03/2023 |
+| 1 | Preliminary work and documentation of the requirements | Ahmed Bera Pay, Ahmet Abdullah Susuz, Ali Mert Geben, Ömer Şükrü Uyduran, Zülal Molla | [Requirements should be documented](https://github.com/bounswe/bounswe2023group9/issues/12) | 18/03/2023 |
 | 2 | Creation and documentation of high-level mock-ups | Arda Arslan, Hakan Emre Aktaş, Leyla Yayladere, Mehmet Süzer | [creation and documentation of high-level mock-ups](https://github.com/bounswe/bounswe2023group9/issues/18) | 20/03/2023 |
 
 
