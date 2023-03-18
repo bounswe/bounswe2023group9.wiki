@@ -29,6 +29,12 @@
 * [Questions about Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements)
 
 
+## 🎦 Scenarios and Mock-ups
+* [Scientist/Contributor]()
+* [Collaborator]()
+* [Reviewer]()
+* [Guest User]()
+
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group9/wiki/Meeting-Notes-Template)
