@@ -24,10 +24,18 @@ Check out our [requirements page](https://github.com/bounswe/bounswe2023group9/w
 Stay up-to-date with our project's progress by visiting our meeting notes where we share meeting summaries, agendas, and decisions made during each meeting.
 - [CmpE352 Meeting #1](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
 - [CmpE352 Meeting #2](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%232)
+- [CmpE352 Meeting #3](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%233)
+
 ## 🔍 Useful Research Links
 Here are some links to useful research that we have found:
 - [Some Useful Projects](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories): A collection of some useful projects which we liked.
 - [Similar Projects](https://github.com/bounswe/bounswe2023group9/wiki/Similar-Projects): A list of similar projects and platforms for collaborative research and knowledge sharing.
+
+## 🎦 Scenarios and Mock-ups
+Here are some examples of how different types of users might interact with our platform
+- [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
+- [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
+- [Guest User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
 
 ## 📋 Templates
 We have created some templates to help you contribute to our project:
