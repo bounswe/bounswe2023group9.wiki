@@ -39,7 +39,43 @@ They only have a website and don't have a mobile application.
 
 They also don't have measurable ratings. They do have a [twitter page](https://twitter.com/ConnectedPapers) with a lot of good feedback.
 
+***
 
+# [CiteSpace](https://citespace.podia.com/exemplars) 
+## Main Purpose
+Help researchers identify and analyze emerging trends and patterns within a particular field of research. The idea behind CiteSpace is that traditional citation analysis methods are limited in their ability to identify important topics and connections within a field, and that new methods are needed to help researchers navigate the rapidly expanding landscape of academic literature.
+
+## About
+CiteSpace was created by [Dr. Chaomei Chen](http://cluster.cis.drexel.edu/~cchen/bio.html), a professor at Drexel University for visualizing and analyzing structural and temporal patterns in scientific literature.
+
+## Features
+* Import data from various sources, such as Web of Science and Scopus.
+* Visualize citation networks and co-citation networks in a variety of ways, including time slice maps and cluster maps.
+* Analyze co-citation networks to identify important documents, authors, and journals.
+* Generate keyword co-occurrence maps and analyze trends in keyword usage over time.
+
+## Pricing
+They offer 3 packages:
+
+### Basic(free)
+* CiteSpace: Basic version
+
+### Standard ($45)
+* CiteSpace: Advanced version
+* eBook: How to Use CiteSpace
+* Valid on 1 computer for 1 year
+
+### Advanced ($75)
+* CiteSpace: Advanced version
+* eBook: How to Use CiteSpace
+* Valid on 2 computers for 3 years
+
+Products can be found [here](https://citespace.podia.com).
+
+## Ratings and Multi-Platform Support
+CiteSpace offers both a desktop application and a web-based version. However, the web-based version does not offer all of the features available in the desktop application. 
+
+Although there are only a few reviews on [SourceForge](https://sourceforge.net/projects/citespace/reviews/), CiteSpace has been downloaded around 9k times this week on SourceForge.
 
 
 
