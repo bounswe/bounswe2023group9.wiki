@@ -31,7 +31,6 @@
 
 ## 🎦 Scenarios and Mock-ups
 * [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
-* [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 * [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
 * [Guest User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
 
