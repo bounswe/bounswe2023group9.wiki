@@ -1,26 +1,133 @@
 ### Glossary 
-* **Node:** An object that stores any bit of knowledge, proof, or stage of the progress. It can be a theorem, conjecture, or a corollary. 
-* **Edge:** Reference between nodes.
-* **Scientist:** User who can submit nodes and link external or internal materials to nodes.
-* **Reviewer:** User who can review the submitted nodes to be accepted or rejected.
-* **Visitor:** User who can only view the platform content.
-### General Requirements
-1. Platform should have different types of users such as reviewers, admins, visitors, scientists.
-   * 1.1 Scientist profiles should be authenticated
-      * 1.1.1 Scientists should be able to submit nodes and references to some previous nodes
-      * 1.1.2 Scientists should be able to link external and internal scientific materials to support his/her claim.
-   * 1.2 Reviewers should be able to review the submitted nodes before being published
-   * 1.3 The platform should be organized by an authority.
-      * 1.3.1 Admins should be able to add, edit, delete nodes or reference edges.
-   * 1.4 Visitors should be able to only view other users' posts.
-   * 1.5 A user should be able to create annotations for a part of the node’s content.
-   * 1.6 A user should be able to add links for communication. 
-   * 1.7 A user should be able to request the reevaluation of a theorem
-2. The platform should have nodes.
-   * 2.1 Nodes should have semantic Wiki tags related to the node’s subject.
-   * 2.2 Theorem and proof nodes should be linkable to their derived theorem and proof nodes.
-   * 2.3 Scientific claim nodes should be falsifiable.
-   * 2.4 Theorem nodes should be able to be worked by multiple users.
-4. The platform should have a control structure for errors.
-5. The platform should have a resolution structure for disputes. 
-6. Annotations should be compliant with W3C annotation standards.
+* **Node:** An object that stores any bit of knowledge which is referenceable by other nodes. It may be a theorem, conjecture, corollary, experience, observation, proof, law, formula.
+* **Edge:** A reference or link between nodes.
+* **Contributor:** A user who can submit nodes, link external or internal materials to nodes, ask and answer questions after being authenticated.
+* **Reviewer:** A contributor user who can review the submitted nodes or objections to be accepted or rejected.
+* **Guest:** A user who can only view the platform content by not signing up.
+* **Basic User:** A logged-in user who can view the platform content and ask questions about nodes.
+* **Annotation:** A note that can be added to content of a node.
+
+# Requirements
+## 1. Functional Requirements
+
+### 1.1 User Requirements
+ * 1.1.1 User Types
+	* There should be 5 types of users: guests, contributors, reviewers, admins and basic users.
+  
+	* 1.1.1.1 Guests
+     	* 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
+     	* 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
+    	* 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
+		 
+	* 1.1.1.2 Contributors
+		* 1.1.1.2.1 Contributors shall be able to create nodes.
+		* 1.1.1.2.2
+		* 1.1.1.2.3 Contributors shall be notified.
+            * 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
+        	* 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
+			* 1.1.1.2.3.3 Contributors shall be notified when his/her objection is reviewed.
+			* 1.1.1.2.3.4 Contributors shall be notified when another contributor sends a collaboration request.
+			* 1.1.1.2.3.5 Contributors shall be notified when a user asks a question about his/her node.
+		* 1.1.1.2.4 Contributors shall be able to create annotations for a node.
+		* 1.1.1.2.5 Contributors shall be able to issue an objection against a node.
+		* 1.1.1.2.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
+		* 1.1.1.2.7 Contributors shall be able to link their nodes with existing nodes.
+		* 1.1.1.2.8 Contributors shall be able to track the progress of their work and edit them.
+		
+
+	* 1.1.1.3 Reviewers
+		* 1.1.1.3.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
+		* 1.1.1.3.2 Reviewers shall be able to accept or reject the objections issued by contributors.
+		* 1.1.1.3.3 Reviewers shall be able to add annotations regarding to the review process.
+	* 1.1.1.4 Admins
+		* 1.1.1.4.1 Admins shall be able to remove nodes or edges.
+		* 1.1.1.4.2 Admins shall be able to delete user accounts.
+		* 1.1.1.4.3 Admins shall be able to remove questions.
+	* 1.1.1.5 Basic users
+		* 1.1.1.5.1 Users shall be able to ask questions about a node.
+		* 1.1.1.5.2 Users shall be able to create annotations for a node.
+		* 1.1.1.5.3 Users shall be notified when their questions are replied.
+		* 1.1.1.5.4 Users shall be able to vote for nodes.
+        * 1.1.1.5.5 Users shall be able to vote for questions.
+
+* 1.1.2 User Interactions
+	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
+	* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
+	* 1.1.2.3 Contributors shall be able to edit the nodes of collaborated contributors.
+	* 1.1.2.4 Users shall be able to ask questions to other contributors' nodes.
+	* 1.1.2.5 Contributors shall be able to reply asked questions about his/her nodes.
+    
+
+* 1.1.3 Sign up & Login
+	* 1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.
+	* 1.1.3.2 E-mail addresses shall be unique.
+	* 1.1.3.3 User passwords shall meet safety criteria
+	* 1.1.3.4 E-mail addresses shall be confirmed.
+	* 1.1.3.5 Users shall provide some documentation that demonstrates their proficiency in order to contribute to a scientific field.
+	* 1.1.3.6 Documentation shall be verified.
+	
+* 1.1.4 Profile Preferences
+	* 1.1.4.1 Users shall be able to change their passwords and e-mail adresses. 
+	* 1.1.4.2 Users shall be able to become public or anonymous when they ask a question.
+	* 1.1.4.3 Users shall have profile pages
+    * 1.1.4.4 Users shall be able to let their profile pages show their activity and communication informations.
+    * 1.1.4.5 Guests and users shall be able to view other users' profile pages.
+	* 1.1.4.6 Users shall be able to edit their own profile.
+	* 1.1.4.7 Users shall be able to edit their profile photos.
+	* 1.1.4.8 Users shall be able to turn on or off the notifications.
+  
+### 1.2 System Requirements
+* 1.2.1 Nodes
+	* 1.2.1.1 Nodes shall contain bits of knowledge that can represent a type of knowledge at any step in the scientific knowledge development process.
+	* 1.2.1.2 Nodes shall be referenceable/linkable to other nodes.
+	* 1.2.1.3 Nodes shall have semantic Wiki tags regarding to their subjects.
+	* 1.2.1.4 Nodes shall have edit history. 
+	* 1.2.1.5 Nodes shall have a questions/answers section.
+	* 1.2.1.6 Nodes shall be published after the approval of a review process.
+	* 1.2.1.7 Nodes shall be objectable by contributors.
+
+* 1.2.2 Reviews
+	* 1.2.2.1 The platform shall assign some number of related and competent contributors for a node or objection as reviewers randomly.
+	* 1.2.2.2 The platfrom shall not allow contributors and reviewers to see each others' identities when a node or an objection is being reviewed.
+	* 1.2.2.3 The platform shall provide the contributors a report prepared by reviewers when a review process is rejected.
+
+* 1.2.3 Questions
+	* 1.2.3.1 Questions shall be sorted either by date or by popularity.
+	* 1.2.3.2 Questions shall be repliable by the contributors of the node.
+	* 1.2.3.3 Questions shall be votable by users.
+* 1.2.4 Annotations
+	* 1.2.4.1 Annotations shall be added by contributors of the node.
+	* 1.2.4.2 Annotations should be sorted by their date.
+
+* 1.2.5 Search
+	* 1.2.5.1 Searching
+		* 1.2.5.1.1 The platform shall allow users to search for users, nodes, comments under a node.
+		* 1.2.5.1.2 The platform shall allow users to semantically search for nodes.
+	* 1.2.5.2 Filtering
+		* 1.2.5.2.1 Nodes shall be filtered by their tags.
+		* 1.2.5.2.2 Nodes shall be filtered by their contributors.
+		* 1.2.5.2.2 Nodes shall be filtered by their reviewers.
+	* 1.2.5.3 Sorting
+		* 1.2.5.3.1 Nodes shall be sorted by their date.
+		* 1.2.5.3.2 Nodes shall be sorted by their popularity.
+			* 1.2.5.3.2.1 Nodes shall be sorted by their votes.
+			* 1.2.5.3.2.2 Nodes shall be sorted by their visits.
+			* 1.2.5.3.2.3 Nodes shall be sorted by their number of references.
+
+* 1.2.6 Scientific Process Tracking
+	* The platform shall allow contributors to share the status of a node where scientific development is being conducted.
+	* The platform shall allow contributors to share reports on current developments of research.
+
+* 1.2.7 Network Visualization
+  * 1.2.7.1 The platform shall visualize the network.
+
+## 2. Non-functional Requirements
+* 2.1 Availability
+	* 2.1.1 The system shall be available in the English language.
+* 2.2 Standards
+	* 2.2.1 Annotations shall be compliant with W3C annotation standards
+* 2.3 Privacy
+	* 2.3.1 The system shall comply with the rules defined by GPDR and KVKK.
+	* 2.3.2 The system shall prevent plagiarism.
+* 2.4 Security
+	* 2.4.1 User passwords shall be stored encrypted in the database.
