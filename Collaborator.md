@@ -17,8 +17,10 @@
 * After the review, he is listed as a contributor in the published node
 
 ## Criteria
-* ?
+* 1.1.1.2.3.4 Contributors shall be notified when another contributor sends a collaboration request.
+* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
 
+See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 # Mock-up
 ![Collabarator-Page-2](https://user-images.githubusercontent.com/104701041/226206867-bd5bf7b2-7ef5-4f62-939c-fa64294dbc85.jpg)
 ![Collabarator-Page-2 (1)](https://user-images.githubusercontent.com/104701041/226206873-703f05ee-cc50-4af5-a8e9-679faaf8c266.jpg)
