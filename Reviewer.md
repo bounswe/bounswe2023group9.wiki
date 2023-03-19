@@ -18,8 +18,11 @@
 * After all is done, the review is completed, and if other reviewers also approve, the node/nodes are added to the system automatically and their connections to the former works(edges) are established
 
 ## Criteria
-* ?
+* 1.1.1.3.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
+* 1.2.2.1 The platform shall assign some number of related and competent contributors for a node or objection as reviewers randomly.
+* 1.2.2.1 The platform shall assign some number of related and competent contributors for a node or objection as reviewers randomly.
 
+See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 # Mock-up
 ![Reviewer-Page-2](https://user-images.githubusercontent.com/104701041/226206249-c1b84e14-2223-4a80-935e-22bcf1294928.jpg)
 ![Reviewer-Page-2 (1)](https://user-images.githubusercontent.com/104701041/226206265-f3fa3fbe-994e-4605-9a67-4eed6ed3c376.jpg)
