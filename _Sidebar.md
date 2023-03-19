@@ -33,6 +33,8 @@
 * [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
 * [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
 * [Guest User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
+* [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
+
 
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
