@@ -32,4 +32,21 @@
 * ?
 
 ## Mock-up
-* ?
+![Untitled Diagram-Page-2 (2)](https://user-images.githubusercontent.com/104701041/226205598-9f2fb644-acae-4cbe-8de4-c9c616892fc1.jpg)
+
+![Untitled Diagram-Page-2 (3)](https://user-images.githubusercontent.com/104701041/226205665-6b373560-60ed-4c3d-8178-c83e899abdc8.jpg)
+![Untitled Diagram-Page-2 (4)](https://user-images.githubusercontent.com/104701041/226205672-c1014998-0e0a-4d21-b89e-ad37c6b4319f.jpg)
+![Untitled Diagram-Page-2 (5)](https://user-images.githubusercontent.com/104701041/226205674-734eed2a-6098-4717-8f42-aa881a985992.jpg)
+![Untitled Diagram-Page-2 (7)](https://user-images.githubusercontent.com/104701041/226205682-03e23ffe-02bc-4969-b944-c137f8008075.jpg)
+![Workspace-Page-2](https://user-images.githubusercontent.com/104701041/226205687-c0eca21f-542f-44c5-a102-d39830116e5c.jpg)
+![Workspace-Page-2 (1)](https://user-images.githubusercontent.com/104701041/226205690-63d11692-da6c-4d82-bec4-8a4a4c63eaa2.jpg)
+![Workspace-Page-2 (2)](https://user-images.githubusercontent.com/104701041/226205692-d4a86ad0-b191-45d1-9778-b4fce9fd9233.jpg)
+![Workspace-Page-2 (3)](https://user-images.githubusercontent.com/104701041/226205699-b5baa4ba-12a5-43be-bd42-bad8c824710c.jpg)
+![Workspace-Page-2 (4)](https://user-images.githubusercontent.com/104701041/226205702-eb358d90-f6bd-492e-b1fa-566d8f0bb47d.jpg)
+![Workspace-Page-2 (5)](https://user-images.githubusercontent.com/104701041/226205705-7faecb4f-5d1c-44f8-986c-8645e8876d72.jpg)
+![Workspace-Page-2 (6)](https://user-images.githubusercontent.com/104701041/226205725-0e458672-c1f7-45e8-b48c-99515bf87a54.jpg)
+![Workspace-Page-2 (7)](https://user-images.githubusercontent.com/104701041/226205728-06bb9be1-57cc-4911-aa31-8b71938e4abc.jpg)
+![Workspace-Page-2 (8)](https://user-images.githubusercontent.com/104701041/226205735-2abb22e1-17d8-4913-afde-ea66a28460c8.jpg)
+![Workspace-Page-2 (9)](https://user-images.githubusercontent.com/104701041/226205737-bd1a66b2-9932-49c0-9bb2-00461f73e7ba.jpg)
+![Workspace-Page-2 (10)](https://user-images.githubusercontent.com/104701041/226205739-08c2ddd0-d111-423c-b896-55b826fd7cf4.jpg)
+![Workspace-Page-2 (11)](https://user-images.githubusercontent.com/104701041/226205741-05f1e850-ae2c-451c-94a6-714c15490b64.jpg)
