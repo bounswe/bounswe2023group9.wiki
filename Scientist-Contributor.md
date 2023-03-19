@@ -29,7 +29,20 @@
 * After some back and forth with the reviewers the results get published and added to the related graph as nodes/a node
 
 ## Criteria
-* ?
+* 1.1.1.2.1 Contributors shall be able to create nodes.
+* 1.1.1.2.7 Contributors shall be able to link their nodes with existing nodes.
+* 1.1.1.2.8 Contributors shall be able to track the progress of their work and edit them.
+* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
+* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
+* 1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.
+* 1.1.3.2 E-mail addresses shall be unique.
+* 1.1.3.3 User passwords shall meet safety criteria
+* 1.1.3.4 E-mail addresses shall be confirmed.
+* 1.1.3.5 Users shall provide some documentation that demonstrates their proficiency in order to contribute to a scientific field.
+* 1.1.3.6 Documentation shall be verified.
+* 1.2.5.1.2 The platform shall allow users to semantically search for nodes.
+
+See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 
 ## Mock-up
 ![Untitled Diagram-Page-2 (2)](https://user-images.githubusercontent.com/104701041/226205598-9f2fb644-acae-4cbe-8de4-c9c616892fc1.jpg)
