@@ -13,7 +13,7 @@
 ## Scenario
 * Some day, while sipping his coffee and watching the particles collide, he gets a request from Meave Roberts.
 * He decides to help her/their research by experimenting on their behalf
-* He does the experiments needed and adds the results to the workspace so all collaborators can see
+* He does the experiments needed and adds the results to the workspace so all contributors can see
 * After the review, he is listed as a contributor in the published node
 
 ## Criteria
