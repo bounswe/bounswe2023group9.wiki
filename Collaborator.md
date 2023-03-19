@@ -1,6 +1,6 @@
 ### User Profile
 
-| <img src="https://user-images.githubusercontent.com/93345336/226109465-a131e1c9-fb4e-4386-ac07-5be18c1ff4d8.jpg" alt="Frank Kennedy" width="200px;">| Frank Kennedy <br/> A researcher at CERN <br/> Male <br/> Has access to the Hadron Collider <br/> Part-time professional fencer | 
+| <img src="https://user-images.githubusercontent.com/104701041/226207944-030ce006-3463-4761-bb7e-cd70e56358da.jpg" alt="Frank Kennedy" width="200px;">| Frank Kennedy <br/> A researcher at CERN <br/> Male <br/> Has access to the Hadron Collider <br/> Part-time professional fencer | 
 | :-- | :-- |
 
 ## Goals
