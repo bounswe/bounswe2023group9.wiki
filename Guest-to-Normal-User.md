@@ -23,7 +23,13 @@
 * Writes the question he want to ask and waits for an answer from the node’s creator
 
 ## Criteria
-* ?
+* 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
+* 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
+* 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
+* 1.1.1.5.1 Users shall be able to ask questions about a node.
+* 1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.
+
+See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 
 ## Mock-up
 <img src="https://user-images.githubusercontent.com/116172062/226211262-7205efc2-124b-4a32-8f5d-1ab3b3613184.png" width="600px;">
