@@ -1,4 +1,3 @@
-
 | <img src="https://user-images.githubusercontent.com/93345336/226109905-ca49e11d-ffb8-43c6-a2f0-b2d33fc2919f.jpg" alt="John Doe" width="160px;">| John Doe <br/> Some guy from Southern California <br/> Male <br/> Doesn’t necessarily have a scientific background <br/> Wants learn new stuff | 
 | :-- | :-- |
 
@@ -35,9 +34,9 @@
 <br/>
 <img src="https://user-images.githubusercontent.com/116172062/226210904-7e3cbcdc-d2b2-4904-b724-5ce62b7e2e53.png" width="600px;">
 <br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210907-3efdc77d-2353-4f15-a059-093ebbfc9679.png" width="600px;">
+<img src="https://user-images.githubusercontent.com/116172062/226211819-4e24db96-a249-48ef-823c-bd6288937207.png" width="600px;">
 <br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210908-edb013cf-2b22-4685-9e71-7b2454d67413.png" width="600px;">
+<img src="https://user-images.githubusercontent.com/116172062/226211878-add954cb-62d6-4d44-820b-4e11dda7e5e2.png" width="600px;">
 <br/>
 <img src="https://user-images.githubusercontent.com/116172062/226210910-6fa827de-d48d-4747-bdce-0d4815577627.png" width="600px;">
 <br/>
