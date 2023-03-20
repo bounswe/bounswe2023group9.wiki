@@ -9,6 +9,7 @@
 ## Pre-Conditions
 * He already has an account in the system
 * He has experience in his field and the website
+* 1.1.2.3 Contributors shall be able to edit the nodes of collaborated contributor
 
 ## Scenario
 * Some day, while sipping his coffee and watching the particles collide, he gets a request from Meave Roberts.
