@@ -20,7 +20,6 @@
 ## Criteria
 * 1.1.1.3.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
 * 1.2.2.1 The platform shall assign some number of related and competent contributors for a node or objection as reviewers randomly.
-* 1.2.2.1 The platform shall assign some number of related and competent contributors for a node or objection as reviewers randomly.
 
 See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 # Mock-up
