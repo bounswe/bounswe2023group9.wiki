@@ -20,14 +20,17 @@
 * Clicks on sign-up hyperlink and registration page pops up 
 * Fills the registration form for non-contributor users 
 * The user is redirected to the node's information page he which was previously on 
-* Writes the question he want to ask and waits for an answer from the node’s creator
+* Writes the question he wants to ask and waits for an answer from the node’s creator
 
 ## Criteria
 * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
 * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
 * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
 * 1.1.1.5.1 Users shall be able to ask questions about a node.
-* 1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.
+* 1.1.3.1 Users shall provide their real names, e-mail addresses, passwords to sign up.
+* 1.2.5.1.1 The platform shall allow users to search for users, nodes, comments under a node.
+* 1.2.5.1.2 The platform shall allow users to semantically search for nodes.
+* 1.2.5.2.1 Nodes shall be filtered by their tags.
 
 See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 
