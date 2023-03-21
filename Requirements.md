@@ -16,9 +16,9 @@
 	* There should be 5 types of users: guests, contributors, reviewers, admins and basic users.
   
 	* 1.1.1.1 Guests
-     	        * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
-     	        * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
-    	        * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
+   	    * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
+   	    * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
+  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
 		 
 	* 1.1.1.2 Contributors
 		* 1.1.1.2.1 Contributors shall be able to create nodes.
@@ -43,14 +43,14 @@
 		* 1.1.1.4.1 Admins shall be able to remove nodes or edges.
 		* 1.1.1.4.2 Admins shall be able to delete user accounts.
 		* 1.1.1.4.3 Admins shall be able to remove questions.
-                * 1.1.1.4.4 Admins shall be able to remove answers.
+        * 1.1.1.4.4 Admins shall be able to remove answers.
      
 	* 1.1.1.5 Basic users
 		* 1.1.1.5.1 Users shall be able to ask questions about a node.
 		* 1.1.1.5.2 Users shall be able to create annotations for a node.
 		* 1.1.1.5.3 Users shall be notified when their questions are replied.
 		* 1.1.1.5.4 Users shall be able to vote for nodes.
-                * 1.1.1.5.5 Users shall be able to vote for questions.
+        * 1.1.1.5.5 Users shall be able to vote for questions.
 
 * 1.1.2 User Interactions
 	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
