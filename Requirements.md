@@ -5,6 +5,7 @@
 * **Reviewer:** A contributor user who can review the submitted nodes or objections to be accepted or rejected.
 * **Guest:** A user who can only view the platform content by not signing up.
 * **Basic User:** A logged-in user who can view the platform content and ask questions about nodes.
+* **Admin:** An admin user who can create/delete/edit all users, nodes, edges, questions and answers.
 * **Annotation:** A note that can be added to content of a node.
 
 # Requirements
@@ -15,16 +16,16 @@
 	* There should be 5 types of users: guests, contributors, reviewers, admins and basic users.
   
 	* 1.1.1.1 Guests
-     	* 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
-     	* 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
-    	* 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
+     	        * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
+     	        * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
+    	        * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
 		 
 	* 1.1.1.2 Contributors
 		* 1.1.1.2.1 Contributors shall be able to create nodes.
 		* 1.1.1.2.2 Contributors shall be able to link their nodes with existing nodes.
 		* 1.1.1.2.3 Contributors shall be notified.
-            * 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
-        	* 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
+                        * 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
+        	        * 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
 			* 1.1.1.2.3.3 Contributors shall be notified when his/her objection is reviewed.
 			* 1.1.1.2.3.4 Contributors shall be notified when another contributor sends a collaboration request.
 			* 1.1.1.2.3.5 Contributors shall be notified when a user asks a question about his/her node.
@@ -33,21 +34,23 @@
 		* 1.1.1.2.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
 		* 1.1.1.2.7 Contributors shall be able to track the progress of their work and edit them.
 		
-
 	* 1.1.1.3 Reviewers
 		* 1.1.1.3.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
 		* 1.1.1.3.2 Reviewers shall be able to accept or reject the objections issued by contributors.
 		* 1.1.1.3.3 Reviewers shall be able to add annotations regarding to the review process.
-	* 1.1.1.4 Admins
+	
+        * 1.1.1.4 Admins
 		* 1.1.1.4.1 Admins shall be able to remove nodes or edges.
 		* 1.1.1.4.2 Admins shall be able to delete user accounts.
 		* 1.1.1.4.3 Admins shall be able to remove questions.
+                * 1.1.1.4.4 Admins shall be able to remove answers.
+     
 	* 1.1.1.5 Basic users
 		* 1.1.1.5.1 Users shall be able to ask questions about a node.
 		* 1.1.1.5.2 Users shall be able to create annotations for a node.
 		* 1.1.1.5.3 Users shall be notified when their questions are replied.
 		* 1.1.1.5.4 Users shall be able to vote for nodes.
-        * 1.1.1.5.5 Users shall be able to vote for questions.
+                * 1.1.1.5.5 Users shall be able to vote for questions.
 
 * 1.1.2 User Interactions
 	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
@@ -69,8 +72,8 @@
 	* 1.1.4.1 Users shall be able to change their passwords and e-mail adresses. 
 	* 1.1.4.2 Users shall be able to become public or anonymous when they ask a question.
 	* 1.1.4.3 Users shall have profile pages
-    * 1.1.4.4 Users shall be able to let their profile pages show their activity and communication informations.
-    * 1.1.4.5 Guests and users shall be able to view other users' profile pages.
+        * 1.1.4.4 Users shall be able to let their profile pages show their activity and communication informations.
+        * 1.1.4.5 Guests and users shall be able to view other users' profile pages.
 	* 1.1.4.6 Users shall be able to edit their own profile.
 	* 1.1.4.7 Users shall be able to edit their profile photos.
 	* 1.1.4.8 Users shall be able to turn on or off the notifications.
