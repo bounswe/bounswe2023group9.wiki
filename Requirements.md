@@ -21,7 +21,7 @@
 		 
 	* 1.1.1.2 Contributors
 		* 1.1.1.2.1 Contributors shall be able to create nodes.
-		* 1.1.1.2.2
+		* 1.1.1.2.2 Contributors shall be able to link their nodes with existing nodes.
 		* 1.1.1.2.3 Contributors shall be notified.
             * 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
         	* 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
@@ -31,8 +31,7 @@
 		* 1.1.1.2.4 Contributors shall be able to create annotations for a node.
 		* 1.1.1.2.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.2.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
-		* 1.1.1.2.7 Contributors shall be able to link their nodes with existing nodes.
-		* 1.1.1.2.8 Contributors shall be able to track the progress of their work and edit them.
+		* 1.1.1.2.7 Contributors shall be able to track the progress of their work and edit them.
 		
 
 	* 1.1.1.3 Reviewers
