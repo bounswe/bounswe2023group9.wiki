@@ -24,8 +24,8 @@
 		* 1.1.1.2.1 Contributors shall be able to create nodes.
 		* 1.1.1.2.2 Contributors shall be able to link their nodes with existing nodes.
 		* 1.1.1.2.3 Contributors shall be notified.
-                        * 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
-        	        * 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
+			* 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
+			* 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
 			* 1.1.1.2.3.3 Contributors shall be notified when his/her objection is reviewed.
 			* 1.1.1.2.3.4 Contributors shall be notified when another contributor sends a collaboration request.
 			* 1.1.1.2.3.5 Contributors shall be notified when a user asks a question about his/her node.
