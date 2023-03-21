@@ -39,7 +39,7 @@
 		* 1.1.1.3.2 Reviewers shall be able to accept or reject the objections issued by contributors.
 		* 1.1.1.3.3 Reviewers shall be able to add annotations regarding to the review process.
 	
-        * 1.1.1.4 Admins
+	* 1.1.1.4 Admins
 		* 1.1.1.4.1 Admins shall be able to remove nodes or edges.
 		* 1.1.1.4.2 Admins shall be able to delete user accounts.
 		* 1.1.1.4.3 Admins shall be able to remove questions.
