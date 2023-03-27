@@ -11,7 +11,7 @@
 👥 Attendees:
 
 - [ ] Ahmed Bera Pay
-- [ ] Ahmet Abdullah Susuz
+- [x] Ahmet Abdullah Susuz
 - [ ] Ali Mert Geben
 - [ ] Arda Arslan
 - [ ] Hakan Emre Aktaş
