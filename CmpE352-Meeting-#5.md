@@ -51,5 +51,5 @@
 | 7 | Reviewer sending notes/comments instead of tasks | To be determined | To be determined | To be determined |
 
 ## Next Meeting
-* will be with Utkan on Monday, 29.03.2023.
+* Will be with team members on Wednesday, 29.03.2023.
 * Agenda: To discuss which of these changes are feasible/possible, specify current tasks and assign team members to current tasks. 
