@@ -20,7 +20,7 @@
 - [x] Rafet Oğuz Pançuk 
 - [ ] Ömer Şükrü Uyduran 
 - [ ] Ufuk Altunbulak
-- [ ] Zülal Molla 
+- [x] Zülal Molla 
 
 ## Agenda Items
 1. Theorems and their proofs
