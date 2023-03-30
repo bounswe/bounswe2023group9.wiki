@@ -19,39 +19,43 @@
    	    * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
    	    * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
   	    * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
-		 
-	* 1.1.1.2 Contributors
-		* 1.1.1.2.1 Contributors shall be able to create nodes.
-		* 1.1.1.2.2 Contributors shall be able to link their nodes with existing nodes.
-		* 1.1.1.2.3 Contributors shall be notified.
-			* 1.1.1.2.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
-			* 1.1.1.2.3.2 Contributors shall be notified when his/her contribution is reviewed.
-			* 1.1.1.2.3.3 Contributors shall be notified when his/her objection is reviewed.
-			* 1.1.1.2.3.4 Contributors shall be notified when another contributor sends a collaboration request.
-			* 1.1.1.2.3.5 Contributors shall be notified when a user asks a question about his/her node.
-		* 1.1.1.2.4 Contributors shall be able to create annotations for a node.
-		* 1.1.1.2.5 Contributors shall be able to issue an objection against a node.
-		* 1.1.1.2.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
-		* 1.1.1.2.7 Contributors shall be able to track the progress of their work and edit them.
-		
-	* 1.1.1.3 Reviewers
-		* 1.1.1.3.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
-		* 1.1.1.3.2 Reviewers shall be able to accept or reject the objections issued by contributors.
-		* 1.1.1.3.3 Reviewers shall be able to add annotations regarding to the review process.
-	
-	* 1.1.1.4 Admins
-		* 1.1.1.4.1 Admins shall be able to remove nodes or edges.
-		* 1.1.1.4.2 Admins shall be able to delete user accounts.
-		* 1.1.1.4.3 Admins shall be able to remove questions.
-        * 1.1.1.4.4 Admins shall be able to remove answers.
-     
-	* 1.1.1.5 Basic users
-		* 1.1.1.5.1 Users shall be able to ask questions about a node.
-		* 1.1.1.5.2 Users shall be able to create annotations for a node.
-		* 1.1.1.5.3 Users shall be notified when their questions are replied.
-		* 1.1.1.5.4 Users shall be able to vote for nodes.
-        * 1.1.1.5.5 Users shall be able to vote for questions.
 
+	* 1.1.1.2 Basic users
+		* 1.1.1.2.1 Basic users shall be able to ask questions about a node.
+		* 1.1.1.2.2 Basic users shall be able to create annotations for a node.
+		* 1.1.1.2.3 Basic users shall be notified when their questions are replied.
+		* 1.1.1.2.4 Basic users shall be able to vote for nodes.
+                * 1.1.1.2.5 Basic users shall be able to vote for questions.
+                * 1.1.1.2.6 Basic users shall be able to perform the same actions as guests.
+
+	* 1.1.1.3 Contributors
+		* 1.1.1.3.1 Contributors shall be able to create nodes.
+		* 1.1.1.3.2 Contributors shall be able to link their nodes with existing nodes.
+		* 1.1.1.3.3 Contributors shall be notified.
+			* 1.1.1.3.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
+			* 1.1.1.3.3.2 Contributors shall be notified when his/her contribution is reviewed.
+			* 1.1.1.3.3.3 Contributors shall be notified when his/her objection is reviewed.
+			* 1.1.1.3.3.4 Contributors shall be notified when another contributor sends a collaboration request.
+			* 1.1.1.3.3.5 Contributors shall be notified when a user asks a question about his/her node.
+		* 1.1.1.3.4 Contributors shall be able to create annotations for a node.
+		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
+		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
+		* 1.1.1.3.7 Contributors shall be able to track the progress of their work and edit them.
+		* 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
+		
+	* 1.1.1.4 Reviewers
+		* 1.1.1.4.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
+		* 1.1.1.4.2 Reviewers shall be able to accept or reject the objections issued by contributors.
+		* 1.1.1.4.3 Reviewers shall be able to add annotations regarding to the review process.
+		* 1.1.1.4.4 Reviewers shall be able to perform the same actions as contributors.
+	
+	* 1.1.1.5 Admins
+		* 1.1.1.5.1 Admins shall be able to remove nodes or edges.
+		* 1.1.1.5.2 Admins shall be able to delete user accounts.
+		* 1.1.1.5.3 Admins shall be able to remove questions.
+        * 1.1.1.6.4 Admins shall be able to remove answers.
+     
+	
 * 1.1.2 User Interactions
 	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
 	* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
@@ -61,7 +65,7 @@
     
 
 * 1.1.3 Sign up & Login
-	* 1.1.3.1 Users shall provide their real names, e-mail adresses, passwords to sign up.
+	* 1.1.3.1 Users shall provide their real names, e-mail addresses, passwords to sign up.
 	* 1.1.3.2 E-mail addresses shall be unique.
 	* 1.1.3.3 User passwords shall meet safety criteria
 	* 1.1.3.4 E-mail addresses shall be confirmed.
@@ -77,6 +81,8 @@
 	* 1.1.4.6 Users shall be able to edit their own profile.
 	* 1.1.4.7 Users shall be able to edit their profile photos.
 	* 1.1.4.8 Users shall be able to turn on or off the notifications.
+
+ 
   
 ### 1.2 System Requirements
 * 1.2.1 Nodes
@@ -123,6 +129,15 @@
 * 1.2.7 Network Visualization
   * 1.2.7.1 The platform shall visualize the network.
 
+* 1.2.8 Notifications
+	* 1.2.8.1 Notifications shall include a message which contains information about the cause or reason behind it.
+	* 1.2.8.2 Notifications shall only be delivered to users who are directly concerned.
+	* 1.2.8.3 Notifications shall be sent immediately after the event that triggers them occurs.
+	* 1.2.8.4 Notifications should be sent only once.
+	* 1.2.8.5 Notifications shall be sent via e-mail if the chooses to receive notifications via e-mail.
+	* 1.2.8.6 Notifications shall be compatible with iOS and Android devices and optimized for mobile devices.
+	* 1.2.8.7 Notifications intended for mobile devices shall be sent as push notifications.
+ 
 ## 2. Non-functional Requirements
 * 2.1 Availability
 	* 2.1.1 The system shall be available in the English language.
