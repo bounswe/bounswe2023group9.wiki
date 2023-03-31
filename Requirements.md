@@ -1,4 +1,4 @@
-### Glossary 
+ ### Glossary 
 * **Node:** An object that stores any bit of knowledge which is referenceable by other nodes. It may be a theorem, conjecture, corollary, experience, observation, proof, law, formula.
 * **Edge:** A reference or link between nodes.
 * **Contributor:** A user who can submit nodes, link external or internal materials to nodes, ask and answer questions after being authenticated.
@@ -21,12 +21,12 @@
   	    * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
 
 	* 1.1.1.2 Basic users
-		* 1.1.1.2.1 Basic users shall be able to ask questions about a node.
-		* 1.1.1.2.2 Basic users shall be able to create annotations for a node.
-		* 1.1.1.2.3 Basic users shall be notified when their questions are replied.
-		* 1.1.1.2.4 Basic users shall be able to vote for nodes.
-                * 1.1.1.2.5 Basic users shall be able to vote for questions.
-                * 1.1.1.2.6 Basic users shall be able to perform the same actions as guests.
+	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node.
+	    * 1.1.1.2.2 Basic users shall be able to create annotations for a node.
+	    * 1.1.1.2.3 Basic users shall be notified when their questions are replied.
+	    * 1.1.1.2.4 Basic users shall be able to vote for nodes.
+        * 1.1.1.2.5 Basic users shall be able to vote for questions.
+        * 1.1.1.2.6 Basic users shall be able to perform the same actions as guests.
 
 	* 1.1.1.3 Contributors
 		* 1.1.1.3.1 Contributors shall be able to create nodes.
