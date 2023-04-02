@@ -7,7 +7,7 @@
 
 ## Pre-Conditions
 * Not registered to the system
-* Doesn’t know anything about high energy physics
+* Doesn’t know anything about Central Limit Theorem
 
 ## Scenario
 * Hears about the website and wants to have a look
@@ -35,19 +35,15 @@
 See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 
 ## Mock-up
-<img src="https://user-images.githubusercontent.com/116172062/226211262-7205efc2-124b-4a32-8f5d-1ab3b3613184.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210901-c19aaeec-595a-4289-8147-5fc9b5317eaf.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210903-3b9fd65b-83ad-4edd-bffc-34b599ea7173.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210904-7e3cbcdc-d2b2-4904-b724-5ce62b7e2e53.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226211819-4e24db96-a249-48ef-823c-bd6288937207.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226211878-add954cb-62d6-4d44-820b-4e11dda7e5e2.png" width="600px;">
-<br/>
-<img src="https://user-images.githubusercontent.com/116172062/226210910-6fa827de-d48d-4747-bdce-0d4815577627.png" width="600px;">
-<br/>
+
+![1](https://user-images.githubusercontent.com/104701041/229378833-db04fb75-765c-42e4-9251-597a9b018cf3.jpg)
+![2](https://user-images.githubusercontent.com/104701041/229378841-73980b24-5209-4358-b994-237cbd5fee82.jpg)
+![3](https://user-images.githubusercontent.com/104701041/229378843-1ee009e2-7256-45d2-97d6-7ea66d3deab2.jpg)
+![4](https://user-images.githubusercontent.com/104701041/229378847-d2d8418a-dea4-474e-b688-30c3d5c15900.jpg)
+![5](https://user-images.githubusercontent.com/104701041/229378851-e9544174-b281-430a-90d8-ba130a93a292.jpg)
+![6](https://user-images.githubusercontent.com/104701041/229378854-e45bed87-f371-483b-8479-022e4d8a8fdc.jpg)
+![7](https://user-images.githubusercontent.com/104701041/229378857-ff450292-30c1-41b6-8ce2-067bcfffe03e.jpg)
+
+
 
 
