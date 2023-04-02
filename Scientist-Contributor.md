@@ -1,12 +1,12 @@
 ### User Profile
 
-| <img src="https://user-images.githubusercontent.com/93345336/226108104-3e643c31-879b-4216-b3ce-c38d1fbaaabd.jpg" alt="Meave Roberts" width="200px;">| Meave Roberts <br/> Scientist/Researcher <br/> Female <br/> Scientist work in a University/Institute <br/> She does high energy physics <br/> She wants to do research | 
+| <img src="https://user-images.githubusercontent.com/93345336/226108104-3e643c31-879b-4216-b3ce-c38d1fbaaabd.jpg" alt="Meave Roberts" width="200px;">| Meave Roberts <br/> Scientist/Researcher <br/> Female <br/> Scientist work in a University/Institute <br/> She does Math <br/> She wants to do research | 
 | :-- | :-- |
 
 ## Goals
 * Wants to sign up for the service
 * Looks at the latest graph of her field to pick a topic to work on
-* After picking the topic she will create a node/workspace(the private one) to start working
+* After picking the topic she will create workspace to start working
 * She lacks some equipment in her lab so she wants to reach out to others in her field for collaborations(She doesn’t know this at first)
 * After months of research, she wants to publish her findings and add a node to the graph
 
@@ -21,11 +21,12 @@
 * Types her field of research to the search bar, and website shows the latest version of the graph of her field of study
 * Zooms in(the graph is quite large) and starts looking for a topic to extend
 * After selecting a topic to do research, creates a workspaces linked to the topic she selected, system quickly updates the graph and adds a indicator that she has started working on this topic
-* Also adds couple of her colleagues from her lab to the workspace
+* Posts her theorem for everyone to see and try to prove
+* Adds couple of her colleagues from her lab to the workspace so that they can contribute
 * They log their progress to the workspace periodically so that people that will extend their work can see their thought process
-* After a while, they realize that they need to use a hadron collider to continue their research, so they find some people at CERN that have access to the collider and send them a request using the system
-* One scientist who works at CERN accepts their request and he gets added to the workspace as a collaborator
-* With his contribution, research continues and after some time they get the final results and send their findings to review to be published
+* After a while, they realize that they encounter something they can't solve so they start seeking support by sending collaboration requests
+* One scientist who works at a foreign university accepts their request and gets added to the workspace as a collaborator
+* With his contribution, they solve the issue and after some time they put together their final results as a proof to the theorem and send their findings to review to be published
 * After some back and forth with the reviewers the results get published and added to the related graph as nodes/a node
 
 ## Criteria
@@ -47,19 +48,22 @@ See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirement
 ## Mock-up
 ![Untitled Diagram-Page-2 (2)](https://user-images.githubusercontent.com/104701041/226205598-9f2fb644-acae-4cbe-8de4-c9c616892fc1.jpg)
 
-![Untitled Diagram-Page-2 (3)](https://user-images.githubusercontent.com/104701041/226205665-6b373560-60ed-4c3d-8178-c83e899abdc8.jpg)
-![Untitled Diagram-Page-2 (4)](https://user-images.githubusercontent.com/104701041/226205672-c1014998-0e0a-4d21-b89e-ad37c6b4319f.jpg)
-![Untitled Diagram-Page-2 (5)](https://user-images.githubusercontent.com/104701041/226205674-734eed2a-6098-4717-8f42-aa881a985992.jpg)
-![Untitled Diagram-Page-2 (7)](https://user-images.githubusercontent.com/104701041/226205682-03e23ffe-02bc-4969-b944-c137f8008075.jpg)
-![Workspace-Page-2](https://user-images.githubusercontent.com/104701041/226205687-c0eca21f-542f-44c5-a102-d39830116e5c.jpg)
-![Workspace-Page-2 (1)](https://user-images.githubusercontent.com/104701041/226205690-63d11692-da6c-4d82-bec4-8a4a4c63eaa2.jpg)
-![Workspace-Page-2 (2)](https://user-images.githubusercontent.com/104701041/226205692-d4a86ad0-b191-45d1-9778-b4fce9fd9233.jpg)
-![Workspace-Page-2 (3)](https://user-images.githubusercontent.com/104701041/226205699-b5baa4ba-12a5-43be-bd42-bad8c824710c.jpg)
-![Workspace-Page-2 (4)](https://user-images.githubusercontent.com/104701041/226205702-eb358d90-f6bd-492e-b1fa-566d8f0bb47d.jpg)
-![Workspace-Page-2 (5)](https://user-images.githubusercontent.com/104701041/226205705-7faecb4f-5d1c-44f8-986c-8645e8876d72.jpg)
-![Workspace-Page-2 (6)](https://user-images.githubusercontent.com/104701041/226205725-0e458672-c1f7-45e8-b48c-99515bf87a54.jpg)
-![Workspace-Page-2 (7)](https://user-images.githubusercontent.com/104701041/226205728-06bb9be1-57cc-4911-aa31-8b71938e4abc.jpg)
-![Workspace-Page-2 (8)](https://user-images.githubusercontent.com/104701041/226205735-2abb22e1-17d8-4913-afde-ea66a28460c8.jpg)
-![Workspace-Page-2 (9)](https://user-images.githubusercontent.com/104701041/226205737-bd1a66b2-9932-49c0-9bb2-00461f73e7ba.jpg)
-![Workspace-Page-2 (10)](https://user-images.githubusercontent.com/104701041/226205739-08c2ddd0-d111-423c-b896-55b826fd7cf4.jpg)
-![Workspace-Page-2 (11)](https://user-images.githubusercontent.com/104701041/226205741-05f1e850-ae2c-451c-94a6-714c15490b64.jpg)
+![1](https://user-images.githubusercontent.com/104701041/229378373-c8075c54-264f-435d-90f6-6e6413fa3023.jpg)
+![2](https://user-images.githubusercontent.com/104701041/229378382-fae3aac8-c4ab-4edb-a851-3cffbd9325d4.jpg)
+![3](https://user-images.githubusercontent.com/104701041/229378385-497c35b2-edf2-41f6-9022-15d55653acd5.jpg)
+![4](https://user-images.githubusercontent.com/104701041/229378386-25b42795-7515-40ae-87e9-1879e271313b.jpg)
+![5](https://user-images.githubusercontent.com/104701041/229378391-09c01652-4a59-48d5-8360-9a4816c0cf1e.jpg)
+![6](https://user-images.githubusercontent.com/104701041/229378394-207bf1b4-c1c7-44be-91f4-b2b79bdeff43.jpg)
+![7](https://user-images.githubusercontent.com/104701041/229378395-6b17b787-7a22-4a21-b9eb-4d81ed1c37e2.jpg)
+![8](https://user-images.githubusercontent.com/104701041/229378399-ad52f359-f753-4a1c-834a-bb679a267af1.jpg)
+![9](https://user-images.githubusercontent.com/104701041/229378402-676d750b-70e7-4e3d-b82e-4c4910d30719.jpg)
+![10](https://user-images.githubusercontent.com/104701041/229378403-fbd21371-3194-4015-b3f1-7dc5939c6160.jpg)
+![11](https://user-images.githubusercontent.com/104701041/229378405-5c6c59d4-15ba-452e-b074-1e39e5508368.jpg)
+![12](https://user-images.githubusercontent.com/104701041/229378407-22b9c60d-c69b-40cd-b5a6-9e96a727b58b.jpg)
+![13](https://user-images.githubusercontent.com/104701041/229378408-0501df2b-075d-44a6-b56c-f8d1ecc11523.jpg)
+![14](https://user-images.githubusercontent.com/104701041/229378410-4e2414a2-26b0-4173-97fa-ae9f3e65b31d.jpg)
+![15](https://user-images.githubusercontent.com/104701041/229378413-4a02f3a8-7a7e-4b70-a298-078bca6cc19a.jpg)
+![16](https://user-images.githubusercontent.com/104701041/229378417-b49cb890-9ad8-4219-9c9e-95af426eb638.jpg)
+![17](https://user-images.githubusercontent.com/104701041/229378418-cb0f77a0-d9de-4af1-be72-e7500596079f.jpg)
+![18](https://user-images.githubusercontent.com/104701041/229378419-98500024-37e2-42af-a7be-5b09eaabab02.jpg)
+![19](https://user-images.githubusercontent.com/104701041/229378421-4be41f97-26fe-4d1e-b3de-bf959ea82ea7.jpg)
