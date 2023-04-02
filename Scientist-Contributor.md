@@ -21,7 +21,7 @@
 * Types her field of research to the search bar, and website shows the latest version of the graph of her field of study
 * Zooms in(the graph is quite large) and starts looking for a topic to extend
 * After selecting a topic to do research, creates a workspaces linked to the topic she selected, system quickly updates the graph and adds a indicator that she has started working on this topic
-* Posts her theorem for everyone to see and try to prove
+* Posts her theorem for everyone to see and try to prove knowing someone else can prove her theorem using another method and add it to the system
 * Adds couple of her colleagues from her lab to the workspace so that they can contribute
 * They log their progress to the workspace periodically so that people that will extend their work can see their thought process
 * After a while, they realize that they encounter something they can't solve so they start seeking support by sending collaboration requests
