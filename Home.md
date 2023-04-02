@@ -36,6 +36,7 @@ Here are some examples of how different types of users might interact with our p
 - [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
 - [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
 - [Guest User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
+- [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
 ## 📋 Templates
 We have created some templates to help you contribute to our project:
