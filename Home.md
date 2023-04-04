@@ -27,6 +27,7 @@ Stay up-to-date with our project's progress by visiting our meeting notes where 
 - [CmpE352 Meeting #3](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%233)
 - [CmpE352 Meeting #4](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%234)
 - [CmpE352 Meeting #5](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
+- [CmpE352 Meeting #6](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%236)
 
 ## 🔍 Useful Research Links
 Here are some links to useful research that we have found:
