@@ -43,7 +43,7 @@
 | 3 | Class Diagrams - Annotation | Leyla Yayladere, Ali Mert Geben |  | 08/04/2023 |
 | 4 | Class Diagrams - Notifications | Leyla Yayladere, Ali Mert Geben |  | 08/04/2023 |
 | 5 | Class Diagrams - Workspace | Hakan Aktaş, Ahmet Abdullah Susuz |  | 08/04/2023 |
-| 6 | Class Diagrams - Request | Hakan Aktaş, Ahmet Abdullah Susuz |  | 08/04/2023 |
+| 6 | Class Diagrams - Request | Rafet Oğuz Pançuk |  | 08/04/2023 |
 | 7 | Class Diagrams - Node | Ahmed Bera Pay, Zülal Molla |  | 08/04/2023 |
 | 8 | Class Diagrams - Search | Leyla Yayladere, Ali Mert Geben |  | 08/04/2023 |
 | 9 | Class Diagrams - Semantic Tag | Leyla Yayladere, Ali Mert Geben |  | 08/04/2023 |
