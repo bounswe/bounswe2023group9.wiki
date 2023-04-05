@@ -23,10 +23,8 @@
 	* 1.1.1.2 Basic users
 	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node.
 	    * 1.1.1.2.2 Basic users shall be able to create annotations for a node.
-	    * 1.1.1.2.3 Basic users shall be notified when their questions are replied.
-	    * 1.1.1.2.4 Basic users shall be able to vote for nodes.
-        * 1.1.1.2.5 Basic users shall be able to vote for questions.
-        * 1.1.1.2.6 Basic users shall be able to perform the same actions as guests.
+	    * 1.1.1.2.3 Basic users shall be notified when their questions are replied. 
+        * 1.1.1.2.4 Basic users shall be able to perform the same actions as guests.
 
 	* 1.1.1.3 Contributors
 		* 1.1.1.3.1 Contributors shall be able to create nodes.
@@ -51,9 +49,9 @@
 	
 	* 1.1.1.5 Admins
 		* 1.1.1.5.1 Admins shall be able to remove nodes or edges.
-		* 1.1.1.5.2 Admins shall be able to delete user accounts.
-		* 1.1.1.5.3 Admins shall be able to remove questions.
-        * 1.1.1.6.4 Admins shall be able to remove answers.
+ 		* 1.1.1.5.2 Admins shall be able to delete user accounts.
+ 		* 1.1.1.5.3 Admins shall be able to remove questions.
+                * 1.1.1.5.4 Admins shall be able to remove answers.
      
 	
 * 1.1.2 User Interactions
@@ -102,7 +100,6 @@
 * 1.2.3 Questions
 	* 1.2.3.1 Questions shall be sorted either by date or by popularity.
 	* 1.2.3.2 Questions shall be repliable by the contributors of the node.
-	* 1.2.3.3 Questions shall be votable by users.
 * 1.2.4 Annotations
 	* 1.2.4.1 Annotations shall be added by contributors of the node.
 	* 1.2.4.2 Annotations should be sorted by their date.
@@ -118,9 +115,8 @@
 	* 1.2.5.3 Sorting
 		* 1.2.5.3.1 Nodes shall be sorted by their date.
 		* 1.2.5.3.2 Nodes shall be sorted by their popularity.
-			* 1.2.5.3.2.1 Nodes shall be sorted by their votes.
-			* 1.2.5.3.2.2 Nodes shall be sorted by their visits.
-			* 1.2.5.3.2.3 Nodes shall be sorted by their number of references.
+			* 1.2.5.3.2.1 Nodes shall be sorted by their visits.
+			* 1.2.5.3.2.2 Nodes shall be sorted by their number of references.
 
 * 1.2.6 Scientific Process Tracking
 	* The platform shall allow contributors to share the status of a node where scientific development is being conducted.
