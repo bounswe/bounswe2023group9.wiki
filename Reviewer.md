@@ -29,3 +29,16 @@ See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirement
 ![4](https://user-images.githubusercontent.com/104701041/229379038-09df89ac-ec81-4ed2-af2e-66b4f152ce0c.jpg)
 ![5](https://user-images.githubusercontent.com/104701041/229379041-8f6022ce-4012-4514-9c03-67437dbd4813.jpg)
 ![6](https://user-images.githubusercontent.com/104701041/229379045-bbf62433-acc9-401e-8d3f-9a1f9218d179.jpg)
+
+# Mock-up for Mobile Devices
+
+![ReviewerWorkspaces1](https://user-images.githubusercontent.com/111250696/230225558-859c9a90-f5eb-4fcb-8591-b5d4f13f315d.png)
+![ReviewerWorkspaces2](https://user-images.githubusercontent.com/111250696/230225569-ef7fcc33-1d09-4b7f-9411-39b56bf977c0.png)
+![ReviewerWorkspaces3](https://user-images.githubusercontent.com/111250696/230225585-abf3f31c-7a27-4d84-b60d-747115b8ea1d.png)
+![ReviewerWorkspaces4](https://user-images.githubusercontent.com/111250696/230225598-0464fd70-9696-4599-9543-2b9b971d8ad8.png)
+![ReviewerWorkspaces5](https://user-images.githubusercontent.com/111250696/230225613-89f1c667-68a9-4757-b44b-89cd3bc8ab68.png)
+![ReviewerWorkspaces6](https://user-images.githubusercontent.com/111250696/230225635-98e18543-c91d-4754-9f14-849d34a0168f.png)
+
+
+
+
