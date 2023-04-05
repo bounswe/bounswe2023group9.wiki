@@ -67,3 +67,35 @@ See [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirement
 ![17](https://user-images.githubusercontent.com/104701041/229378418-cb0f77a0-d9de-4af1-be72-e7500596079f.jpg)
 ![18](https://user-images.githubusercontent.com/104701041/229378419-98500024-37e2-42af-a7be-5b09eaabab02.jpg)
 ![19](https://user-images.githubusercontent.com/104701041/229378421-4be41f97-26fe-4d1e-b3de-bf959ea82ea7.jpg)
+
+## Mock-up for Mobile Devices
+
+![Homepage](https://user-images.githubusercontent.com/111250696/230225943-cde691ba-2f0e-4db0-bd2c-8af1fdcfe546.png)
+![Contributor Exp1](https://user-images.githubusercontent.com/111250696/230226007-64313517-fcb1-42dd-97fd-b4fe59f96ac6.png)
+![Contributor Exp2](https://user-images.githubusercontent.com/111250696/230226017-b6f30dbc-cea6-415e-90d7-ab4c7e9f2999.png)
+![Login Contributor1](https://user-images.githubusercontent.com/111250696/230226059-ff482fdf-321e-4a30-b2f9-b4a722fb0762.png)
+![Login Contributor2](https://user-images.githubusercontent.com/111250696/230226084-1247bcf6-4552-4e1b-991b-ba07db0cf035.png)
+![Sign Up Contributor1](https://user-images.githubusercontent.com/111250696/230226106-739d96fc-0693-47a6-ad25-f43f998c229d.png)
+![Sign Up Contributor2](https://user-images.githubusercontent.com/111250696/230226122-2e230229-d232-4d38-a86a-eb29725f742c.png)
+![Workspaces1](https://user-images.githubusercontent.com/111250696/230226202-5f07d325-5eee-4948-aa82-e7caccc52923.png)
+![Workspaces2](https://user-images.githubusercontent.com/111250696/230226242-a73a6315-5426-43e0-a81e-7a2122c355b6.png)
+![Workspaces3](https://user-images.githubusercontent.com/111250696/230226251-0b5ea305-d4cd-406e-973c-8e40d70950fb.png)
+![Workspaces4](https://user-images.githubusercontent.com/111250696/230226256-26b71d4d-33ba-4d5b-85d1-a4d9c4424819.png)
+![Workspaces5](https://user-images.githubusercontent.com/111250696/230226275-10427fa8-3cc3-4236-b4b7-1072a5f1fdf3.png)
+![Workspaces6](https://user-images.githubusercontent.com/111250696/230226280-7966f6a8-1bd0-4ca7-a387-84abab925c6b.png)
+![Workspaces7](https://user-images.githubusercontent.com/111250696/230226287-3ceee7da-4b5d-4015-b740-a675ce7ec39b.png)
+![Workspaces8](https://user-images.githubusercontent.com/111250696/230226303-86a67198-f972-43ba-841b-be44301e7080.png)
+![Workspaces9](https://user-images.githubusercontent.com/111250696/230226313-b2661874-193b-4f04-b59c-ce9b9498d027.png)
+![Workspaces10](https://user-images.githubusercontent.com/111250696/230226326-78a76c0f-076d-4e62-96b6-39a3432969c5.png)
+![Workspaces11](https://user-images.githubusercontent.com/111250696/230226336-3e2101aa-b299-4fe8-871e-b47ba5dff071.png)
+
+
+
+
+
+
+
+
+
+
+
