@@ -12,7 +12,7 @@
 
 - [ ] Ahmed Bera Pay
 - [x] Ahmet Abdullah Susuz
-- [ ] Ali Mert Geben
+- [x] Ali Mert Geben
 - [ ] Arda Arslan
 - [ ] Hakan Emre Aktaş
 - [ ] Leyla Yayladere
