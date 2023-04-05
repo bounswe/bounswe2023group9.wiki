@@ -38,7 +38,7 @@
 | # | **Details** | **Assignee(s)** | **Related Issue** | **Deadline** |
 |-----------------|------------------|------------------|------------------|------------------|
 | 1 | Revision of the High Level Mock-ups | Hakan Emre Aktaş | [#32](https://github.com/bounswe/bounswe2023group9/issues/32) | 04/04/2023 |
-| 2 | Creation of the High Level Mock-ups for Mobile | Zülal Molla |  | 04/04/2023 |
+| 2 | Creation of the High Level Mock-ups for Mobile | Zülal Molla | [#36](https://github.com/bounswe/bounswe2023group9/issues/36) | 04/04/2023 |
 | 3 | Use Case Diagrams - Guest | Abdullah Susuz | [#30](https://github.com/bounswe/bounswe2023group9/issues/30) | 04/04/2023 |
 | 4 | Use Case Diagrams - Basic User | Ahmed Bera Pay, Leyla Yayladere | [#29](https://github.com/bounswe/bounswe2023group9/issues/29) | 04/04/2023 |
 | 5 | Use Case Diagrams - Contributor  | Ali Mert Geben, Arda Arslan, Ömer Şükrü Uyduran | [#27](https://github.com/bounswe/bounswe2023group9/issues/27) | 04/04/2023 |
