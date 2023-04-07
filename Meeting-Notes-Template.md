@@ -20,7 +20,6 @@
 - [ ] Mehmet Süzer 
 - [ ] Rafet Oğuz Pançuk 
 - [ ] Ömer Şükrü Uyduran 
-- [ ] Ufuk Altunbulak
 - [ ] Zülal Molla 
 
 ## Agenda Items
