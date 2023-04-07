@@ -39,6 +39,10 @@ They only have a website and don't have a mobile application.
 
 They also don't have measurable ratings. They do have a [twitter page](https://twitter.com/ConnectedPapers) with a lot of good feedback.
 
+## Credits
+
+Research done by [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas)
+
 ***
 
 # [CiteSpace](https://citespace.podia.com/exemplars) 
@@ -77,7 +81,9 @@ CiteSpace offers both a desktop application and a web-based version. However, th
 
 Although there are only a few reviews on [SourceForge](https://sourceforge.net/projects/citespace/reviews/), CiteSpace has been downloaded around 9k times this week on SourceForge.
 
+## Credits
 
+Research done by [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
 
 
