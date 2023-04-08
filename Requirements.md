@@ -18,11 +18,11 @@
 	* 1.1.1.1 Guests
    	    * 1.1.1.1.1 Guests shall be able to view the nodes and reference edges.
    	    * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
-  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers and annotations for each node.
+  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers and public annotations of each node.
 
 	* 1.1.1.2 Basic users
 	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node.
-	    * 1.1.1.2.2 Basic users shall be able to create annotations for a node.
+	    * 1.1.1.2.2 Basic users shall be able to create private annotations for a node.
 	    * 1.1.1.2.3 Basic users shall be notified when their questions are replied. 
         * 1.1.1.2.4 Basic users shall be able to perform the same actions as guests.
 
@@ -35,7 +35,7 @@
 			* 1.1.1.3.3.3 Contributors shall be notified when his/her objection is reviewed.
 			* 1.1.1.3.3.4 Contributors shall be notified when another contributor sends a collaboration request.
 			* 1.1.1.3.3.5 Contributors shall be notified when a user asks a question about his/her node.
-		* 1.1.1.3.4 Contributors shall be able to create annotations for a node.
+		* 1.1.1.3.4 Contributors shall be able to create public annotations for the nodes they create.
 		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their work and edit them.
@@ -101,9 +101,10 @@
 	* 1.2.3.1 Questions shall be sorted either by date or by popularity.
 	* 1.2.3.2 Questions shall be repliable by the contributors of the node.
 * 1.2.4 Annotations
-	* 1.2.4.1 Annotations shall be added by contributors of the node.
-	* 1.2.4.2 Annotations should be sorted by their date.
-
+	* 1.2.4.1 Public annotations should be visible to anyone.
+	* 1.2.4.2 Private annotations should be visible only to their creator.
+	* 1.2.4.3 Annotations should be sorted by their date.
+        
 * 1.2.5 Search
 	* 1.2.5.1 Searching
 		* 1.2.5.1.1 The platform shall allow users to search for users, nodes, comments under a node.
