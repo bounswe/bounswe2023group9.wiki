@@ -29,6 +29,8 @@ Overall description of the responsibilities that I took:
 
 ### Main contributions 
 Overall description of my contributions to the project until the Milestone #1:
+* Preparation of personal Wiki page. [Issue #1](https://github.com/bounswe/bounswe2023group9/issues/1)
+* Research about a GitHub repository that I like. [Issue #2](https://github.com/bounswe/bounswe2023group9/issues/2)
 * Documentation of the project requirements. [Issue #12](https://github.com/bounswe/bounswe2023group9/issues/12)
 * Documentation of Meeting #2 notes. [Issue #15](https://github.com/bounswe/bounswe2023group9/issues/15)
 * Preparation of the use case diagrams for Basic Users including the following use cases: [Issue #29](https://github.com/bounswe/bounswe2023group9/issues/29)
@@ -39,22 +41,20 @@ Overall description of my contributions to the project until the Milestone #1:
     * View own profile page
     * Log in
     * Log out
+* Contribution to a discussion about annotation requirements. [Issue #33](https://github.com/bounswe/bounswe2023group9/issues/33)
 * Preparation of the following class diagrams: [Issue #37](https://github.com/bounswe/bounswe2023group9/issues/37)
     * Node class [Issue #46](https://github.com/bounswe/bounswe2023group9/issues/46)
-    * Question class [Issue #56](https://github.com/bounswe/bounswe2023group9/issues/56)
-    * Proof class [Issue #49](https://github.com/bounswe/bounswe2023group9/issues/49)
     * Theorem class Issue [Issue #47](https://github.com/bounswe/bounswe2023group9/issues/47)
+    * Proof class [Issue #49](https://github.com/bounswe/bounswe2023group9/issues/49)
+    * Question class [Issue #56](https://github.com/bounswe/bounswe2023group9/issues/56)
 * Preparation of the sequence diagrams for Basic User use cases: [Issue #60](https://github.com/bounswe/bounswe2023group9/issues/60)
     * Create annotation
     * Log out
     * View own profile page
     * Get notifications
-* Attending to weekly meetings
-* Preparation of personal Wiki page
 * Preparation of Individual Contribution Report. [Issue #65](https://github.com/bounswe/bounswe2023group9/issues/65)
-* Contribution to a discussion about annotation requirements. [Issue #33](https://github.com/bounswe/bounswe2023group9/issues/33)
 ### Management related significant issues
 My issues that contribute to the management of our software project:
-* Preparation of Individual Contribution Reports. [Issue #64](https://github.com/bounswe/bounswe2023group9/issues/64)
-* Preparation of the class diagram for Question class. [Issue #56](https://github.com/bounswe/bounswe2023group9/issues/56)
 * Adding Meeting #3 notes [Issue #17](https://github.com/bounswe/bounswe2023group9/issues/17)
+* Preparation of the class diagram for Question class. [Issue #56](https://github.com/bounswe/bounswe2023group9/issues/56)
+* Preparation of Individual Contribution Reports. [Issue #64](https://github.com/bounswe/bounswe2023group9/issues/64)
