@@ -53,8 +53,10 @@ Overall description of my contributions to the project until the Milestone #1:
     * View own profile page
     * Get notifications
 * Preparation of Individual Contribution Report. [Issue #65](https://github.com/bounswe/bounswe2023group9/issues/65)
+* Evaluation of UML Diagrams. [Issue #86](https://github.com/bounswe/bounswe2023group9/issues/86)
 ### Management related significant issues
 My issues that contribute to the management of our software project:
 * Adding Meeting #3 notes [Issue #17](https://github.com/bounswe/bounswe2023group9/issues/17)
 * Preparation of the class diagram for Question class. [Issue #56](https://github.com/bounswe/bounswe2023group9/issues/56)
 * Preparation of Individual Contribution Reports. [Issue #64](https://github.com/bounswe/bounswe2023group9/issues/64)
+* Evaluation of UML Diagrams. [Issue #86](https://github.com/bounswe/bounswe2023group9/issues/86)
