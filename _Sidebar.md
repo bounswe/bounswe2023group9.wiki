@@ -41,7 +41,7 @@
 * [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
 ## 🎯 Milestones
-* [Milestone#1](https://github.com/bounswe/bounswe2023group9/wiki/Milestone%231)
+* [Milestone 1 report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone%231)
 
 ## 📃 Individual Contribution Reports
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
