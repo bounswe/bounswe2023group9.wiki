@@ -1,3 +1,17 @@
+# Introduction
+
+Welcome to milestone 1 report of bounswe2023group9! We are a group of enthusiastic students of CmpE352 Introduction to Software Engineering course, committed to designing and implementing a collaborative science platform that facilitates sharing, discussing and co-creating scientific knowledge. Our team members that have contributed to the project:
+
+* [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas)
+* [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay)
+* [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-%C5%9E%C3%BCkr%C3%BC-Uyduran)
+* [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-S%C3%BCzer)
+* [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz)
+* [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Ali-Mert-Geben)
+* [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/O%C4%9Fuz-Pan%C3%A7uk)
+* [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan)
+* [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla)
+* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
 # 1. Executive Summary
 
