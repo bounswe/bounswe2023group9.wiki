@@ -1,7 +1,5 @@
 ## Member
-Ömer Şükrü Uyduran
-2018400234
-Group 9 of CMPE352
+I am Ömer Şükrü Uyduran, a member of Group 9 of CMPE352, and a Computer Engineering student at Boğaziçi University.
 
 ## Responsibilities
 * Attending the weekly meetings
