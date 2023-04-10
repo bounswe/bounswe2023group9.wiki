@@ -40,6 +40,10 @@
 * [Guest User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
 * [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
+## 📊 Diagrams
+* [Use Case Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Use-Case-Diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram)
+
 ## 🎯 Milestone Deliverables
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
 
