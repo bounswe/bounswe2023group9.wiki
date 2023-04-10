@@ -189,8 +189,17 @@ Our project repository is named “bounswe2023group9”. It includes a README fi
 ## 7.2   Requirements:
 
 ### 7.2.1 Software Requirement Specification
+The Software Requirement Specifications can be found in the [Requirements Page](https://github.com/bounswe/bounswe2023group9/wiki/Requirements) in detail with its glossary.
 
 ### 7.2.2 Scenarios, and Mockups
+
+We have seperated them into 4 according to the user types.
+All of them can be seen in their pages:
+
+* [Guest to Normal User](https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
+* [Scientist Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
+* [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
+* [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
 
 ## 7.3 Software design documents in UML
 
