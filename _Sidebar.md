@@ -43,7 +43,7 @@
 ## 📃 Individual Contribution Reports
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
-
+* [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
 
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
