@@ -263,6 +263,17 @@ All of them can be seen in their pages:
 
 ## 7.4 Project Plan
 
+![Bounswe2023group9_Page_1](https://user-images.githubusercontent.com/104701041/230968775-f4cf5e23-8231-4da6-855f-db31f0feb1a8.jpg)
+![Bounswe2023group9_Page_2](https://user-images.githubusercontent.com/104701041/230968801-9954eff9-2a63-4b83-b752-0073a11afea0.jpg)
+![Bounswe2023group9_Page_3](https://user-images.githubusercontent.com/104701041/230968807-e1b410a7-8fc7-45ed-8a1f-7a083228ab6d.jpg)
+![Bounswe2023group9_Page_4](https://user-images.githubusercontent.com/104701041/230968813-5a480d5e-daaf-41c8-9768-2e820f9e3c82.jpg)
+![Bounswe2023group9_Page_5](https://user-images.githubusercontent.com/104701041/230968820-8b62a8d3-bbb6-4f52-8a69-f2bebf62f28f.jpg)
+![Bounswe2023group9_Page_6](https://user-images.githubusercontent.com/104701041/230968829-d1975741-b199-48b3-b9a5-071a10111b24.jpg)
+![Bounswe2023group9_Page_7](https://user-images.githubusercontent.com/104701041/230968840-cc3a3cf7-112b-4783-b31d-183190bff3ab.jpg)
+![Bounswe2023group9_Page_8](https://user-images.githubusercontent.com/104701041/230968858-35f9b0e5-9456-48e1-bf88-2fa5151a2ef3.jpg)
+![Bounswe2023group9_Page_9](https://user-images.githubusercontent.com/104701041/230968864-a13e3521-ee07-4dde-bdeb-36244dbeabe9.jpg)
+
+
 ## 7.5 RAM (Responsibility Assignment Matrix)
 
 ![RAM_Page_1](https://user-images.githubusercontent.com/104701041/230967674-b49e8201-4e2f-400a-9eb0-40d7420cc57b.jpg)
