@@ -49,6 +49,7 @@
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
 * [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/Individiual-Contribution-Report-Of-Oğuz-Pançuk)
+* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Leyla-Yayladere)
 
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
