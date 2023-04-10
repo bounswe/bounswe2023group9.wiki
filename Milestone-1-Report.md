@@ -220,14 +220,15 @@ However, some of the issues were not properly closed in time. Also, review reque
 # 6. Individual Contributions Reports
 
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
+* [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Arda-Arslan)
 * [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ali-Mert-Geben)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
 * [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/Individiual-Contribution-Report-Of-Oğuz-Pançuk)
 * [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
-* [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
-* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Leyla-Yayladere)
-* [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Arda-Arslan)
 * [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-By-Ahmet-Abdullah-Susuz)
+* [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
+
+* [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Leyla-Yayladere)
 
 
 ***
