@@ -172,6 +172,12 @@ However, some of the issues were not properly closed in time. Also, review reque
 
 # 6. Individual Contributions Reports
 
+* [Ahmet Bera PAY](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
+* [Ali Mert GEBEN](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ali-Mert-Geben)
+* [Mehmet SÜZER](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-S%C3%BCzer)
+* [Oğuz PANÇUK](https://github.com/bounswe/bounswe2023group9/wiki/Individiual-Contribution-Report-Of-O%C4%9Fuz-Pan%C3%A7uk)
+* [Zülal MOLLA](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
+
 ***
 
 # 7. Deliverables
