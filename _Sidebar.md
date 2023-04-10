@@ -44,13 +44,14 @@
 * [Milestone 1 report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
 
 ## 📃 Individual Contribution Reports
-* [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
+* [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
 * [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ali-Mert-Geben)
-* [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
 * [Oğuz Pançuk](https://github.com/bounswe/bounswe2023group9/wiki/Individiual-Contribution-Report-Of-Oğuz-Pançuk)
+* [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
+* [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Leyla-Yayladere)
-* [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
+
 
 
 
