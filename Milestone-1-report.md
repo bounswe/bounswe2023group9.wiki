@@ -119,6 +119,11 @@ We used GitHub to assign issues and track progress. We documented our meeting mi
 Lastly, we started to use a common Notion workspace where we can keep drafts of our work.
 
 ## 3.6 Project Plan and RAM
+We prepared the Project Plan and RAM while preparing the Milestone report. For the RAM we created an excel spreadsheet with tasks accomplished by the team as rows and team members as columns. Everyone filled their own column to show whether they contributed or reviewed that task. We checked all the closed and open issues, revision history of wiki and notes taken during the meetings to gather the task history of our team.
+
+We used ProjectLibre to create the Project Plan. In the project plan we extended the information provided in the RAM by adding the time interval that each task has been accomplished. We also constructed a Gantt Chart to better visualize our progress. We didn’t include any future planning to the project report, because we didn’t know what we will do next for the project.
+
+While preparing the Project Plan and the RAM, we realized we didn’t do a good job of saving our progress to the repository. Some issues were left open due to the slow and (sometimes) ambiguous reviewing  process. Some issues were opened before they were due and some were opened after the issue had been resolved. We will try to avoid these mistakes in the future by introducing new standards and tracking methods to the team.
 
 ***
 
