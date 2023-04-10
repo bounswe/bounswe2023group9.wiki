@@ -41,7 +41,7 @@
 * [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
 ## 📃 Individual Contribution Reports
-* [Ahmet Bera PAY](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
+* [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ahmed-Bera-PAY)
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
 
 
