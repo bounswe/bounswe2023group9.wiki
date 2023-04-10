@@ -44,3 +44,4 @@
 ## 📄 Templates
 * [Personal Info Template](https://github.com/bounswe/bounswe2023group9/wiki/Personal-Information-Template)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2023group9/wiki/Meeting-Notes-Template)
+* [Individual Contribution Report Template](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-Template)
