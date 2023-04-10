@@ -49,7 +49,7 @@ Welcome to milestone 1 report of bounswe2023group9! We are a group of enthusiast
   * [7.1  Project repository](#71--project-repository)
   * [7.2   Requirements:](#72---requirements)
     + [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
-    + [7.2.2 Scenarios, and Mockups](#722-scenarios--and-mockups)
+    + [7.2.2 Scenarios, and Mockups](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-Report#722-scenarios-and-mockups)
   * [7.3 Software design documents in UML](#73-software-design-documents-in-uml)
     + [7.3.1 Use Case Diagrams](#731-use-case-diagrams)
     + [7.3.2 Class Diagrams](#732-class-diagrams)
