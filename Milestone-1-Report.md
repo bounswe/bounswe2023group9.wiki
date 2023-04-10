@@ -87,27 +87,8 @@ We created a RAM to indicate the contributors of completed tasks. Moreover, we c
 
 # 2. List and Status of Deliverables
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cc3ae66e-7fff-01c4-ef4c-75fa0f8c7c9a"><div dir="ltr" style="margin-left:0pt;" align="left">
+![Deliverables](https://user-images.githubusercontent.com/104701041/230965634-500d5b84-8f5e-414b-b9b8-d0d6607d7b5f.PNG)
 
-Name | Status
--- | --
-Up to Date Wiki Pages | Delivered
-Issue Tracking | Delivered
-Software Requirement Specification | Delivered
-Scenarios, and Mock-ups | Delivered
-Use Case Diagrams | Delivered
-Sequence Diagrams | Delivered
-Class Diagrams | Delivered
-Project Plan | Delivered
-RAM | Delivered
-Communication Plan | Delivered
-Milestone Report | Delivered
-
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 ***
 
@@ -286,21 +267,9 @@ All of them can be seen in their pages:
 
 ## 7.6 Communication Plan 
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-4fc72803-7fff-e6bf-fb96-6b1a140507bd"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Platform | Purpose | Time | Participants
--- | -- | -- | --
-Discord | General discussion of the tasks | Anytime | All team members
-Discord/Lounge | Weekly meeting | Every Wednesday between 20.00 - 21.30 | All team members
-Whatsapp | Emergency Communication | Anytime | All team members
-Github | Progress tracking | Anytime | All team members, TAs
-Notion | Task tracking and planning | Anytime | All team members
+![Communication](https://user-images.githubusercontent.com/104701041/230965757-26f812d2-3197-46f2-b109-d542c8f1e18d.PNG)
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 
 **Meeting Schedule/Agenda**
