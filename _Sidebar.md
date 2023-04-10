@@ -41,7 +41,7 @@
 * [Collaborator](https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
 ## 🎯 Milestone Deliverables
-* [Milestone 1 report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
 
 ## 📃 Individual Contribution Reports
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
