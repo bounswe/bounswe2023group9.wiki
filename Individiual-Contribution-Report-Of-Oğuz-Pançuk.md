@@ -37,7 +37,7 @@ I am a junior student at Boğaziçi University, studying Computer Science. I am 
 
 ## Main Contributions
 * Preparation of a personal wiki page [#1](https://github.com/bounswe/bounswe2023group9/issues/1)
-* Preparation of a research page of a repository on GitHub [2](https://github.com/bounswe/bounswe2023group9/issues/2)
+* Preparation of a research page of a repository on GitHub [#2](https://github.com/bounswe/bounswe2023group9/issues/2)
 * Documentation of Meeting #5 notes [#25](https://github.com/bounswe/bounswe2023group9/issues/25), [Meeting #5 Note](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
 * Preparation of the use case diagrams of reviewers [#28](https://github.com/bounswe/bounswe2023group9/issues/28)
     * Responding review requests
@@ -51,4 +51,4 @@ I am a junior student at Boğaziçi University, studying Computer Science. I am 
     * Editing review annotations
 
 ## Management Related Significant Issues
-* Documentation of Meeting #5 notes [#25](https://github.com/bounswe/bounswe2023group9/issues/25) [Meeting #5 Note](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
+* Documentation of Meeting #5 notes [#25](https://github.com/bounswe/bounswe2023group9/issues/25), [Meeting #5 Note](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
