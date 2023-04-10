@@ -13,6 +13,53 @@ Welcome to milestone 1 report of bounswe2023group9! We are a group of enthusiast
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 
+
+
+# Table of Contents
+
+- [1. Executive Summary](#1-executive-summary)
+  * [1.1 Project Description](#11-project-description)
+- [1.2 Project Status](#12-project-status)
+- [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
+- [3.Evaluation of Deliverables](#3evaluation-of-deliverables)
+  * [3.1 Project Repository](#31-project-repository)
+  * [3.2 Requirements](#32-requirements)
+  * [3.3 Scenarios and Mock-ups](#33-scenarios-and-mock-ups)
+  * [3.4 Software Design Documents in UML](#34-software-design-documents-in-uml)
+    + [3.4.1 Use Case Diagrams](#341-use-case-diagrams)
+    + [3.4.2 Class Diagrams](#342-class-diagrams)
+    + [3.4.3 Sequence Diagrams](#343-sequence-diagrams)
+  * [3.5 Communication Plan](#35-communication-plan)
+  * [3.6 Project Plan and RAM](#36-project-plan-and-ram)
+- [4. Evaluation of Tools](#4-evaluation-of-tools)
+  * [4.1 GitHub](#41-github)
+  * [4.2 Discord](#42-discord)
+  * [4.3 Whatsapp](#43-whatsapp)
+  * [4.4 Diagrams.net](#44-diagramsnet)
+  * [4.5 Figma](#45-figma)
+  * [4.6 Lucidchart](#46-lucidchart)
+  * [4.7 Notion](#47-notion)
+  * [4.8 Google Docs](#48-google-docs)
+- [5. Evaluation of Processes](#5-evaluation-of-processes)
+  * [5.1 Product Owner Meetings](#51-product-owner-meetings)
+  * [5.2 Team Meetings](#52-team-meetings)
+  * [5.3 Issue Creation](#53-issue-creation)
+- [6. Individual Contributions Reports](#6-individual-contributions-reports)
+- [7. Deliverables](#7-deliverables)
+  * [7.1  Project repository](#71--project-repository)
+  * [7.2   Requirements:](#72---requirements-)
+    + [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
+    + [7.2.2 Scenarios, and Mockups](#722-scenarios--and-mockups)
+  * [7.3 Software design documents in UML](#73-software-design-documents-in-uml)
+    + [7.3.1 Use Case Diagrams](#731-use-case-diagrams)
+    + [7.3.2 Class Diagrams](#732-class-diagrams)
+    + [7.3.3 Sequence Diagrams](#733-sequence-diagrams)
+  * [7.4 Project Plan](#74-project-plan)
+  * [7.5 RAM (Responsibility Assignment Matrix)](#75-ram--responsibility-assignment-matrix-)
+  * [7.6 Communication Plan](#76-communication-plan)
+
+
+
 # 1. Executive Summary
 
 ## 1.1 Project Description
