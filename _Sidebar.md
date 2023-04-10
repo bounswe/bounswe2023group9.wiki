@@ -43,6 +43,7 @@
 ## 📊 Diagrams
 * [Use Case Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2023group9/wiki/Sequence-Diagrams)
 
 ## 🎯 Milestone Deliverables
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
