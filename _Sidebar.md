@@ -27,12 +27,10 @@
 * [Meeting #7 | 05.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%237)
 * [Meeting #8 | 07.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%238)
 
-
 ## 🧾 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements)
 * [Similar Projects](https://github.com/bounswe/bounswe2023group9/wiki/Similar-Projects)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements)
-
 
 ## 🎦 Scenarios and Mock-ups
 * [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
@@ -48,7 +46,7 @@
 ## 🎯 Milestone Deliverables
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
 
-## 📃 Individual Contribution Reports
+## 📃 Individual Contribution Reports for Milestone 1
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
 * [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Arda-Arslan)
 * [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Ali-Mert-Geben)
