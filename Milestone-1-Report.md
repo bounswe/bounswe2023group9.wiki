@@ -55,7 +55,7 @@ Welcome to milestone 1 report of bounswe2023group9! We are a group of enthusiast
     + [7.3.2 Class Diagrams](#732-class-diagrams)
     + [7.3.3 Sequence Diagrams](#733-sequence-diagrams)
   * [7.4 Project Plan](#74-project-plan)
-  * [7.5 RAM (Responsibility Assignment Matrix)](#75-ram--responsibility-assignment-matrix-)
+  * [7.5 RAM (Responsibility Assignment Matrix)](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-Report#75-ram-responsibility-assignment-matrix)
   * [7.6 Communication Plan](#76-communication-plan)
 
 
