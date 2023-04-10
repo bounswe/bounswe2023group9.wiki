@@ -258,9 +258,16 @@ All of them can be seen in their pages:
 
 ### 7.3.1 Use Case Diagrams
 
+Use Case Diagram can be seen by visiting [Use Case Diagram page](https://github.com/bounswe/bounswe2023group9/wiki/Use-Case-Diagram).
+
 ### 7.3.2 Class Diagrams
 
+Class Diagram can be seen by visiting [Class Diagram page](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram).
+
 ### 7.3.3 Sequence Diagrams
+
+We have divided Sequence Diagrams into sections of user types.
+They can be seen by visiting [Sequence Diagrams page](https://github.com/bounswe/bounswe2023group9/wiki/Sequence-Diagrams).
 
 ## 7.4 Project Plan
 
