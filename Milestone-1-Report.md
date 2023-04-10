@@ -265,6 +265,16 @@ All of them can be seen in their pages:
 
 ## 7.5 RAM (Responsibility Assignment Matrix)
 
+![RAM_Page_1](https://user-images.githubusercontent.com/104701041/230967674-b49e8201-4e2f-400a-9eb0-40d7420cc57b.jpg)
+![RAM_Page_2](https://user-images.githubusercontent.com/104701041/230967689-93517bd7-a87d-48a2-9933-deb7824372bd.jpg)
+![RAM_Page_3](https://user-images.githubusercontent.com/104701041/230967702-0d6900b4-83fa-48a6-a87e-cb8c4b12a195.jpg)
+![RAM_Page_4](https://user-images.githubusercontent.com/104701041/230967708-43722ffc-8dea-48bc-89d1-71cff07f9624.jpg)
+![RAM_Page_5](https://user-images.githubusercontent.com/104701041/230967716-ca2fc3ab-cbac-4c97-aed7-3d98779c3c2b.jpg)
+![RAM_Page_6](https://user-images.githubusercontent.com/104701041/230967735-3e75badd-3427-4307-b3b0-a0ff518eab13.jpg)
+![RAM_Page_7](https://user-images.githubusercontent.com/104701041/230967788-a6a8cb5d-779c-4fe0-9240-3b7c093c0ab4.jpg)
+
+
+
 ## 7.6 Communication Plan 
 
 
