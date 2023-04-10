@@ -276,8 +276,9 @@ All of them can be seen in their pages:
 
 1- Determining note taker
 
-    a- Usually someone volunteers
-    b- If not, someone will be assigned randomly
+* a- Usually someone volunteers
+
+* b- If not, someone will be assigned randomly
 
 2- General agenda of the meeting is filled by all team members through the last week and discussed in the meeting
 
@@ -289,8 +290,9 @@ All of them can be seen in their pages:
 
 6- After all tasks for the week has been established, they are distributed
 
-    a- First to volunteers
-    b- Then remaining tasks are distributed randomly and evenly
+* a- First to volunteers
+    
+* b- Then remaining tasks are distributed randomly and evenly
 
 7- Establishing the reviewers and the deadlines of the tasks
 
