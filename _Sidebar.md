@@ -52,6 +52,7 @@
 * [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-Süzer)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Leyla-Yayladere)
 * [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Arda-Arslan)
+* [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-By-Ahmet-Abdullah-Susuz)
 
 
 
