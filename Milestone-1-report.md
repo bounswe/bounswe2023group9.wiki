@@ -177,6 +177,9 @@ However, some of the issues were not properly closed in time. Also, review reque
 * [Mehmet SÜZER](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Mehmet-S%C3%BCzer)
 * [Oğuz PANÇUK](https://github.com/bounswe/bounswe2023group9/wiki/Individiual-Contribution-Report-Of-O%C4%9Fuz-Pan%C3%A7uk)
 * [Zülal MOLLA](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report---Z%C3%BClal-Molla)
+* [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
+
+
 
 ***
 
