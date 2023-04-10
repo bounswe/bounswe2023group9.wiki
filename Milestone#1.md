@@ -170,13 +170,13 @@ However, some of the issues were not properly closed in time. Also, review reque
 
 ***
 
-#6. Individual Contributions Reports
+# 6. Individual Contributions Reports
 
 ***
 
-#7. Deliverables
+# 7. Deliverables
 
-##7.1  Project repository
+## 7.1  Project repository
 
 Our project repository is named “bounswe2023group9”. It includes a README file in which we introduced our project and team briefly. An issue template is also present in the repository. Documentations about our scientific collaboration platform can be found in the wiki page of the repository.
 
