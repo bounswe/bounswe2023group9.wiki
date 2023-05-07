@@ -26,6 +26,7 @@
 * [Meeting #6 | 30.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%236)
 * [Meeting #7 | 05.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%237)
 * [Meeting #8 | 07.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%238)
+* [Meeting #9 | 19.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%239)
 
 ## 🧾 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements)
