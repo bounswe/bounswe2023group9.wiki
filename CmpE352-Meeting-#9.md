@@ -17,7 +17,7 @@
 - [ ] Arda Arslan
 - [ ] Hakan Emre Aktaş
 - [ ] Leyla Yayladere
-- [ ] Mehmet Süzer 
+- [x] Mehmet Süzer 
 - [ ] Rafet Oğuz Pançuk 
 - [x] Ömer Şükrü Uyduran 
 - [ ] Zülal Molla 
