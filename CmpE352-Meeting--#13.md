@@ -43,8 +43,8 @@
 |-----------------|------------------|------------------|------------------|------------------|
 | 1 | Create a Postman workspace for documentation. | Ömer Şükrü Uyduran | - | 08/05/2023 |
 | 2 | POST methods | everyone | [#140](https://github.com/bounswe/bounswe2023group9/issues/140) | 12/05/2023 |
-| 3 | Review open PR | everyone | - | 12/05/2023 |
-| 4 | Front-end of app | Ömer, Zülal, Abdullah, Mehmet, Oğuz | [#134](https://github.com/bounswe/bounswe2023group9/issues/140) | - |
+| 3 | Review open PR | everyone | - | - |
+| 4 | Front-end of app | Ömer, Zülal, Abdullah, Mehmet, Oğuz | [#134](https://github.com/bounswe/bounswe2023group9/issues/140) | 12/05/2023 |
 
 
 ## Next Meeting
