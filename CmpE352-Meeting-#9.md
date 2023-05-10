@@ -20,7 +20,7 @@
 - [x] Mehmet Süzer 
 - [ ] Rafet Oğuz Pançuk 
 - [x] Ömer Şükrü Uyduran 
-- [ ] Zülal Molla 
+- [x] Zülal Molla 
 
 ## Agenda Items
 1. Practice App Assignment
