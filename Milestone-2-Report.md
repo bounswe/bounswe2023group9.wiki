@@ -458,11 +458,13 @@ Other possible responses:
 	If it is successful:
  		{“status”: “Interest has been added to profile successfuly!”} status_code=200
 
-My other significant work related to this release
+My other significant work related to this release:
+
 In addition to implementation of API methods, I worked on the front-end implementation of profile page which Mehmet designed and I implemented an add interest button to front-end design in order to allow users to add their interests to their profile from any profile page. I also reviewed and tested some pull requests from my teammates to help fix some of the problems in them. 
 
 
-Challenges I met during implementation
+Challenges I met during implementation:
+
 Like most of my teammates, I didn’t know anything about Django or Web design prior to this project and learning to use new tools was a challenge and it took a considerably long time. Response format I got from Zenodo API was really complicated and getting the attributes I wanted was also hard. I wrote unit tests for the first time and learning them from scratch was challenging, though with the help and examples from my teammates, I was able to handle it in a relatively short time. It was also the first time, I used git to such extent and while it seems easy now, such things as merging, committing, pulling and sending some pull requests with the changes I made was a bit hard at the beginning and I made mistakes.
 
 ## Zülal Molla
