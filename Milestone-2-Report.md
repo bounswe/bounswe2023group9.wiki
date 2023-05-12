@@ -1880,6 +1880,7 @@ If all of these conditions are false, this endpoint returns status code 200 and 
 route: /api/accept-follow-request/
 
 POST method : Reject follow request:
+
 This endpoint takes sender_id and receiver_id as parameters and adds user with id=sender_id to followers list of the user with id=receiver_id. 
 This endpoint returns JsonResponse with status code 401 if user credentials are empty. This endpoint returns JsonResponse with status code 407 if user credentials are incorrect
 This endpoint returns JsonResponse with status code 400 and with status 'User/users not found' if user with sender_id or user with receiver_id does not exist in database
@@ -1966,24 +1967,19 @@ response :
 }
 
 
-
 Accept Follow Request POST
-request to local= http://127.0.0.1:8000/api/google-scholar/?title=corona&rows=2
-response :  (status code = 200) (json)
-{"results": [{"source": "google_scholar", "authors": [{"name": "JS Chang"}, {"name": "PA Lawless\u2026"}], "id": "d8_j3yqNqHgJ", "date": 1991, "abstract": "Applications of corona discharge induced plasmas and unipolar ions are reviewed. Corona process applications emphasize one of two aspects of the discharge: the ions produced or \u2026", "title": "Corona discharge processes", "url": "https://ieeexplore.ieee.org/abstract/document/125038/", "pos": 0}, {"source": "google_scholar", "authors": [{"name": "BC Low"}], "id": "7P5fKrLoHAcJ", "date": 1996, "abstract": "\u2026 the corona as an electrically highlyconducting atmosphere. The freezing of magnetic flux into the huge volume of the corona \u2026 products of activity in the corona - flares and coronal mass \u2026", "title": "Solar activity and the corona", "url": "https://link.springer.com/article/10.1007/BF00146338", "pos": 1}]}
-POST Method I Provide:
-request to local= http://localhost:8000/api/post-papers/
+request to local= [http://localhost:8000/api/accept-follow-request/]
 request body :
-sender_id = dummy
-receiver_id = dummy’
-header:
-	username:admin
-	password:123 (there is a user with these credentials)
+sender_id = 0009-0005-5924-2031
+receiver_id = 0009-0005-5924-2032
 response :  (status code = 200) (json)
-{ "status": "Requested papers are saved successfully." }
+{ "status": "Follow request accepted" }
 
-
-
-
-
-
+Reject Follow Request POST
+ 	
+request to local= [http://localhost:8000/api/reject-follow-request/]
+request body :
+sender_id = 'dummy'
+receiver_id = 'dummy’
+response :  (status code = 400) (json)
+{ "status": "User/users not found." }
