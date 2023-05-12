@@ -28,7 +28,8 @@
 * [Meeting #8 | 07.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%238)
 * [Meeting #9 | 19.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%239)
 * [Meeting #11 | 03.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting%2311)
-* [Meeting #12 | 06.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting%2312)
+* [Meeting #12 | 06.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%2312)
+
 * [Meeting #13 | 08.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2313)
 * [Meeting #14 | 10.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2314)
 
