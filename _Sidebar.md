@@ -51,6 +51,7 @@
 
 ## 🎯 Milestone Deliverables
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-2-Report)
 
 ## 📃 Individual Contribution Reports for Milestone 1
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
