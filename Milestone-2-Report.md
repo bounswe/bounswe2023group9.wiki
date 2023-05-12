@@ -1680,7 +1680,7 @@ At the very beginning, it was so hard to work on the same project with such a bi
 
 ## Leyla Yayladere
 
-important issues:
+**important issues:**
 
 Third Party API Search - Elsevier ScienceDirect [#104](https://github.com/bounswe/bounswe2023group9/issues/104)
 
@@ -1697,7 +1697,7 @@ Front-end - Design and Implementation of Follow Request Page [#160](https://gith
 Updating API URLs to use hyphens for word separation [#157](https://github.com/bounswe/bounswe2023group9/issues/157)
 
 
-The name, route, description of utilized third party URIs
+**The name, route, description of utilized third party URIs**
 
 Since I encountered issues while working with my previous API (X-ELS API for Elsevier ScienceDirect journal), I opted to switch to another one. I have decided to utilize the NASA STI OpenAPI to search for articles in NASA Scientific and Technical Information (STI) Repository. I picked it because I had limited time and it doesn't require any authentication model and its features are aligned with our requirements, i.e it has REST architectural style, supports JSON response format, and useful for our practice-app in terms of enhancing the database where papers are being searched.
 
@@ -1731,7 +1731,7 @@ If there is a conflict such as the user to be sent a follow request is already f
 
 route: /api/follow-user/
 
-Description of unit tests. You can include code fragments to illustrate.
+**Description of unit tests. You can include code fragments to illustrate.**
 
 Unit tests for the GET method works as follows.
 
@@ -1803,7 +1803,7 @@ def test_valid_and_invalid_follow_cases(self):
        self.assertEqual(response.status_code, 409)
        self.assertEqual(response.json()['status'], "You are already following this user.")
 
-Sample calls:
+**Sample calls:**
 
 API I Utilized:
 
@@ -1825,6 +1825,10 @@ header:
 	password:123 (there is a user with these credentials)
 response :  (status code = 200) (json)
 { "status": "User followed.” }
+
+**Challenges during implementations:**
+
+After implementing the method and writing unit tests for it, it was successfully deployed on my local environment. However, it couldn't pass the tests in PR due to an authentication issue. Then, I realized by reading [troubleshooting tips of X-ELS-API](https://dev.elsevier.com/tecdoc_article_access.html) that the API requires both an API key and the IP address range of the organization (I registered my apiKey through my boun mail). That was the reason why tests passed locally but failed on the GitHub workflow. This would also cause a problem while deploying our practice-app on an AWS instance, therefore this task is canceled.
 
 ## Rafet Oğuz Pançuk
 
