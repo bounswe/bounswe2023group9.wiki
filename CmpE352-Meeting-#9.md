@@ -11,14 +11,14 @@
 
 👥 **Attendees**:
 
-- [ ] Ahmed Bera Pay
-- [ ] Ahmet Abdullah Susuz
-- [ ] Ali Mert Geben
-- [ ] Arda Arslan
-- [ ] Hakan Emre Aktaş
-- [ ] Leyla Yayladere
+- [x] Ahmed Bera Pay
+- [x] Ahmet Abdullah Susuz
+- [x] Ali Mert Geben
+- [x] Arda Arslan
+- [x] Hakan Emre Aktaş
+- [x] Leyla Yayladere
 - [x] Mehmet Süzer 
-- [ ] Rafet Oğuz Pançuk 
+- [x] Rafet Oğuz Pançuk 
 - [x] Ömer Şükrü Uyduran 
 - [x] Zülal Molla 
 
