@@ -686,12 +686,9 @@ Documentation of GET method which utilizes the ERIC API - [Issue #190](https://g
 
 Documentation of POST method for saving paper lists - [Issue #191](https://github.com/bounswe/bounswe2023group9/issues/191)
 
-Member Contribution - Ahmed Bera Pay - [Issue #193]([https://github.com/bounswe/bounswe2023group9/issues/193]
-(https://github.com/bounswe/bounswe2023group9/issues/191))
+Member Contribution - Ahmed Bera Pay - [Issue #193](https://github.com/bounswe/bounswe2023group9/issues/193)
 
-Bug in the following lists page - [Issue #214]([https://github.com/bounswe/bounswe2023group9/issues/214]
-
-(https://github.com/bounswe/bounswe2023group9/issues/191))
+Bug in the following lists page - [Issue #214](https://github.com/bounswe/bounswe2023group9/issues/214)
 
 - The name, route, description of utilized third party URI
 
