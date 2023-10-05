@@ -13,6 +13,7 @@
 * [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan)
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Zülal-Molla)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
+* [Omer Faruk Unal](https://github.com/bounswe/bounswe2023group9/wiki/Omer-Faruk-Unal)
 
 ## 🔭 Research
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories)
