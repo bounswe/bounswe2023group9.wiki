@@ -14,8 +14,8 @@
 | Update wiki pages | [](#) | Team | 10.10.2023 | 1hr |
 | Decide on what technologies are going to be used for the front-end | [](#) | Team | 10.10.2023 | 1.5hr |
 | Decide on what technologies are going to be used for the back-end | [](#) | Team | 10.10.2023 | 1.5hr |
-| Prepare the project plan | [](#) | Team | 10.10.2023 | 3.5hr |
-| Prepare the Responsibility Assignment Matrix (RAM) | [](#) | Team | 10.10.2023 | 2hr |
+| Prepare the project plan | [243](#) | Team | 10.10.2023 | 3.5hr |
+| Prepare the Responsibility Assignment Matrix (RAM) | [246](#) | Team | 10.10.2023 | 2hr |
 
 ## Risks
 During our meeting, we talked about different frameworks that we can use. If we decide to use Flutter, we may encounter some performance issues.
