@@ -14,6 +14,7 @@
 * [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Zülal-Molla)
 * [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
 * [Omer Faruk Unal](https://github.com/bounswe/bounswe2023group9/wiki/Omer-Faruk-Unal)
+* [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin)
 
 ## 🔭 Research
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories)
