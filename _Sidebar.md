@@ -23,7 +23,7 @@
 <details open>
 <summary>Weekly Progress Reports</summary>
 
-* [Progress Report #1 | 03.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%231)
+* [Progress Report #1 | 03.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%231-%7C-3.10.2023)
 
 
 </details>
