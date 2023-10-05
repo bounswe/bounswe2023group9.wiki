@@ -9,13 +9,13 @@
 ## Our plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Reverify the project requirements | [](#) | Team | 10.10.2023 | 1hr |
-| Reverify the UML diagrams | [](#) | Team | 10.10.2023 | 1hr |
-| Update wiki pages | [](#) | Team | 10.10.2023 | 1hr |
-| Decide on what technologies are going to be used for the front-end | [](#) | Team | 10.10.2023 | 1.5hr |
-| Decide on what technologies are going to be used for the back-end | [](#) | Team | 10.10.2023 | 1.5hr |
-| Prepare the project plan | [243](#) | Team | 10.10.2023 | 3.5hr |
-| Prepare the Responsibility Assignment Matrix (RAM) | [246](#) | Team | 10.10.2023 | 2hr |
+| Reverify the project requirements | #240 | Team | 10.10.2023 | 1hr |
+| Reverify the UML diagrams if needed | [](#) | Team | 10.10.2023 | 1hr |
+| Update wiki pages if needed | [](#) | Team | 10.10.2023 | 1hr |
+| Decide on what technologies are going to be used for the front-end | #249 | Team | 10.10.2023 | 1.5hr |
+| Decide on what technologies are going to be used for the back-end | #248 | Team | 10.10.2023 | 1.5hr |
+| Prepare the project plan | #243 | Team | 10.10.2023 | 3.5hr |
+| Prepare the Responsibility Assignment Matrix (RAM) | #246 | Team | 10.10.2023 | 2hr |
 
 ## Risks
 During our meeting, we talked about different frameworks that we can use. If we decide to use Flutter, we may encounter some performance issues.
