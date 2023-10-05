@@ -23,20 +23,39 @@ Check out our [requirements page](https://github.com/bounswe/bounswe2023group9/w
 
 ## 📝 Meeting Notes
 Stay up-to-date with our project's progress by visiting our meeting notes where we share meeting summaries, agendas, and decisions made during each meeting.
-- [CmpE352 Meeting #1](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
-- [CmpE352 Meeting #2](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%232)
-- [CmpE352 Meeting #3](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%233)
-- [CmpE352 Meeting #4](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%234)
-- [CmpE352 Meeting #5](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
-- [CmpE352 Meeting #6](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%236)
-- [CmpE352 Meeting #7](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%237)
-- [CmpE352 Meeting #8](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%238)
-- [CmpE352 Meeting #9](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%239)
-- [CmpE352 Meeting #10](https://github.com/bounswe/bounswe2023group9/wiki/Meeting-Notes-%2310)
-- [CmpE352 Meeting #11](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting%2311)
-- [CmpE352 Meeting #12](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%2312)
-- [CmpE352 Meeting #13](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2313)
-- [CmpE352 Meeting #14](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2314)
+
+<details open>
+<summary>Weekly Progress Reports</summary>
+
+* [Progress Report #1 | 03.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%231)
+
+
+</details>
+
+
+
+<details>
+<summary>352 Meeting Notes</summary>
+
+* [Meeting #1 | 08.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
+* [Meeting #2 | 13.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%232)
+* [Meeting #3 | 15.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%233)
+* [Meeting #4 | 22.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%234)
+* [Meeting #5 | 24.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%235)
+* [Meeting #6 | 30.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%236)
+* [Meeting #7 | 05.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%237)
+* [Meeting #8 | 07.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%238)
+* [Meeting #9 | 19.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%239)
+* [Meeting #10 | 27.04.2023](https://github.com/bounswe/bounswe2023group9/wiki/Meeting-Notes-%2310)
+* [Meeting #11 | 03.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting%2311)
+* [Meeting #12 | 06.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%2312)
+* [Meeting #13 | 08.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2313)
+* [Meeting #14 | 10.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2314)
+
+
+</details>
+
+
 
 ## 🔍 Useful Research Links
 Here are some links to useful research that we have found:
