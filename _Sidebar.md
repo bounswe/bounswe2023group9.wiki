@@ -18,6 +18,20 @@
 * [Favourite GitHub Repositories](https://github.com/bounswe/bounswe2023group9/wiki/Favourite-GitHub-Repositories)
 
 ## ✏️ Meeting Notes
+
+<details open>
+<summary>Weekly Progress Reports</summary>
+
+* [Progress Report #1 | 03.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%231)
+
+
+</details>
+
+
+
+<details>
+<summary>352 Meeting Notes</summary>
+
 * [Meeting #1 | 08.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%231)
 * [Meeting #2 | 13.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%232)
 * [Meeting #3 | 15.03.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting-%233)
@@ -32,6 +46,9 @@
 * [Meeting #12 | 06.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CMPE352-Meeting-%2312)
 * [Meeting #13 | 08.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2313)
 * [Meeting #14 | 10.05.2023](https://github.com/bounswe/bounswe2023group9/wiki/CmpE352-Meeting--%2314)
+
+
+</details>
 
 ## 🧾 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Requirements)
