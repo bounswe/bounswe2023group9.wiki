@@ -16,6 +16,7 @@
 | Decide on what technologies are going to be used for the back-end | [#248](https://github.com/bounswe/bounswe2023group9/issues/248) | Back-end team | 10.10.2023 | 1.5hr |
 | Prepare the project plan | [#243](https://github.com/bounswe/bounswe2023group9/issues/243) | Team | 10.10.2023 | 3.5hr |
 | Prepare the Responsibility Assignment Matrix (RAM) | [#246](https://github.com/bounswe/bounswe2023group9/issues/246) | Hakan, Mehmet, Arda, Abdullah | 10.10.2023 | 2hr |
+| Adding Personal Wiki Pages | [#245](https://github.com/bounswe/bounswe2023group9/issues/245), [#237](https://github.com/bounswe/bounswe2023group9/issues/237) | Bengisu, Ömer Faruk | 10.10.2023 | 1hr
 
 ## Risks
 During our meeting, we talked about different frameworks that we can use. If we decide to use Flutter, we may encounter some performance issues.
