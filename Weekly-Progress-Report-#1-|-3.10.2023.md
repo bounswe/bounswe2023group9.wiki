@@ -9,13 +9,13 @@
 ## Our plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Reverify the project requirements | #240 | Team | 10.10.2023 | 1hr |
-| Reverify the UML diagrams if needed | [](#) | Team | 10.10.2023 | 1hr |
-| Update wiki pages if needed | [](#) | Team | 10.10.2023 | 1hr |
-| Decide on what technologies are going to be used for the front-end | #249 | Team | 10.10.2023 | 1.5hr |
-| Decide on what technologies are going to be used for the back-end | #248 | Team | 10.10.2023 | 1.5hr |
-| Prepare the project plan | #243 | Team | 10.10.2023 | 3.5hr |
-| Prepare the Responsibility Assignment Matrix (RAM) | #246 | Team | 10.10.2023 | 2hr |
+| Reverify the project requirements | [#240](https://github.com/bounswe/bounswe2023group9/issues/240) | Team | 10.10.2023 | 1hr |
+| Reverify the UML diagrams if needed | -- | Team | 10.10.2023 | 1hr |
+| Update wiki pages if needed | -- | Team | 10.10.2023 | 1hr |
+| Decide on what technologies are going to be used for the front-end | [#249](https://github.com/bounswe/bounswe2023group9/issues/249) | Team | 10.10.2023 | 1.5hr |
+| Decide on what technologies are going to be used for the back-end | [#248](https://github.com/bounswe/bounswe2023group9/issues/248) | Team | 10.10.2023 | 1.5hr |
+| Prepare the project plan | [#243](https://github.com/bounswe/bounswe2023group9/issues/243) | Team | 10.10.2023 | 3.5hr |
+| Prepare the Responsibility Assignment Matrix (RAM) | [#246](https://github.com/bounswe/bounswe2023group9/issues/246) | Team | 10.10.2023 | 2hr |
 
 ## Risks
 During our meeting, we talked about different frameworks that we can use. If we decide to use Flutter, we may encounter some performance issues.
