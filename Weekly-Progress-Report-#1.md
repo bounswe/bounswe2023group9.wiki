@@ -5,21 +5,21 @@
 
 ## Progress Summary
 **Our objective for the following week** will be to review our project by reverifying the project requirements and the UML diagrams while on-boarding our welcomed teammates. Additionaly, we will be preparing the project plan and the responsibility assignment matrix (RAM). Also we are going to make research about the possible technologies that we can use throughout the development process.
+
 ## Our plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Reverify the project requirements | [](#) | Team | 10.10.2023 | 1hr |
 | Reverify the UML diagrams | [](#) | Team | 10.10.2023 | 1hr |
-| Update wiki pages | [](#) | Team | 10.10.203 | 1hr |
+| Update wiki pages | [](#) | Team | 10.10.2023 | 1hr |
 | Decide on what technologies are going to be used for the front-end | [](#) | Team | 10.10.2023 | 1.5hr |
 | Decide on what technologies are going to be used for the back-end | [](#) | Team | 10.10.2023 | 1.5hr |
 | Prepare the project plan | [](#) | Team | 10.10.2023 | 3.5hr |
 | Prepare the Responsibility Assignment Matrix (RAM) | [](#) | Team | 10.10.2023 | 2hr |
 
-
 ## Risks
-
-
+During our meeting, we talked about different frameworks that we can use. If we decide to use Flutter, we may encounter some performance issues.
+In addition, our team is not highly experienced in other frameworks that we listed in the meeting. If we choose one of them, We may need to spend a lot of time learning the fundamentals of these tools. 
 
 ## Participants
 - Ahmed Bera Pay
