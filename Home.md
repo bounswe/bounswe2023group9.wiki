@@ -12,6 +12,7 @@ We are a group of enthusiastic students from the introduction to software engine
 - [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan)
 - [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla)
 - [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere)
+- [Ömer Faruk Ünal](https://github.com/bounswe/bounswe2023group9/wiki/Ömer-Faruk-Ünal)
 
 ## 🧪 What is the Project? 
 Our project aims to create a platform that enables researchers, scientists, and students to collaborate on scientific projects and share knowledge in real-time. The platform will provide an intuitive interface with features such as project management, document sharing, and communication tools.
