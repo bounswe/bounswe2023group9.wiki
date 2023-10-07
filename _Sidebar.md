@@ -63,6 +63,11 @@
 * [Similar Projects](https://github.com/bounswe/bounswe2023group9/wiki/Similar-Projects)
 * [Questions about Requirements](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements)
 
+## Responsibility Assignment Matrix (RAM)
+
+* [RAM](https://docs.google.com/spreadsheets/d/1BwoXg0kADAVohLa8nYNR2tXjQg6OQYqQ/edit?usp=sharing&ouid=100219605893056724079&rtpof=true&sd=true)
+
+
 ## 🎦 Scenarios and Mock-ups
 * [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
 * [Reviewer](https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
