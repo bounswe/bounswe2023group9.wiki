@@ -22,6 +22,11 @@ Our project aims to create a platform that enables researchers, scientists, and 
 Our [question page](https://github.com/bounswe/bounswe2023group9/wiki/Questions-About-Requirements) which contains question to customer about requirements. 
 Check out our [requirements page](https://github.com/bounswe/bounswe2023group9/wiki/Requirements) for more detailed information on the features and functionalities we plan to include in our project.
 
+
+## Responsibility Assignment Matrix (RAM)
+
+[Link to document](https://docs.google.com/spreadsheets/d/1BwoXg0kADAVohLa8nYNR2tXjQg6OQYqQ/edit?usp=sharing&ouid=100219605893056724079&rtpof=true&sd=true)
+
 ## 📝 Meeting Notes
 Stay up-to-date with our project's progress by visiting our meeting notes where we share meeting summaries, agendas, and decisions made during each meeting.
 
