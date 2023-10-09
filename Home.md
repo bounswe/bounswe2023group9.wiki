@@ -27,6 +27,10 @@ Check out our [requirements page](https://github.com/bounswe/bounswe2023group9/w
 
 [RAM](https://docs.google.com/spreadsheets/d/1BwoXg0kADAVohLa8nYNR2tXjQg6OQYqQ/edit?usp=sharing&ouid=100219605893056724079&rtpof=true&sd=true)
 
+## Project Plan
+
+[Project Plan](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan)
+
 ## 📝 Meeting Notes
 Stay up-to-date with our project's progress by visiting our meeting notes where we share meeting summaries, agendas, and decisions made during each meeting.
 
