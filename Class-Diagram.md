@@ -1,1 +1,1 @@
-![Class Diagrams - Class Diagrams](https://user-images.githubusercontent.com/51464055/230973411-15bbe48d-d241-4761-866a-8136975adbe5.png)
+![Class Diagrams - Class Diagrams](https://github.com/bounswe/bounswe2023group9/assets/111250696/63319923-20f6-46ba-b442-30c26acc5900)
