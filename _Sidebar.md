@@ -67,6 +67,10 @@
 
 * [RAM](https://docs.google.com/spreadsheets/d/1BwoXg0kADAVohLa8nYNR2tXjQg6OQYqQ/edit?usp=sharing&ouid=100219605893056724079&rtpof=true&sd=true)
 
+## Project Plan
+
+* [Project Plan](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan)
+
 
 ## 🎦 Scenarios and Mock-ups
 * [Scientist/Contributor](https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
