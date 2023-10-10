@@ -52,9 +52,7 @@
 | Deciding and setting up development, testing environment | -- | Team | 13.10.2023 | 2hr |
 | Defining authentication mechanisms  | -- | Team | 13.10.2023 | 2hr |
 | Creating User Models  | [#255](https://github.com/bounswe/bounswe2023group9/issues/255) | Back-end Team | 15.10.2023 | 5hr |
-| Signup Page GET API | -- | Back-end Team | 15.10.2023 | 3hr |
 | Signup Page POST API | [#256](https://github.com/bounswe/bounswe2023group9/issues/256) | Back-end Team | 15.10.2023 | 3hr |
-| Login Page GET API | -- | Back-end Team | 15.10.2023 | 3hr |
 | Login Page POST API | [#257](https://github.com/bounswe/bounswe2023group9/issues/257) | Back-end Team | 15.10.2023 | 3hr |
 | Signup Page | -- | Front-end Team | 17.10.2023 | 5hr |
 | Login Page | -- | Front-end Team | 17.10.2023 | 5hr |
