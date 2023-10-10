@@ -58,7 +58,6 @@
 | Login Page POST API | -- | Back-end Team | 15.10.2023 | 3hr |
 | Signup Page | -- | Front-end Team | 17.10.2023 | 5hr |
 | Login Page | -- | Front-end Team | 17.10.2023 | 5hr |
-| Creating a weekly  | -- | Team | 17.10.2023 | 3hr |
 
 
 
