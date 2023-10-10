@@ -1,6 +1,6 @@
 # Project Development Weekly Progress Report #1
 
-**Team Name:** - (Collaborative Science Platform)  
+**Team Name:** Collaborative Science Platform
 **Date:** 03.10.2023
 
 ## Progress Summary
