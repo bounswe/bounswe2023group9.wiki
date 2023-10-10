@@ -44,7 +44,7 @@ We decided on the technologies for the project.
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Review of the Project Plan | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 12.10.2023 | 1hr |
-| Designing file structure outlines for front-end | -- | Front-end Team, Full-stack Team | 13.10.2023 | 2hr |
+| Designing file structure outlines for front-end | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team, Full-stack Team | 13.10.2023 | 2hr |
 | Designing file structure outlines for back-end | -- | Back-end Team, Full-stack Team | 13.10.2023 | 2hr |
 | Deciding and setting up development, testing environment | -- | Team | 13.10.2023 | 2hr |
 | Defining authentication mechanisms  | -- | Team | 13.10.2023 | 2hr |
