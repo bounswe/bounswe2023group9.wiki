@@ -1,15 +1,14 @@
 # Project Development Weekly Progress Report #2
 
-**Team Name:** - (Collaborative Science Platform)
+**Team Name:** - Collaborative Science Platform
 
 **Date:** 10.10.2023
 
 ## Progress Summary
-**This week** focused on revising the project requirements and updating UML diagrams accordingly. We prepared our project plan and RAM for the management of the project. We decided on subteams as front-end, back-end. These subteams focused on searching the technologies they will be using. It will be finalized at the end of the today's lab session. We updated wiki and onboarded new team members.
-We decided on the technologies for the project. 
+**This week** focused on revising the project requirements and updating UML diagrams accordingly. We prepared our project plan and RAM for the management of the project. We decided on subteams as front-end, back-end. These subteams focused on searching the technologies they will be using an they were finalized at the end of today's lab session. Some of the requirements and product specifications were discussed with the product owner in the lab session. We updated wiki and onboarded new team members. We decided on the technologies for the project. 
 
-- **For database:** Supabase
-- **For back-end:** AWS, Django, Firebase (for Auth)
+- **For database:** PostgreSQL, Supabase
+- **For back-end:** Django, AWS
 - **For hosting:** GitHub Pages
 - **For front-end:** Flutter  
 
@@ -40,21 +39,26 @@ We decided on the technologies for the project.
 ## Planned vs. Actual
 - We decided on subteams on last meeting. But we could not finalize the subteams since we were waiting a response from the instructor about the restrictions on the technologies. 
 - We noticed that we need to determine tasks for project plan before we start to prepare the project plan. 
+- Some of the tasks were completed in the lab session due to the fact that we needed to discuss with the product owner and ask some questions to complete them.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| Updating the requirements according to the decisions taken and discussions with the product owner | -- | Team | 13.10.2023 | 1hr |
+| Updating the UML diagrams according to the updates in the requirements | -- | Team | 17.10.2023 | 3hr |
 | Review of the Project Plan | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 12.10.2023 | 1hr |
-| Designing file structure outlines for front-end | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team, Full-stack Team | 13.10.2023 | 2hr |
-| Designing file structure outlines for back-end | -- | Back-end Team, Full-stack Team | 13.10.2023 | 2hr |
+| Review of the RAM table | -- | Team | 12.10.2023 | 1hr |
+| Designing file structure outlines for front-end | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team | 13.10.2023 | 2hr |
+| Designing file structure outlines for back-end | -- | Back-end Team | 13.10.2023 | 2hr |
 | Deciding and setting up development, testing environment | -- | Team | 13.10.2023 | 2hr |
 | Defining authentication mechanisms  | -- | Team | 13.10.2023 | 2hr |
-| Creating User Models  | -- | Back-end Team, Full-stack Team | 15.10.2023 | 5hr |
-| Signup Page GET API | -- | Back-end Team, Full-stack Team | 15.10.2023 | 3hr |
-| Signup Page POST API | -- | Back-end Team, Full-stack Team | 15.10.2023 | 3hr |
-| Login Page GET API | -- | Back-end Team, Full-stack Team | 15.10.2023 | 3hr |
-| Login Page POST API | -- | Back-end Team, Full-stack Team | 15.10.2023 | 3hr |
-| Signup Page | -- | Front-end Team, Full-stack Team | 17.10.2023 | 5hr |
-| Login Page | -- | Front-end Team, Full-stack Team | 17.10.2023 | 5hr |
+| Creating User Models  | -- | Back-end Team | 15.10.2023 | 5hr |
+| Signup Page GET API | -- | Back-end Team | 15.10.2023 | 3hr |
+| Signup Page POST API | -- | Back-end Team | 15.10.2023 | 3hr |
+| Login Page GET API | -- | Back-end Team | 15.10.2023 | 3hr |
+| Login Page POST API | -- | Back-end Team | 15.10.2023 | 3hr |
+| Signup Page | -- | Front-end Team | 17.10.2023 | 5hr |
+| Login Page | -- | Front-end Team | 17.10.2023 | 5hr |
+| Creating a weekly  | -- | Team | 17.10.2023 | 3hr |
 
 
 
