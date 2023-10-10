@@ -5,7 +5,7 @@
 **Date:** 10.10.2023
 
 ## Progress Summary
-**This week** focused on revising the project requirements and updating UML diagrams accordingly. We prepared our project plan and RAM for the management of the project. We decided on subteams as front-end, back-end. These subteams focused on searching the technologies they will be using an they were finalized at the end of today's lab session. Some of the requirements and product specifications were discussed with the product owner in the lab session. We updated wiki and onboarded new team members. We decided on the technologies for the project. 
+**This week** we focused on revising the project requirements and updating UML diagrams accordingly. We prepared our project plan and RAM for the management of the project. We updated wiki and onboarded new team members. We decided on subteams as front-end, back-end. These subteams focused on searching the technologies they will be using. The technology selection was finalized at the end of today's lab session. Some of the requirements and product specifications were discussed with the product owner in the lab session.
 
 - **For database:** PostgreSQL, Supabase
 - **For back-end:** Django, AWS
