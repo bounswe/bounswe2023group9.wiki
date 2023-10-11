@@ -45,16 +45,20 @@
         * 1.1.1.3.9 Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.
 		
 	* 1.1.1.4 Reviewers
-		* 1.1.1.4.1 Reviewers shall be able to accept or reject the nodes which are submitted by contributors
+		* 1.1.1.4.1 Reviewers shall be able to accept or reject the workspaces which are submitted by contributors
 		* 1.1.1.4.2 Reviewers shall be able to accept or reject the objections issued by contributors.
 		* 1.1.1.4.3 Reviewers shall be able to add comments to entries regarding to the review process.
 		* 1.1.1.4.4 Reviewers shall be able to perform the same actions as contributors.
 	
-	* 1.1.1.5 Admins 
-		* 1.1.1.5.1 Admins shall be able to remove/hide nodes.
- 		* 1.1.1.5.2 Admins shall be able to ban user accounts.
- 		* 1.1.1.5.3 Admins shall be able to remove questions.
-                * 1.1.1.5.4 Admins shall be able to remove answers.
+	* 1.1.1.5 Admins
+        * 1.1.1.5.1 Admins shall be able to remove/hide nodes.
+        * 1.1.1.5.2 Admins shall be able to ban user accounts.
+        * 1.1.1.5.3 Admins shall be able to remove questions.
+        * 1.1.1.5.4 Admins shall be able to remove answers.
+        * 1.1.1.5.5 Admins shall be able to choose which contributors can be reviewers.
+        * 1.1.1.5.6 Admins shall be able to  perform the same actions as basic users.
+     
+
      
 	
 * 1.1.2 User Interactions
