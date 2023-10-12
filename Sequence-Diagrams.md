@@ -15,6 +15,8 @@
 ![View annotation made by contributor - Sequence Diagram - Basic User](https://user-images.githubusercontent.com/51464055/230975428-e5bef0b7-344a-45e9-81d4-0802b4104ecf.png)
 ![get notified - Sequence Diagram - Basic User](https://user-images.githubusercontent.com/51464055/230975475-bab84bbd-17fe-4fcb-91ab-66e40b25e5bd.png)
 ![View own profile page - Sequence Diagram - Basic User](https://user-images.githubusercontent.com/51464055/230975502-d7a7ea8d-a860-4edb-bce6-6a33473cc1f7.png)
+
+## Sequence Diagram of Contributer Interactions 
 ![Create Workspace - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230976252-04b76213-80f1-4fbe-8e13-2866bddb186c.png)
 ![View Workspace - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230976331-e04b44c1-2965-4250-839d-d7556a616639.png)
 ![010Delete Workspace - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230976883-394e63ae-0c0a-4013-a811-49aac4d3e5d0.png)
@@ -22,6 +24,10 @@
 ![Edit Entry - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977025-7be9b602-9177-4045-a32c-03e17a98465a.png)
 ![Link Referenced Nodes - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977242-2a998c3b-68ea-41ff-8514-c0c16993c661.png)
 ![Delete Referenced Nodes - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977351-845dc02f-c20f-4b98-af87-f9ef323f3de8.png)
+### Issue an Objection Against a Node
+![Issue an Objection Against a Node](https://github.com/bounswe/bounswe2023group9/assets/63921045/fb86f694-3d68-47c8-8e28-388c13b104de)
+### Create Public Annotations for Their Nodes
+![image](https://github.com/bounswe/bounswe2023group9/assets/63921045/0ab7df76-579b-4b21-87f5-d8bbdb28f119)
 ![06Send Collaboration Request - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977512-3f10fff9-0ec3-444c-aeef-640edd90a35e.png)
 ![07Answer Collaboration Request - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977602-f1221e59-f212-498d-bd2c-256d19317ce8.png)
 ![08Send Workspace To Review - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977684-de347d71-9572-470e-92c6-21f7a03b134a.png)
@@ -29,7 +35,9 @@
 ![10Delete Question - Sequence Diagram - Contributor](https://user-images.githubusercontent.com/51464055/230977831-b1ef80cd-7c61-4258-9ef7-fb9144de8098.png)
 
 ## Sequence Diagrams of Reviewer Interactions
-![Respond review request - Sequence Diagram - Reviewer](https://user-images.githubusercontent.com/51464055/230978171-2c21e788-8bc5-472c-8e28-dbba12425d3f.png)
+### Add Comments to Entries
+![dd Comments to Entries - Sequence Diagram - Reviewer](https://github.com/bounswe/bounswe2023group9/assets/63921045/1ec2bcb4-1c38-4a08-a1ad-54ee3c00b7f6)
+
 ![Edit Review Annotation - Sequence Diagram - Reviewer](https://user-images.githubusercontent.com/51464055/230978197-0ffd0e44-8fa9-4920-9a9b-c908886f6e56.png)
 
 ## Sequence Diagrams of Admin Interactions
