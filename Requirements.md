@@ -38,7 +38,7 @@
 			* 1.1.1.3.3.3 Contributors shall be able to be notified via email when his/her objection is reviewed.
 			* 1.1.1.3.3.4 Contributors shall be able to be notified via email when another contributor sends a collaboration request.
 			* 1.1.1.3.3.5 Contributors shall be able to be notified via email when a user asks a question about his/her node.
-		* 1.1.1.3.4 Contributors shall be able to create public annotations for the nodes they create.
+		* 1.1.1.3.4 Contributors shall be able to add public annotations to the nodes they create before the reviewing process.
 		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit them.
