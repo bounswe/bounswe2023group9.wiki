@@ -41,7 +41,7 @@
 		* 1.1.1.3.4 Contributors shall be able to add public annotations to the nodes they create before the reviewing process.
 		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
-		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit them.
+		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit the entries.
 		* 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
         * 1.1.1.3.9 Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.
         * 1.1.1.3.10 Contributors shall be able to add semantic tags and wiki tags to their workspaces. 
