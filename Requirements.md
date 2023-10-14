@@ -79,7 +79,7 @@
 	* 1.1.3.5 Basic users shall provide and confirm their ORCID-ID in order to be a contributor.
 	
 * 1.1.4 Profile Preferences
-	* 1.1.4.1 Basic users shall be able to change their passwords and e-mail adresses. 
+	* 1.1.4.1 Basic users shall be able to change their passwords. 
 	* 1.1.4.2 Basic users shall be able to become public or anonymous when they ask a question.
     * 1.1.4.3 Basic users shall have profile pages
     * 1.1.4.4 Basic users shall be able to let their profile pages show their activity and communication informations.
