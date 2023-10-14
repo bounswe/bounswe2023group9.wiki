@@ -31,7 +31,7 @@
 
 	* 1.1.1.3 Contributors
 		* 1.1.1.3.1 Contributors shall be able to create workspaces.
-		* 1.1.1.3.2 Contributors shall be able to link their nodes with existing nodes.
+		* 1.1.1.3.2 Contributors shall be able to link their workspaces with existing nodes.
 		* 1.1.1.3.3 Contributors shall be notified.
 			* 1.1.1.3.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
 			* 1.1.1.3.3.2 Contributors shall be notified when his/her contribution is reviewed.
