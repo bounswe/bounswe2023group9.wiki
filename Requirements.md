@@ -102,7 +102,7 @@
 
 
 * 1.2.2 Reviews
-	* 1.2.2.1 The platform shall assign some number of related reviewers (according to semantic tags) for a node or objection as reviewers randomly.
+	* 1.2.2.1 The platform shall assign some number of randomly chosen related reviewers (according to semantic tags) for a node or objection.
 	* 1.2.2.2 The platfrom shall not allow contributors and reviewers to see each others' identities when a node or an objection is being reviewed.
 	* 1.2.2.3 The platform shall provide the contributors a report prepared by reviewers when a review process is rejected.
      * 1.2.2.4 A reviewer cannot be assigned as a reviewer for his/her own workspace.
