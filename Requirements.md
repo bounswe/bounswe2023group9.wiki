@@ -9,7 +9,7 @@
 * **Admin:** An admin user who can create/delete/edit all users, nodes, questions and answers.
 * **Annotation:** A note that can be added to content of a node.
 * **Tag** : An object that identifies and categorizes specific objects such as nodes and users.
-* **Wiki Tag**: An object that is used to store information related to a term or concept found in Wikipedia.
+* **Wiki Tag**: An object that is used to link a term or concept to its Wikipedia page.
 # Requirements
 ## 1. Functional Requirements
 
