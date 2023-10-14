@@ -72,8 +72,8 @@
     
 
 * 1.1.3 Sign up & Login
-	* 1.1.3.1 Users shall provide their real names, e-mail addresses, passwords to sign up.
-	* 1.1.3.2 E-mail addresses shall be unique.
+	* 1.1.3.1 Users shall provide their real names, e-mail addresses, passwords, usernames to sign up.
+	* 1.1.3.2 E-mail addresses and usernames shall be unique.
 	* 1.1.3.3 User passwords shall meet safety criteria
 	* 1.1.3.4 E-mail addresses shall be confirmed.
 	* 1.1.3.5 Users shall provide some documentation that demonstrates their proficiency in order to contribute to a scientific field.
