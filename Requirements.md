@@ -26,18 +26,18 @@
 	* 1.1.1.2 Basic users
 	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node.
 	    * 1.1.1.2.2 Basic users shall be able to create private annotations for a node.
-	    * 1.1.1.2.3 Basic users shall be notified when their questions are replied. 
+	    * 1.1.1.2.3 Basic users shall be able to be notified with email when their questions are replied. 
         * 1.1.1.2.4 Basic users shall be able to perform the same actions as guests except sign-up.
 
 	* 1.1.1.3 Contributors
 		* 1.1.1.3.1 Contributors shall be able to create workspaces.
 		* 1.1.1.3.2 Contributors shall be able to link their workspaces with existing nodes.
-		* 1.1.1.3.3 Contributors shall be notified.
-			* 1.1.1.3.3.1 Contributors shall be notified when a node which he/she contributed is referenced by another contributor.
-			* 1.1.1.3.3.2 Contributors shall be notified when his/her contribution is reviewed.
-			* 1.1.1.3.3.3 Contributors shall be notified when his/her objection is reviewed.
-			* 1.1.1.3.3.4 Contributors shall be notified when another contributor sends a collaboration request.
-			* 1.1.1.3.3.5 Contributors shall be notified when a user asks a question about his/her node.
+		* 1.1.1.3.3 Contributors shall be able to be notified with email .
+			* 1.1.1.3.3.1 Contributors shall be able to be notified with email when a node which he/she contributed is referenced by another contributor.
+			* 1.1.1.3.3.2 Contributors shall be able to be notified with email when his/her contribution is reviewed.
+			* 1.1.1.3.3.3 Contributors shall be able to be notified with email when his/her objection is reviewed.
+			* 1.1.1.3.3.4 Contributors shall be able to be notified with email when another contributor sends a collaboration request.
+			* 1.1.1.3.3.5 Contributors shall be able to be notified with email when a user asks a question about his/her node.
 		* 1.1.1.3.4 Contributors shall be able to create public annotations for the nodes they create.
 		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
