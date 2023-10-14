@@ -83,7 +83,7 @@
 	* 1.1.4.2 Basic users shall be able to become public or anonymous when they ask a question.
     * 1.1.4.3 Basic users shall have profile pages
     * 1.1.4.4 Basic users shall be able to let their profile pages show their activity.
-    * 1.1.4.5 Guests and basic users shall be able to view other users' profile pages.
+    * 1.1.4.5 Guests shall be able to view other users' profile pages.
 	* 1.1.4.6 Basic users shall be able to edit their own profile information.
 	* 1.1.4.7 Basic users shall be able to edit their profile photos.
 	* 1.1.4.8 Basic users shall be able to turn on or off the email notifications.
