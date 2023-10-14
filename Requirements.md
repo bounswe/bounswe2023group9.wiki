@@ -19,7 +19,7 @@
   
 	* 1.1.1.1 Guests
    	    * 1.1.1.1.1 Guests shall be able to view the nodes and their references.
-   	    * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
+   	    * 1.1.1.1.2 Guests shall be able to view the contributors and reviewers of the nodes.
   	    * 1.1.1.1.3 Guests shall be able to view the questions, answers, wiki tags, semantic tags, and public annotations of each node.
         * 1.1.1.1.4 Guests shall be able to sign-up.
 
