@@ -117,7 +117,7 @@
 * 1.2.5 Search
 	* 1.2.5.1 Searching
 		* 1.2.5.1.1 The platform shall allow users to search for users and nodes.
-		* 1.2.5.1.2 The platform shall allow users to semantically search for nodes.
+		* 1.2.5.1.2 The platform shall allow users to filter nodes according to their semantic tags.
 	* 1.2.5.2 Filtering
 		* 1.2.5.2.1 Nodes shall be filtered by their tags.
 		* 1.2.5.2.2 Nodes shall be filtered by their contributors.
