@@ -117,13 +117,12 @@
 * 1.2.5 Search
 	* 1.2.5.1 Searching
 		* 1.2.5.1.1 The platform shall allow users to search for users and nodes.
-		* 1.2.5.1.2 The platform shall allow users to filter nodes according to their semantic tags.
 	* 1.2.5.2 Filtering
-		* 1.2.5.2.1 Nodes shall be filtered by their tags.
+		* 1.2.5.2.1 Nodes shall be filtered by their semantic tags.
 		* 1.2.5.2.2 Nodes shall be filtered by their contributors.
 		* 1.2.5.2.2 Nodes shall be filtered by their reviewers.
 	* 1.2.5.3 Sorting
-		* 1.2.5.3.1 Nodes shall be sorted by their date.
+		* 1.2.5.3.1 Nodes shall be sorted by their publish date.
 		* 1.2.5.3.2 Nodes shall be sorted by their popularity.
 			* 1.2.5.3.2.1 Nodes shall be sorted by their visits.
 			* 1.2.5.3.2.2 Nodes shall be sorted by their number of references.
