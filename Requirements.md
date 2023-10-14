@@ -106,7 +106,7 @@
 	* 1.2.2.2 The platfrom shall not allow contributors and reviewers to see each others' identities when a node or an objection is being reviewed.
 	* 1.2.2.3 The platform shall provide the contributors a report prepared by reviewers when a review process is rejected.
      * 1.2.2.4 A reviewer cannot be assigned as a reviewer for his/her own workspace.
-     * 1.2.2.5 Workspaces' only chosen first and final entries are sent to the reviewers to be reviewed.
+     * 1.2.2.5 Workspaces' chosen first and final entries are sent to the reviewers to be reviewed.
 
 * 1.2.3 Questions
 	* 1.2.3.1 Questions shall be sorted either by date or by popularity.
