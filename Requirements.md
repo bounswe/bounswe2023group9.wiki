@@ -8,7 +8,8 @@
 * **Basic User:** A logged-in user who can view the platform content and ask questions about nodes.
 * **Admin:** An admin user who can create/delete/edit all users, nodes, questions and answers.
 * **Annotation:** A note that can be added to content of a node.
-
+* **Tag** : An object that identifies and categorizes specific objects such as nodes and users.
+* **Wiki Tag**: An object that is used to store information related to a term or concept found in Wikipedia.
 # Requirements
 ## 1. Functional Requirements
 
@@ -43,6 +44,7 @@
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit them.
 		* 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
         * 1.1.1.3.9 Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.
+        * 1.1.1.3.10 Contributors shall be able to add tags and wiki tags to their workspaces. 
 		
 	* 1.1.1.4 Reviewers
 		* 1.1.1.4.1 Reviewers shall be able to accept or reject the workspaces which are submitted by contributors
