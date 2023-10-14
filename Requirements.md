@@ -53,10 +53,10 @@
 		* 1.1.1.4.4 Reviewers shall be able to perform the same actions as contributors.
 	
 	* 1.1.1.5 Admins
-        * 1.1.1.5.1 Admins shall be able to remove/hide nodes.
+        * 1.1.1.5.1 Admins shall be able to remove (hide) nodes.
         * 1.1.1.5.2 Admins shall be able to ban user accounts.
-        * 1.1.1.5.3 Admins shall be able to remove questions.
-        * 1.1.1.5.4 Admins shall be able to remove answers.
+        * 1.1.1.5.3 Admins shall be able to remove (hide) questions.
+        * 1.1.1.5.4 Admins shall be able to remove (hide) answers.
         * 1.1.1.5.5 Admins shall be able to choose which contributors can be reviewers.
         * 1.1.1.5.6 Admins shall be able to  perform the same actions as basic users.
      
