@@ -139,8 +139,8 @@
 * 1.2.9 Workspaces
     * 1.2.9.1 Workspaces shall let contributors add editable entries.
     * 1.2.9.2 Workspaces shall be collaborative via sending request to desired contributors.
-    * 1.2.9.3 Workspaces shall be finalizable.
-    * 1.2.9.4 Workspaces shall let referenced nodes to be added into current work.
+    * 1.2.9.3 Workspaces shall have first and final entries chosen by the contributors before they are submitted for the review.
+    * 1.2.9.4 Workspaces shall let referenced nodes to be cited in the current work.
 
 ## 2. Non-functional Requirements
 * 2.1 Availability
@@ -148,6 +148,6 @@
 * 2.2 Standards
 	* 2.2.1 Annotations shall be compliant with W3C annotation standards
 * 2.3 Privacy
-	* 2.3.1 The system shall comply with the rules defined by GPDR and KVKK.
+	* 2.3.1 The system shall comply with the rules defined by GDPR and KVKK.
 * 2.4 Security
-	* 2.4.1 User passwords shall be stored encrypted in the database.
+	* 2.4.1 User passwords shall be stored as hashed in the database.
