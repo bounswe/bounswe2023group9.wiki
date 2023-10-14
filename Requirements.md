@@ -87,7 +87,7 @@
     * 1.1.4.5 Guests and basic users shall be able to view other users' profile pages.
 	* 1.1.4.6 Basic users shall be able to edit their own profile information.
 	* 1.1.4.7 Basic users shall be able to edit their profile photos.
-	* 1.1.4.8 Basic users shall be able to turn on or off the notifications.
+	* 1.1.4.8 Basic users shall be able to turn on or off the email notifications.
 
  
   
@@ -139,7 +139,6 @@
 	* 1.2.8.2 Email notifications shall only be delivered to users who are directly concerned.
 	* 1.2.8.3 Email notifications shall be sent immediately after the event that triggers them occurs.
 	* 1.2.8.4 Email notifications should be sent only once.
-	* 1.2.8.5 Email notifications shall be sent via e-mail if the chooses to receive notifications via e-mail.
 
 * 1.2.9 Workspaces
     * 1.2.9.1 Workspaces shall let contributors add editable entries.
