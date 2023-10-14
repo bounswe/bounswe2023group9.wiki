@@ -134,14 +134,12 @@
 * 1.2.7 Graph Visualization
   * 1.2.7.1 The platform shall visualize the graph.
 
-* 1.2.8 Notifications
-	* 1.2.8.1 Notifications shall include a message which contains information about the cause or reason behind it.
-	* 1.2.8.2 Notifications shall only be delivered to users who are directly concerned.
-	* 1.2.8.3 Notifications shall be sent immediately after the event that triggers them occurs.
-	* 1.2.8.4 Notifications should be sent only once.
-	* 1.2.8.5 Notifications shall be sent via e-mail if the chooses to receive notifications via e-mail.
-	* 1.2.8.6 Notifications shall be compatible with iOS and Android devices and optimized for mobile devices.
-	* 1.2.8.7 Notifications intended for mobile devices shall be sent as push notifications.
+* 1.2.8 Email Notifications
+	* 1.2.8.1 Email notifications shall include a message which contains information about the cause or reason behind it.
+	* 1.2.8.2 Email notifications shall only be delivered to users who are directly concerned.
+	* 1.2.8.3 Email notifications shall be sent immediately after the event that triggers them occurs.
+	* 1.2.8.4 Email notifications should be sent only once.
+	* 1.2.8.5 Email notifications shall be sent via e-mail if the chooses to receive notifications via e-mail.
 
 * 1.2.9 Workspaces
     * 1.2.9.1 Workspaces shall let contributors add editable entries.
