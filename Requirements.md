@@ -96,10 +96,9 @@
 	* 1.2.1.3 Nodes shall have semantic tags regarding to their subjects. 
 	* 1.2.1.4 Nodes shall have Wiki tags. 
 	* 1.2.1.5 Nodes shall have a questions/answers section.
-	* 1.2.1.6 Nodes shall be published after the approval of the review processes of workspaces.
-	* 1.2.1.7 Nodes shall be objectable by contributors.
+	* 1.2.1.6 Nodes shall be objectable by contributors.
     * 1.2.1.7 Nodes shall have public annotations.
-    * 1.2.1.8 Nodes should be created upon approval of a workspace.
+    * 1.2.1.8 Nodes shall be created and published upon approval of a workspace.
 
 
 * 1.2.2 Reviews
