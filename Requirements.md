@@ -66,7 +66,7 @@
 * 1.1.2 User Interactions
 	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
 	* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
-	* 1.1.2.3 Contributors shall be able to edit the nodes of collaborated contributors.
+	* 1.1.2.3 Contributors shall be able to see and contribute to the workspaces they collaborate.
 	* 1.1.2.4 Basic users shall be able to ask questions to contributors' nodes.
 	* 1.1.2.5 Contributors shall be able to reply asked questions about his/her nodes.
     
