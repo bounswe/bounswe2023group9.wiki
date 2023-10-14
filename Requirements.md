@@ -20,7 +20,7 @@
 	* 1.1.1.1 Guests
    	    * 1.1.1.1.1 Guests shall be able to view the nodes and their references.
    	    * 1.1.1.1.2 Guests shall be able to view the contributors of nodes.
-  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers, wiki tags and public annotations of each node.
+  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers, wiki tags, semantic tags, and public annotations of each node.
         * 1.1.1.1.4 Guests shall be able to sign-up.
 
 	* 1.1.1.2 Basic users
@@ -44,7 +44,7 @@
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit them.
 		* 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
         * 1.1.1.3.9 Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.
-        * 1.1.1.3.10 Contributors shall be able to add tags and wiki tags to their workspaces. 
+        * 1.1.1.3.10 Contributors shall be able to add semantic tags and wiki tags to their workspaces. 
 		
 	* 1.1.1.4 Reviewers
 		* 1.1.1.4.1 Reviewers shall be able to accept or reject the workspaces which are submitted by contributors
