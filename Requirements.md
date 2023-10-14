@@ -1,6 +1,6 @@
  ### Glossary 
 * **Node:** An object that stores any bit of knowledge which is referenceable by other nodes. It may be a theorem, conjecture, corollary, experience, observation, proof, law, formula.
-* **Workspace:** A collaborative platform for contributors to develop ideas in form the of consecutive entries.
+* **Workspace:** A collaborative platform for contributors to develop ideas in the form of consecutive entries. A workspace is added to the node graph when a randomly assigned reviewer accept it to be added.
 * **Entry:** An editable text presenting unit of work constructed within a workspace.
 * **Contributor:** A user who can submit nodes, link external or internal materials to nodes, ask and answer questions after being authenticated.
 * **Reviewer:** A contributor user who can review the submitted nodes or objections to be accepted or rejected.
