@@ -77,8 +77,9 @@
 - Oğuz Pançuk
 
 
-# Implamentation Strategies
--
--
--
--
+# Implementation Strategies
+1. Main Branch Protection Strategy: Developers can not commit directly to main branch, backend branch and frontend branch.
+2. Unit tests will be implemented by the developers who developed related features. They have to be included in the same pull request with the related feature.
+3. In the frontend side of the project, vscode flutter plugin's default formatter will be used by all developers. And in the backend side of the project, vscode django plugin's default will be used by all developers.
+4. Branch's will be created based on the features that will be implamented.
+5. Pull requests will be connected to the related issues.
