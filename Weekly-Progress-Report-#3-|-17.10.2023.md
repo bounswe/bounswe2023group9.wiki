@@ -16,7 +16,7 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Updating the requirements according to the decisions taken and discussions with the product owner | [#260](https://github.com/bounswe/bounswe2023group9/issues/260) | Team | 13.10.2023 | 1hr | 1.5hr | -- |
+| Updating the requirements according to the decisions taken and discussions with the product owner | [#260](https://github.com/bounswe/bounswe2023group9/issues/260) | Team | 13.10.2023 | 1hr | 1.5hr | [wiki](https://github.com/bounswe/bounswe2023group9/wiki/Requirements) |
 | Updating the UML diagrams according to the updates in the requirements | [#261](https://github.com/bounswe/bounswe2023group9/issues/261) | Team | 17.10.2023 | 3hr | -- | -- |
 | Review of the Project Plan | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 12.10.2023 | 1hr | 1.5hr | [wiki](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan) |
 | Review of the RAM table | [#262](https://github.com/bounswe/bounswe2023group9/issues/262) | Team | 12.10.2023 | 1hr | 1.5hr| [link](https://docs.google.com/spreadsheets/d/1KRzeKsct_cMXewCietioMtawmq9x1PCp/edit?rtpof=true&sd=true#gid=530145138) |
