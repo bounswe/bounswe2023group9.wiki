@@ -45,18 +45,20 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | -- | 24.10.2023 | -hr |
-| Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | -- | 22.10.2023 | -hr |
-| Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | -- | 22.10.2023 | -hr |
+| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | Hakan, Ömer Şükrü | 24.10.2023 | 5hr |
+| Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr |
+| Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr |
 | Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr |
 | Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr |
 | Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr |
-| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | -- | 22.10.2023 | -hr |
-| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | -- | 22.10.2023 | -hr |
-| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | -- | 22.10.2023 | -hr |
-| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | -- | 22.10.2023 | -hr |
-| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | -- | 22.10.2023 | -hr |
-| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | -- | 22.10.2023 | -hr |
+| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr |
+| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr |
+| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr |
+| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | Bera | 22.10.2023 | 3hr |
+| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | Bera | 22.10.2023 | 1hr |
+| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | Bera | 22.10.2023 | 1hr |
+| Question Class/Model Implementation | [#298](https://github.com/bounswe/bounswe2023group9/issues/298) | Ömer Şükrü | 22.10.2023 | 2hr |
+| Semantic Tag Class/Model Implementation | [#299](https://github.com/bounswe/bounswe2023group9/issues/299) | Ömer Şükrü | 22.10.2023 | 2hr |
 
 ## Risks
 - Some of the tasks are dependent therefore we may have timing issues.
