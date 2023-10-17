@@ -45,23 +45,22 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-|  | [#260](https://github.com/bounswe/bounswe2023group9/issues/260) | Team | 24.10.2023 | hr |
-|  | [#261](https://github.com/bounswe/bounswe2023group9/issues/261) | Team | 24.10.2023 | hr |
-|  | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 24.10.2023 | hr |
-|  | [#262](https://github.com/bounswe/bounswe2023group9/issues/262) | Team | 24.10.2023 | hr |
-|  | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team | 24.10.2023 | hr |
-|  | [#263](https://github.com/bounswe/bounswe2023group9/issues/263) | Back-end Team | 24.10.2023 | hr |
-|  | [#264](https://github.com/bounswe/bounswe2023group9/issues/264) | Team | 24.10.2023 | hr |
-|  | [#265](https://github.com/bounswe/bounswe2023group9/issues/265) | Team | 24.10.2023 | hr |
-|  | [#255](https://github.com/bounswe/bounswe2023group9/issues/255) | Back-end Team | 24.10.2023 | hr |
-|  | [#256](https://github.com/bounswe/bounswe2023group9/issues/256) | Back-end Team | 24.10.2023 | hr |
-|  | [#257](https://github.com/bounswe/bounswe2023group9/issues/257) | Back-end Team | 24.10.2023 | hr |
-|  | [#266](https://github.com/bounswe/bounswe2023group9/issues/266) | Front-end Team | 24.10.2023 | hr |
-|  | [#267](https://github.com/bounswe/bounswe2023group9/issues/267) | Front-end Team | 24.10.2023 | hr |
-
+| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | -- | 24.10.2023 | -hr |
+| Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | -- | 22.10.2023 | -hr |
+| Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | -- | 22.10.2023 | -hr |
+| Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr |
+| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr |
+| Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr |
+| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | -- | 22.10.2023 | -hr |
+| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | -- | 22.10.2023 | -hr |
+| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | -- | 22.10.2023 | -hr |
+| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | -- | 22.10.2023 | -hr |
+| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | -- | 22.10.2023 | -hr |
+| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | -- | 22.10.2023 | -hr |
 
 ## Risks
--
+- Some of the tasks are dependent therefore we may have timing issues.
+- While it's not a significant risk, it's important to acknowledge that implementing the homepage before incorporating search functionalities and graph visualization is a deliberate decision. This approach prioritizes a generic structure for the homepage at this stage, with plans to enhance it over time.
 
 ## Participants
 - Ahmed Bera Pay
