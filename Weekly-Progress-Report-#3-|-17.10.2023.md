@@ -14,29 +14,29 @@
 **Our objective for the following week** is to focus on defining critical data models and classes for user types, nodes, proofs, theorems ensuring a strong foundation for project's core functionality. Additionally, we'll also work on creating a generic page template, set up home and profile pages.
 
 ## What was planned for the week? How did it go?
-| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration |
-| --- | --- | --- | --- | --- | --- |
-| Updating the requirements according to the decisions taken and discussions with the product owner | [#260](https://github.com/bounswe/bounswe2023group9/issues/260) | Team | 13.10.2023 | 1hr | 1.5hr |
-| Updating the UML diagrams according to the updates in the requirements | [#261](https://github.com/bounswe/bounswe2023group9/issues/261) | Team | 17.10.2023 | 3hr | |
-| Review of the Project Plan | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 12.10.2023 | 1hr | 1.5hr |
-| Review of the RAM table | [#262](https://github.com/bounswe/bounswe2023group9/issues/262) | Team | 12.10.2023 | 1hr | 1h.5r|
-| Designing file structure outlines for front-end | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team | 13.10.2023 | 2hr | 1.5hr |
-| Designing file structure outlines for back-end | [#263](https://github.com/bounswe/bounswe2023group9/issues/263) | Back-end Team | 13.10.2023 | 2hr | 2hr |
-| Deciding and setting up development, testing environment | [#264](https://github.com/bounswe/bounswe2023group9/issues/264) | Team | 13.10.2023 | 2hr | 2hr |
-| Defining authentication mechanisms  | [#265](https://github.com/bounswe/bounswe2023group9/issues/265) | Team | 13.10.2023 | 2hr | 1.5hr |
-| Creating User Models  | [#255](https://github.com/bounswe/bounswe2023group9/issues/255) | Back-end Team | 15.10.2023 | 5hr |1hr|
-| Signup Page POST API | [#256](https://github.com/bounswe/bounswe2023group9/issues/256) | Back-end Team | 15.10.2023 | 3hr |2hr|
-| Login Page POST API | [#257](https://github.com/bounswe/bounswe2023group9/issues/257) | Back-end Team | 15.10.2023 | 3hr |2hr|
-| Signup Page | [#266](https://github.com/bounswe/bounswe2023group9/issues/266) | Front-end Team | 17.10.2023 | 5hr | 6hr |
-| Login Page | [#267](https://github.com/bounswe/bounswe2023group9/issues/267) | Front-end Team | 17.10.2023 | 5hr | 5hr |
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Updating the requirements according to the decisions taken and discussions with the product owner | [#260](https://github.com/bounswe/bounswe2023group9/issues/260) | Team | 13.10.2023 | 1hr | 1.5hr | -- |
+| Updating the UML diagrams according to the updates in the requirements | [#261](https://github.com/bounswe/bounswe2023group9/issues/261) | Team | 17.10.2023 | 3hr | -- | -- |
+| Review of the Project Plan | [#252](https://github.com/bounswe/bounswe2023group9/issues/252) | Team | 12.10.2023 | 1hr | 1.5hr | [wiki](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan) |
+| Review of the RAM table | [#262](https://github.com/bounswe/bounswe2023group9/issues/262) | Team | 12.10.2023 | 1hr | 1.5hr| [link](https://docs.google.com/spreadsheets/d/1KRzeKsct_cMXewCietioMtawmq9x1PCp/edit?rtpof=true&sd=true#gid=530145138) |
+| Designing file structure outlines for front-end | [#254](https://github.com/bounswe/bounswe2023group9/issues/254) | Front-end Team | 13.10.2023 | 2hr | 1.5hr | [#269](https://github.com/bounswe/bounswe2023group9/pull/269) |
+| Designing file structure outlines for back-end | [#263](https://github.com/bounswe/bounswe2023group9/issues/263) | Back-end Team | 13.10.2023 | 2hr | 2hr | [#273](https://github.com/bounswe/bounswe2023group9/pull/273) |
+| Deciding and setting up development, testing environment | [#264](https://github.com/bounswe/bounswe2023group9/issues/264) | Team | 13.10.2023 | 2hr | 2hr | [page](https://github.com/bounswe/bounswe2023group9/actions/workflows/back-end-test-workflow.yml) |
+| Defining authentication mechanisms  | [#265](https://github.com/bounswe/bounswe2023group9/issues/265) | Team | 13.10.2023 | 2hr | 1.5hr | [#276](https://github.com/bounswe/bounswe2023group9/pull/276) |
+| Creating User Models  | [#255](https://github.com/bounswe/bounswe2023group9/issues/255) | Back-end Team | 15.10.2023 | 5hr |1hr| [#276](https://github.com/bounswe/bounswe2023group9/pull/276) |
+| Signup Page POST API | [#256](https://github.com/bounswe/bounswe2023group9/issues/256) | Back-end Team | 15.10.2023 | 3hr |2hr| [#276](https://github.com/bounswe/bounswe2023group9/pull/276) |
+| Login Page POST API | [#257](https://github.com/bounswe/bounswe2023group9/issues/257) | Back-end Team | 15.10.2023 | 3hr |2hr| [#276](https://github.com/bounswe/bounswe2023group9/pull/276) |
+| Signup Page | [#266](https://github.com/bounswe/bounswe2023group9/issues/266) | Front-end Team | 17.10.2023 | 5hr | 6hr | [#282](https://github.com/bounswe/bounswe2023group9/pull/282) |
+| Login Page | [#267](https://github.com/bounswe/bounswe2023group9/issues/267) | Front-end Team | 17.10.2023 | 5hr | 5hr | [#282](https://github.com/bounswe/bounswe2023group9/pull/282) |
 
 
 ## Completed tasks that were not planned for the week
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
-| Get authenticated user API is written | [#275](https://github.com/bounswe/bounswe2023group9/issues/275) | Ömer Şükrü | 30mins | -- |
-| CORS policy implamentation | [#279](https://github.com/bounswe/bounswe2023group9/issues/279) | Hakan | 1hr | -- |
-| Implamenting Tests for API | [#279](https://github.com/bounswe/bounswe2023group9/issues/279) | Backend Team | 1hr | -- |
+| Get authenticated user API is written | [#275](https://github.com/bounswe/bounswe2023group9/issues/275) | Ömer Şükrü | 30mins | [#276](https://github.com/bounswe/bounswe2023group9/pull/276) |
+| CORS policy implamentation | [#279](https://github.com/bounswe/bounswe2023group9/issues/279) | Hakan | 1hr | [#280](https://github.com/bounswe/bounswe2023group9/pull/280) |
+| Implamenting Tests for API | [#279](https://github.com/bounswe/bounswe2023group9/issues/279) | Backend Team | 1hr | [#281](https://github.com/bounswe/bounswe2023group9/pull/281) |
 
 ## Planned vs. Actual
 - We planned to update UML diagrams according to changes in the requirements. However we decided wait for the requirement revision of the product owner before updating the diagrams.
