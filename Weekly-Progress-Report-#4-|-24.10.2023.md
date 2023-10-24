@@ -22,9 +22,9 @@
 | Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | -- | -- |
 | Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | -- | -- |
 | Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | -- | -- |
-| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | -- | -- |
-| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | -- | -- |
-| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr | -- | -- |
+| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | 1hr | [#319](https://github.com/bounswe/bounswe2023group9/pull/319) |
+| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | 1hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
+| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr | 2hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
 | Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | Bera | 22.10.2023 | 3hr | -- | -- |
 | Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | Bera | 22.10.2023 | 1hr | -- | -- |
 | Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | Bera | 22.10.2023 | 1hr | -- | -- |
