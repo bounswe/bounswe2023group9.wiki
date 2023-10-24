@@ -19,7 +19,7 @@
 | Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | Hakan, Ömer Şükrü | 24.10.2023 | 5hr | -- | -- |
 | Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr | -- | -- |
 | Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr | -- | -- |
-| Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | -- | -- |
+| Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | 9hr | [#320](https://github.com/bounswe/bounswe2023group9/pull/320) |
 | Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | 15hr | -- |
 | Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | -- | -- |
 | Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | 1hr | [#319](https://github.com/bounswe/bounswe2023group9/pull/319) |
@@ -37,7 +37,7 @@
 | -------- | ----- | -------- | --- | --- |
 
 ## Planned vs. Actual
-- 
+- We planned to implement the profile page completely. But, due to the dependency on the API calls that are not implemented yet, we had to postpone the development of the some of the features and screen tests of the profile page to the next week.
 -
 
 ## Your plans for the next week
@@ -48,7 +48,7 @@
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | -- | 28.10.2023 | -- |
 | Enhance Home Page | [#328](https://github.com/bounswe/bounswe2023group9/issues/) | Mehmet | 31.10.2023 | 7hr |
 | Add Search Functionality to Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
-| Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) |  | 31.10.2023 | 5hr |
+| Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) | Zülal | 31.10.2023 | 5hr |
 | Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | -- | 28.10.2023 | -- |
 | Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr |
 | Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr |
@@ -56,7 +56,7 @@
 
 
 ## Risks
-- 
+- Frontend pages have dependency on implementation of APIs. Therefore, if they are not delivered on time, frontend tasks might be incomplete.
 - 
 
 ## Participants
