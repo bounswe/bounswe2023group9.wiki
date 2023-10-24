@@ -11,7 +11,7 @@
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
 - **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
 
-**Our objective for the following week** is to focus on ----------------------------
+**Our objective for the following week** is to focus on creating a functioning application for the presentation. 
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
@@ -20,7 +20,7 @@
 | Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr | -- | -- |
 | Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr | -- | -- |
 | Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | -- | -- |
-| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | -- | -- |
+| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | 15hr | -- |
 | Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | -- | -- |
 | Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | 1hr | [#319](https://github.com/bounswe/bounswe2023group9/pull/319) |
 | Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | 1hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
@@ -46,7 +46,7 @@
 | Enhance Profile Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) | | 31.10.2023 | 4hr |
 | Enhance Profile Settings | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | | 31.10.2023 | 4hr |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | -- | 28.10.2023 | -- |
-| Enhance Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
+| Enhance Home Page | [#328](https://github.com/bounswe/bounswe2023group9/issues/) | Mehmet | 31.10.2023 | 7hr |
 | Add Search Functionality to Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) |  | 31.10.2023 | 5hr |
 | Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | -- | 28.10.2023 | -- |
@@ -63,7 +63,6 @@
 - Ahmed Bera Pay
 - Ahmet Abdullah Susuz
 - Arda Arslan
-- Ali Mert Geben
 - Bengisu Kübra Takkin
 - Hakan Emre Aktaş
 - Leyla Yayladere
