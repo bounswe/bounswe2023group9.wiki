@@ -11,7 +11,7 @@
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
 - **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
 
-**Our objective for the following week** is to focus on creating a functioning application for the presentation. 
+**Our objective for the following week** is to focus on creating a functioning application for the presentation. For now, backend and frontend are not connected enough and the design of the pages needs to be enhanced further. We aim to eliminate these problems as much as possible.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
@@ -20,8 +20,8 @@
 | Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr | -- | -- |
 | Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr | -- | -- |
 | Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | 9hr | [#320](https://github.com/bounswe/bounswe2023group9/pull/320) |
-| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | 15hr | #320 |
-| Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | 3hr | #320|
+| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | 15hr | [#320](https://github.com/bounswe/bounswe2023group9/pull/320) |
+| Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | 3hr | [#320](https://github.com/bounswe/bounswe2023group9/pull/320) |
 | Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | 1hr | [#319](https://github.com/bounswe/bounswe2023group9/pull/319) |
 | Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | 1hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
 | Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr | 2hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
