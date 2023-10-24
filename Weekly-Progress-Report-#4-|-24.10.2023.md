@@ -51,6 +51,9 @@
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) |  | 31.10.2023 | 5hr |
 | Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | -- | 28.10.2023 | -- |
 | Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr |
+| Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr |
+| Theorem Model GET API Implementation | [#327](https://github.com/bounswe/bounswe2023group9/issues/327) | Arda Arslan | 30.10.2023 | 3hr |
+
 
 ## Risks
 - 
