@@ -37,6 +37,8 @@ None
 
 ## Planned vs. Actual
 - We planned to implement the profile page completely. But, due to the dependency on the API calls that are not implemented yet, we had to postpone the development of the some of the features and screen tests of the profile page to the next week.
+- Profile Page GET API could not be implemented within this week, will be implemented the following week.
+- Home Page GET API is mostly implemented but will be completed the following week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
