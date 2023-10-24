@@ -25,11 +25,11 @@
 | Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | 1hr | [#319](https://github.com/bounswe/bounswe2023group9/pull/319) |
 | Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | 1hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
 | Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr | 2hr | [#310](https://github.com/bounswe/bounswe2023group9/pull/310) |
-| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | Bera | 22.10.2023 | 3hr | -- | -- |
-| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | Bera | 22.10.2023 | 1hr | -- | -- |
-| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | Bera | 22.10.2023 | 1hr | -- | -- |
-| Question Class/Model Implementation | [#298](https://github.com/bounswe/bounswe2023group9/issues/298) | Ömer Şükrü | 22.10.2023 | 2hr | -- | -- |
-| Semantic Tag Class/Model Implementation | [#299](https://github.com/bounswe/bounswe2023group9/issues/299) | Ömer Şükrü | 22.10.2023 | 2hr | -- | -- |
+| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | Bera | 22.10.2023 | 3hr | 3hr| [#302](https://github.com/bounswe/bounswe2023group9/pull/302) |
+| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | Bera | 22.10.2023 | 1hr | 1hr | [#302](https://github.com/bounswe/bounswe2023group9/pull/302)|
+| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | Bera | 22.10.2023 | 1hr | 1hr | [#302](https://github.com/bounswe/bounswe2023group9/pull/302)|
+| Question Class/Model Implementation | [#298](https://github.com/bounswe/bounswe2023group9/issues/298) | Ömer Şükrü | 22.10.2023 | 2hr | 2hr | [#317](https://github.com/bounswe/bounswe2023group9/pull/317) |
+| Semantic Tag Class/Model Implementation | [#299](https://github.com/bounswe/bounswe2023group9/issues/299) | Ömer Şükrü | 22.10.2023 | 2hr | 2hr | [#317](https://github.com/bounswe/bounswe2023group9/pull/317)|
 
 
 ## Completed tasks that were not planned for the week
@@ -45,11 +45,12 @@
 | --- | --- | --- | --- | --- |
 | Enhance Profile Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) | | 31.10.2023 | 4hr |
 | Enhance Profile Settings | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | | 31.10.2023 | 4hr |
-| Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | -- | 28.10.2023 | -- |
+| Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Oğuz| 28.10.2023 | 4hr|
+| Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü| 28.10.2023 | 3hr|
 | Enhance Home Page | [#328](https://github.com/bounswe/bounswe2023group9/issues/) | Mehmet | 31.10.2023 | 7hr |
-| Add Search Functionality to Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
+| Add Search Functionality to Home Page | [#329](https://github.com/bounswe/bounswe2023group9/issues/329) | Hakan | 31.10.2023 | 7hr |
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) | Zülal | 31.10.2023 | 5hr |
-| Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | -- | 28.10.2023 | -- |
+| Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | Ahmed Bera | 28.10.2023 | 3hr|
 | Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr |
 | Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr |
 | Theorem Model GET API Implementation | [#327](https://github.com/bounswe/bounswe2023group9/issues/327) | Arda Arslan | 30.10.2023 | 3hr |
@@ -57,7 +58,6 @@
 
 ## Risks
 - Frontend pages have dependency on implementation of APIs. Therefore, if they are not delivered on time, frontend tasks might be incomplete.
-- 
 
 ## Participants
 - Ahmed Bera Pay
