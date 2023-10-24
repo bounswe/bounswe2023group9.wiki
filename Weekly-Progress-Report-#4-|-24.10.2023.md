@@ -16,7 +16,7 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | Hakan, Ömer Şükrü | 24.10.2023 | 5hr | -- | -- |
+| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | Hakan, Ömer Şükrü | 24.10.2023 | 5hr | 5hr | [link](https://github.com/orgs/bounswe/projects/25/views/7) |
 | Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr | -- | -- |
 | Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr | -- | -- |
 | Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | 9hr | [#320](https://github.com/bounswe/bounswe2023group9/pull/320) |
