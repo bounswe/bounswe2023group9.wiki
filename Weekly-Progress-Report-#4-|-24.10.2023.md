@@ -41,8 +41,8 @@ None
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Enhance Profile Page | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | Bengisu, Leyla | 31.10.2023 | 4hr |
-| Enhance Profile Settings | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu | 28.10.2023 | 3hr |
+| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Bengisu, Leyla | 31.10.2023 | 4hr |
+| Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Oğuz| 28.10.2023 | 4hr|
 | Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü| 28.10.2023 | 3hr|
 | Implement Generic Design | [#315](https://github.com/bounswe/bounswe2023group9/issues/315) | Ömer Faruk| 31.10.2023 | 3hr|
