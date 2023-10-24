@@ -1,0 +1,71 @@
+# Project Development Weekly Progress Report #4
+
+**Team Name:** Collaborative Science Platform
+
+**Date:** 24.10.2023
+
+## Progress Summary
+**This week** we focused on defining critical data models and classes for user types, nodes, proofs, theorems ensuring a strong foundation for project's core functionality. Additionally, we did also work on creating a generic page template, set up home and profile pages.
+
+**Subteams:**
+- **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
+- **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
+
+**Our objective for the following week** is to focus on ----------------------------
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Transfer Project Plan to Github Project Road Map Page | [#283](https://github.com/bounswe/bounswe2023group9/issues/283) | Hakan, Ömer Şükrü | 24.10.2023 | 5hr | -- | -- |
+| Profile Page GET API | [#285](https://github.com/bounswe/bounswe2023group9/issues/285) | Oğuz | 22.10.2023 | 2hr | -- | -- |
+| Home Page GET API | [#286](https://github.com/bounswe/bounswe2023group9/issues/286) | Ali Mert, Hakan | 22.10.2023 | 5hr | -- | -- |
+| Profile Page | [#288](https://github.com/bounswe/bounswe2023group9/issues/288) | Bengisu, Leyla, Zülal | 24.10.2023 | 9hr | -- | -- |
+| Home Page | [#289](https://github.com/bounswe/bounswe2023group9/issues/289) | Abdullah, Mehmet, Ömer Faruk | 24.10.2023 | 12hr | -- | -- |
+| Generic Parent Page | [#290](https://github.com/bounswe/bounswe2023group9/issues/290) | Ömer Faruk | 22.10.2023 | 2hr | -- | -- |
+| Admin Class/Model Implementation | [#291](https://github.com/bounswe/bounswe2023group9/issues/291) | Arda | 22.10.2023 | 1hr | -- | -- |
+| Reviewer Class/Model Implementation | [#292](https://github.com/bounswe/bounswe2023group9/issues/292) | Arda | 22.10.2023 | 1hr | -- | -- |
+| Contributor Class/Model Implementation | [#293](https://github.com/bounswe/bounswe2023group9/issues/293) | Arda | 22.10.2023 | 3hr | -- | -- |
+| Node Class/Model Implementation | [#294](https://github.com/bounswe/bounswe2023group9/issues/294) | Bera | 22.10.2023 | 3hr | -- | -- |
+| Theorem Class/Model Implementation | [#296](https://github.com/bounswe/bounswe2023group9/issues/296) | Bera | 22.10.2023 | 1hr | -- | -- |
+| Proof Class/Model Implementation | [#297](https://github.com/bounswe/bounswe2023group9/issues/297) | Bera | 22.10.2023 | 1hr | -- | -- |
+| Question Class/Model Implementation | [#298](https://github.com/bounswe/bounswe2023group9/issues/298) | Ömer Şükrü | 22.10.2023 | 2hr | -- | -- |
+| Semantic Tag Class/Model Implementation | [#299](https://github.com/bounswe/bounswe2023group9/issues/299) | Ömer Şükrü | 22.10.2023 | 2hr | -- | -- |
+
+
+## Completed tasks that were not planned for the week
+| Description  | Issue | Assignee | Due | PR |
+| -------- | ----- | -------- | --- | --- |
+
+## Planned vs. Actual
+- 
+-
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+| Enhance Profile Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) | | 31.10.2023 | 4hr |
+| Enhance Profile Settings | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | | 31.10.2023 | 4hr |
+| Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | -- | 28.10.2023 | -- |
+| Enhance Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
+| Add Search Functionality to Home Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) |  | 31.10.2023 | 7hr |
+| Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) |  | 31.10.2023 | 5hr |
+| Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | -- | 28.10.2023 | -- |
+| Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr |
+
+## Risks
+- 
+- 
+
+## Participants
+- Ahmed Bera Pay
+- Ahmet Abdullah Susuz
+- Arda Arslan
+- Ali Mert Geben
+- Bengisu Kübra Takkin
+- Hakan Emre Aktaş
+- Leyla Yayladere
+- Mehmet Süzer
+- Ömer Faruk Ünal
+- Ömer Şükrü Uyduran
+- Oğuz Pançuk
+- Zülal Molla
