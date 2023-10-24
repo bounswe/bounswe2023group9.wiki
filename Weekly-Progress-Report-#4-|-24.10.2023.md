@@ -50,7 +50,7 @@
 | Implement Generic Design | [#315](https://github.com/bounswe/bounswe2023group9/issues/315) | Ömer Faruk| 31.10.2023 | 3hr|
 | Revise Login-Signup Flow | [#314](https://github.com/bounswe/bounswe2023group9/issues/314) | Ömer Faruk| 31.10.2023 | 3hr|
 | Enhance Home Page | [#328](https://github.com/bounswe/bounswe2023group9/issues/) | Mehmet | 31.10.2023 | 7hr |
-| Add Search Functionality to Home Page | [#329](https://github.com/bounswe/bounswe2023group9/issues/329) | Abdullah, Ömer Faruk | 31.10.2023 | 10hr |
+| Add Search Functionality to Home Page -FE | [#331](https://github.com/bounswe/bounswe2023group9/issues/331) | Abdullah, Ömer Faruk | 31.10.2023 | 10hr |
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) | Zülal | 31.10.2023 | 5hr |
 | Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | Ahmed Bera | 28.10.2023 | 3hr|
 | Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr |
