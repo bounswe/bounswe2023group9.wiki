@@ -33,18 +33,16 @@
 
 
 ## Completed tasks that were not planned for the week
-| Description  | Issue | Assignee | Due | PR |
-| -------- | ----- | -------- | --- | --- |
+None
 
 ## Planned vs. Actual
 - We planned to implement the profile page completely. But, due to the dependency on the API calls that are not implemented yet, we had to postpone the development of the some of the features and screen tests of the profile page to the next week.
--
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Enhance Profile Page | [#](https://github.com/bounswe/bounswe2023group9/issues/) | Bengisu | 31.10.2023 | 4hr |
-| Enhance Profile Settings | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | Bengisu, Leyla | 31.10.2023 | 4hr |
+| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Leyla | 31.10.2023 | 4hr |
+| Enhance Profile Settings | [#322](https://github.com/bounswe/bounswe2023group9/issues/322) | Bengisu | 31.10.2023 | 4hr |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Oğuz| 28.10.2023 | 4hr|
 | Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü| 28.10.2023 | 3hr|
 | Implement Generic Design | [#315](https://github.com/bounswe/bounswe2023group9/issues/315) | Ömer Faruk| 31.10.2023 | 3hr|
