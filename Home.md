@@ -25,7 +25,7 @@ Check out our [requirements page](https://github.com/bounswe/bounswe2023group9/w
 
 ## Responsibility Assignment Matrix (RAM)
 
-[RAM](https://docs.google.com/spreadsheets/d/1KRzeKsct_cMXewCietioMtawmq9x1PCp/edit?usp=sharing&ouid=100219605893056724079&rtpof=true&sd=true)
+[RAM](https://github.com/bounswe/bounswe2023group9/wiki/RAM)
 
 ## Project Plan
 
