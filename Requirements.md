@@ -1,6 +1,6 @@
  ### Glossary 
 * **Node:** An object that stores any bit of knowledge which is referenceable by other nodes. It may be a theorem, conjecture, corollary, experience, observation, proof, law, formula.
-* **Workspace:** A collaborative platform for contributors to develop ideas in the form of consecutive entries. A workspace is added to the node graph when a randomly assigned reviewer accept it to be added.
+* **Workspace:** A private collaborative platform for contributors to develop ideas in the form of consecutive entries. A node is created from a workspace  when a randomly assigned reviewer approves the workspace. Then the new node is added to the node graph.
 * **Entry:** An editable text presenting unit of work constructed within a workspace.
 * **Contributor:** A user who can submit nodes, link external or internal materials to nodes, ask and answer questions after being authenticated.
 * **Reviewer:** A contributor user who can review the submitted nodes or objections to be accepted or rejected.
@@ -30,14 +30,14 @@
 
 	* 1.1.1.3 Contributors
 		* 1.1.1.3.1 Contributors shall be able to create workspaces.
-		* 1.1.1.3.2 Contributors shall be able to link their workspaces with existing nodes.
+		* 1.1.1.3.2 Contributors shall be able to reference their workspaces from existing nodes.
 		* 1.1.1.3.3 Contributors shall be able to be notified via email .
 			* 1.1.1.3.3.1 Contributors shall be able to be notified via email when a node which he/she contributed is referenced by another contributor.
 			* 1.1.1.3.3.2 Contributors shall be able to be notified via email when his/her contribution is reviewed.
 			* 1.1.1.3.3.3 Contributors shall be able to be notified via email when his/her objection is reviewed.
 			* 1.1.1.3.3.4 Contributors shall be able to be notified via email when another contributor sends a collaboration request.
 			* 1.1.1.3.3.5 Contributors shall be able to be notified via email when a user asks a question about his/her node.
-		* 1.1.1.3.4 Contributors shall be able to add public annotations to the nodes they create before the reviewing process.
+		* 1.1.1.3.4 Contributors shall be able to add annotations that will be public after creating a node from the workspace to the workspaces they create before the reviewing process.
 		* 1.1.1.3.5 Contributors shall be able to issue an objection against a node.
 		* 1.1.1.3.6 Contributors shall be able to link external scientific materials to support his/her claim/node.
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit the entries.
@@ -66,8 +66,7 @@
 	* 1.1.2.1 Contributors shall be able to send a collaboration request to another contributor.
 	* 1.1.2.2 Contributors shall be able to accept or reject a collaboration request.
 	* 1.1.2.3 Contributors shall be able to see and contribute to the workspaces they collaborate.
-	* 1.1.2.4 Basic users shall be able to ask questions to contributors' nodes.
-	* 1.1.2.5 Contributors shall be able to reply asked questions about his/her nodes.
+	* 1.1.2.4 Contributors shall be able to reply asked questions about his/her nodes.
     
 
 * 1.1.3 Sign up & Login
@@ -140,6 +139,7 @@
     * 1.2.9.2 Workspaces shall be collaborative via sending request to desired contributors.
     * 1.2.9.3 Workspaces shall have first and final entries chosen by the contributors before they are submitted for the review.
     * 1.2.9.4 Workspaces shall let referenced nodes to be cited in the current work.
+    * 1.2.9.5 Workspaces shall be visible to only the contributors of the workspace.
 
 ## 2. Non-functional Requirements
 * 2.1 Availability
