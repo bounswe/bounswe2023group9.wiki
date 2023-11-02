@@ -9,7 +9,6 @@
 * **Admin:** An admin user who can create/delete/edit all users, nodes, questions and answers.
 * **Annotation:** A note that can be added to content of a node.
 * **Tag** : An object that identifies and categorizes specific objects such as nodes and users.
-* **Wiki Tag**: An object that is used to link a term or concept to its Wikipedia page.
 # Requirements
 ## 1. Functional Requirements
 
@@ -20,7 +19,7 @@
 	* 1.1.1.1 Guests
    	    * 1.1.1.1.1 Guests shall be able to view the nodes and their references.
    	    * 1.1.1.1.2 Guests shall be able to view the contributors and reviewers of the nodes.
-  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers, wiki tags, semantic tags, and public annotations of each node.
+  	    * 1.1.1.1.3 Guests shall be able to view the questions, answers, semantic tags, and public annotations of each node.
         * 1.1.1.1.4 Guests shall be able to sign-up.
 
 	* 1.1.1.2 Basic users
@@ -44,7 +43,7 @@
 		* 1.1.1.3.7 Contributors shall be able to track the progress of their workspace and edit the entries.
 		* 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
         * 1.1.1.3.9 Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.
-        * 1.1.1.3.10 Contributors shall be able to add semantic tags and wiki tags to their workspaces. 
+        * 1.1.1.3.10 Contributors shall be able to add semantic tags to their workspaces. 
 		
 	* 1.1.1.4 Reviewers
 		* 1.1.1.4.1 Reviewers shall be able to accept or reject the workspaces which are submitted by contributors
@@ -94,11 +93,10 @@
 	* 1.2.1.1 Nodes shall contain bits of knowledge that can represent a type of knowledge at any step in the scientific knowledge development process.
 	* 1.2.1.2 Nodes shall be referenceable/linkable to other nodes.
 	* 1.2.1.3 Nodes shall have semantic tags regarding to their subjects. 
-	* 1.2.1.4 Nodes shall have Wiki tags. 
-	* 1.2.1.5 Nodes shall have a questions/answers section.
-	* 1.2.1.6 Nodes shall be objectable by contributors.
-    * 1.2.1.7 Nodes shall have public annotations.
-    * 1.2.1.8 Nodes shall be created and published upon approval of a workspace.
+	* 1.2.1.4 Nodes shall have a questions/answers section.
+	* 1.2.1.5 Nodes shall be objectable by contributors.
+    * 1.2.1.6 Nodes shall have public annotations.
+    * 1.2.1.7 Nodes shall be created and published upon approval of a workspace.
 
 
 * 1.2.2 Reviews
