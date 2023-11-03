@@ -68,6 +68,7 @@ Our communication plan was well-suited for our project and facilitated the devel
 ### 6. Weekly Reports
 Weekly reports that we prepared during the lab sessions were crucial in tracking the progress of our development process. We had an opportunity to keep track of the issues that the team is working on and will work on next week. Also, we identified the risks beforehand and discussed how to avoid them. These reports also helped us to know how fast we should be progressing to reach the final milestone of our project on time.
 ### 7. Pre-release of the Software Project
+You can find the pre-release of our application [here](https://github.com/bounswe/bounswe2023group9/releases/tag/customer-milestone-1). It includes all the material in our project repository along with the APK of our mobile application.
 
 ## Evaluation of Tools and Processes We Have Used to Manage Our Team Project
 While developing the project, we used different platforms and tools to be able to work collaboratively. Each tool that we used during the implementation of the project allowed us to work efficiently. They helped us to work on the same documents and files simultaneously and keep track of the progression of the tasks assigned to the team members. Also, we have used some platforms to communicate with each other and get help. We selected our tools based on their simplicity, ease of use and efficiency. 
@@ -115,4 +116,153 @@ In the second week of the semester, the frontend team decided to use Flutter. It
 * 2.1.1 The system shall be available in the English language.
 * 2.4.1 User passwords shall be stored as hashed in the database.
 
+# Individual Contribution Reports
+## Member: Ahmed Bera Pay
 
+**Responsibilities:** 
+I took part in the back-end development. I implemented some of the models and API methods alongside tests for them. I also reviewed my teammates' works. Additionally I attended meetings regularly and contributed to discussions such as technology selection, reviewing artifacts from the last year.
+
+**Main contributions:** 
+I have implemented Node, Proof, Theorem models and a GET method for the Nodes. I also wrote tests for these models and Serializer methods.
+
+**Code-related significant issues:**
+* [Node View Page GET API](https://github.com/bounswe/bounswe2023group9/issues/324)
+* [Proof Class/Model Implementation](https://github.com/bounswe/bounswe2023group9/issues/297)
+* [Theorem Class/Model Implementation](https://github.com/bounswe/bounswe2023group9/issues/296)
+* [Node Class/Model Implementation](https://github.com/bounswe/bounswe2023group9/issues/294)
+* [Unit Tests for the API methods](https://github.com/bounswe/bounswe2023group9/issues/277)
+* [Database Initialization](https://github.com/bounswe/bounswe2023group9/issues/271)
+* [Creating User Models](https://github.com/bounswe/bounswe2023group9/issues/255)
+* [Backend Technology Decision](https://github.com/bounswe/bounswe2023group9/issues/248)
+**Management-related significant issues: **
+* [Password Change PUT API]([https://github.com/bounswe/bounswe2023group9/issues/330](https://github.com/bounswe/bounswe2023group9/issues/296))
+* [Unit Tests for the API methods]([https://github.com/bounswe/bounswe2023group9/issues/277](https://github.com/bounswe/bounswe2023group9/issues/296))
+* [Defining Authentication Mechanisms]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)265)
+* [Deciding and setting up development, testing environment]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)264)
+* [Login Page POST API]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)257)
+* [Signup Page POST API]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)256)
+* [Creating User Models]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)255)
+
+**Pull requests:**
+**Created:**
+* [Implement GET for Node](https://github.com/bounswe/bounswe2023group9/pull/343)
+* [Add Node, Theorem, Proof Model/Classes]([https://github.com/bounswe/bounswe2023group9/pull/302](https://github.com/bounswe/bounswe2023group9/pull/343))
+* [Create lab_report_04.md]([https://github.com/bounswe/bounswe2023group9/pull/335](https://github.com/bounswe/bounswe2023group9/pull/343))
+
+**Reviewed:** 
+* [Contributor GET API implementation]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)362)
+* [Implementation of GET API's for Theorem - Proof Models]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)348)
+* [Password change put api]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)345): There was a conflict due to change in imports. We met on Discord and solved the conflict by making changes and mutually reviewing.
+* [Backend Dockerfile and Readme.md]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)341)
+* [Profile Page GET API Update #336]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)336)
+* [Profile Page GET API #312]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)312)
+* [Authentication bug fix #303]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)303)
+* [Lab Report #3 #300]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)300)
+* [Backend Testing Workflow #281]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)281)
+
+**Additional information:** I helped to prepare some lab reports.
+
+##  Member: Arda Arslan
+**Responsibilities:**
+I am at the back-end team. So, my responsibilities evolved around back-end development tasks.  I've created new python classes,defined fields and functions, which were to be used as database models.  I've written and documented API endpoints that gather requested information, ready to be processed within the front-end application. All classes or code segments written are tested with test cases/scenarios after implementation.
+
+**Main contributions:**
+First, I examined requirements, suggested modifications, and applied them to the wiki page after reaching a consensus with the group. Then I investigated proposed back-end technologies and expressed my views to the team. Shared my ideas on how to divide tasks and how to distribute them over semester, while preparing the project plan. After all, I’ve started working on back-end development.
+
+**Code-related significant issues:**
+
+* [Admin Class/Model Implementation #291](https://github.com/bounswe/bounswe2023group9/issues/291)
+* [Reviewer Class/Model Implementation #292](https://github.com/bounswe/bounswe2023group9/issues/292)
+* [Contributor Class/Model Implementation #293](https://github.com/bounswe/bounswe2023group9/issues/293)
+* [Proof Model GET API Implementation #326](https://github.com/bounswe/bounswe2023group9/issues/326)
+* [Theorem Model GET API Implementation #327](https://github.com/bounswe/bounswe2023group9/issues/327)
+
+**Management-related significant issues:**
+
+* [Determining Tasks for Project Plan #238](https://github.com/bounswe/bounswe2023group9/issues/238)
+* [Preparation of Initial Project Plan #243](https://github.com/bounswe/bounswe2023group9/issues/243)
+
+**Pull requests:**
+
+* [Contributor and Reviewer Model/Class Implementation #310](https://github.com/bounswe/bounswe2023group9/pull/310) : Created to implement features.
+* [Admin Model Implementation #319](https://github.com/bounswe/bounswe2023group9/pull/319) : Created to implement features.
+* [Implementation of GET API's for Theorem - Proof Models #348](https://github.com/bounswe/bounswe2023group9/pull/348) : Created to implement features.
+* [Cumulative Backend to Main #355](https://github.com/bounswe/bounswe2023group9/pull/355) : Reviewed the PR after investigating all changes made by the  back-end team, checked all files one by one to appreciate each team member's work.
+
+**Additional information:** 
+I conducted a small research on Django model field referencing in quest of finding a more practical way of accessing list of attributes without specifying within the database model.
+
+## Member: Mehmet Süzer
+
+**Responsibilities**:
+I am a member of the frontend team. I mainly worked on designing a good UI for the web and mobile application. The design of some pages and UI components are mine.  
+
+**Main contributions:**
+
+* Reviewed requirements and discussed with teammates [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+* Researched possible frontend technologies [#249](https://github.com/bounswe/bounswe2023group9/issues/249)
+* Implemented of the app button [#267](https://github.com/bounswe/bounswe2023group9/issues/267)
+* Implemented of the app text field [#267](https://github.com/bounswe/bounswe2023group9/issues/267)
+* Designed the login page [#267](https://github.com/bounswe/bounswe2023group9/issues/267)
+* Designed a strong password checker for the signup page [#26](https://github.com/bounswe/bounswe2023group9/issues/266)
+* Designed a card for users [#289](https://github.com/bounswe/bounswe2023group9/issues/289), [#328](https://github.com/bounswe/bounswe2023group9/issues/328)
+* Designed a card for theorems [#289](https://github.com/bounswe/bounswe2023group9/issues/289)
+* Contributed to implementation of the search bar  #289, [#328](https://github.com/bounswe/bounswe2023group9/issues/328)
+* Designed a general layout for the home page [#289](https://github.com/bounswe/bounswe2023group9/issues/289)
+* Fixed some bugs about scrollability, non-functioning search icon
+* Implemented some date functions 
+* Code-related significant issues: 
+* Signup Page [#266](https://github.com/bounswe/bounswe2023group9/issues/266)
+* Login Page [#267](https://github.com/bounswe/bounswe2023group9/issues/267)
+* Home Page [#289](https://github.com/bounswe/bounswe2023group9/issues/289)
+* Enhancements for Home Page [#328](https://github.com/bounswe/bounswe2023group9/issues/328)
+
+**Management-related significant issues:** 
+
+* Review of the Project Requirements [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+* Decision for Frontend Technologies [#249](https://github.com/bounswe/bounswe2023group9/issues/249)
+
+**Pull requests:**
+ 
+* Enhance home [#342](https://github.com/bounswe/bounswe2023group9/pull/342): I implemented some functions to track date and time, added user cards and theorem cards for the home page, adjusted the paddings of the navigation bar, and implemented a search filter/type for the search bar. As far as I remember, there wasn’t any conflict in the code. 
+* Homepage web scrolling problem [#354](https://github.com/bounswe/bounswe2023group9/pull/354): I dealt with the scrollability problem that we encountered in the web version of the application. There was no conflict that I needed to solve. 
+* Profile page [#320](https://github.com/bounswe/bounswe2023group9/pull/320):  This a pull request which contains many commits from many members of the frontend team. I designed the login page, added a strong password checker, and implemented the general structure of the home page. I also reviewed the pull request in my local workspace, and everything seemed to be functioning properly.
+
+**Additional information:**
+ 
+I made a small contribution for the branch of one of the team members: [#353-commit](https://github.com/bounswe/bounswe2023group9/pull/353/commits/47c49e753cc2c62bcd6ba9465a7a85f224857e06)
+
+## Member: Zülal Molla
+
+**Responsibilities:**
+I was responsible for the revision of the requirements and class diagrams. I was also in charge of creating a responsive, reliable and user friendly user interface.
+
+**Main contributions:**
+I contributed to the design and functionality of the signup page.  I wrote providers to get profile page info and node details.I took part in designing the profile page. I created a basic structure for the profile page and implemented the about me section which includes personal info such as name, surname and email. I designed and implemented the node view page. I wrote a custom tab to be used in scrollable pages which is also used in the profile page.
+
+**Code-related significant issues:**
+
+* Enhancement for profile page [#332](https://github.com/bounswe/bounswe2023group9/issues/332)
+* Node view Page  [#321](https://github.com/bounswe/bounswe2023group9/issues/321)
+* Profile Page [#288](https://github.com/bounswe/bounswe2023group9/issues/288)
+* Signup Page [#266](https://github.com/bounswe/bounswe2023group9/issues/266)
+
+**Management-related significant issues:**
+
+* Updating the requirements [#260](https://github.com/bounswe/bounswe2023group9/issues/260)
+* Review of the Project Plan [#252](https://github.com/bounswe/bounswe2023group9/issues/252)
+* Diagram Revision [#251](https://github.com/bounswe/bounswe2023group9/issues/251)
+* Frontend technologies will be decided  [#249](https://github.com/bounswe/bounswe2023group9/issues/249)
+* Review of the Project Requirements [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+
+**Pull requests:**
+
+* added INTERNET permission [#366](https://github.com/bounswe/bounswe2023group9/pull/366): Only one line added to modify user permissions for the android application.
+* merge Frontend to main [#365](https://github.com/bounswe/bounswe2023group9/pull/365): This PR was a cumulative merge of the frontend branch to the main with all commits of  the frontend team.
+* Node view page [#351](https://github.com/bounswe/bounswe2023group9/pull/351), [#359](https://github.com/bounswe/bounswe2023group9/pull/359): These PRs include the details of the implementation of the node view page that displays details of a node. Since I was the only person developing this page there was not any conflict.
+* Profile page [#320](https://github.com/bounswe/bounswe2023group9/pull/320): I created a basic layout for the profile page. Implemented a provider to fetch profile info of the user and about me section. There were conflicts with the fields of the user class. Since the id of the user is not recorded on every page, I revised it as optional.
+* Signup page[ #282](https://github.com/bounswe/bounswe2023group9/pull/282): I contributed to the design and the implementation of the signup page. It was one of the first pages that we created. Therefore, there was no conflict with other branches.
+* Enhance home[ #342](https://github.com/bounswe/bounswe2023group9/pull/342): I reviewed and tested the code in my local workspace. Although there was not any conflict with the main branch, there was a possible conflict with a branch that I was currently working on. Therefore, I suggested updating the related  node model. In addition, contributors of the PR missed that we decided to not support custom profile pages for users. I reminded and we decided to fix it later. 
+
+**Additional information:**
+I designed and created a logo for the application. Created custom text styles to make the fonts consistent all over the project.
