@@ -134,31 +134,32 @@ I have implemented Node, Proof, Theorem models and a GET method for the Nodes. I
 * [Database Initialization](https://github.com/bounswe/bounswe2023group9/issues/271)
 * [Creating User Models](https://github.com/bounswe/bounswe2023group9/issues/255)
 * [Backend Technology Decision](https://github.com/bounswe/bounswe2023group9/issues/248)
-**Management-related significant issues: **
-* [Password Change PUT API]([https://github.com/bounswe/bounswe2023group9/issues/330](https://github.com/bounswe/bounswe2023group9/issues/296))
-* [Unit Tests for the API methods]([https://github.com/bounswe/bounswe2023group9/issues/277](https://github.com/bounswe/bounswe2023group9/issues/296))
-* [Defining Authentication Mechanisms]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)265)
-* [Deciding and setting up development, testing environment]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)264)
-* [Login Page POST API]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)257)
-* [Signup Page POST API]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)256)
-* [Creating User Models]([https://github.com/bounswe/bounswe2023group9/issues/](https://github.com/bounswe/bounswe2023group9/issues/296)255)
+
+**Management-related significant issues:**
+* [Password Change PUT API](https://github.com/bounswe/bounswe2023group9/issues/330)
+* [Unit Tests for the API methods](https://github.com/bounswe/bounswe2023group9/issues/277)
+* [Defining Authentication Mechanisms](https://github.com/bounswe/bounswe2023group9/issues/265)
+* [Deciding and setting up development, testing environment](https://github.com/bounswe/bounswe2023group9/issues/264)
+* [Login Page POST API](https://github.com/bounswe/bounswe2023group9/issues/257)
+* [Signup Page POST API](https://github.com/bounswe/bounswe2023group9/issues/256)
+* [Creating User Models](https://github.com/bounswe/bounswe2023group9/issues255)
 
 **Pull requests:**
 **Created:**
 * [Implement GET for Node](https://github.com/bounswe/bounswe2023group9/pull/343)
-* [Add Node, Theorem, Proof Model/Classes]([https://github.com/bounswe/bounswe2023group9/pull/302](https://github.com/bounswe/bounswe2023group9/pull/343))
-* [Create lab_report_04.md]([https://github.com/bounswe/bounswe2023group9/pull/335](https://github.com/bounswe/bounswe2023group9/pull/343))
+* [Add Node, Theorem, Proof Model/Classes](https://github.com/bounswe/bounswe2023group9/pull/302)
+* [Create lab_report_04.md](https://github.com/bounswe/bounswe2023group9/pull/335)
 
 **Reviewed:** 
-* [Contributor GET API implementation]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)362)
-* [Implementation of GET API's for Theorem - Proof Models]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)348)
-* [Password change put api]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)345): There was a conflict due to change in imports. We met on Discord and solved the conflict by making changes and mutually reviewing.
-* [Backend Dockerfile and Readme.md]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)341)
-* [Profile Page GET API Update #336]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)336)
-* [Profile Page GET API #312]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)312)
-* [Authentication bug fix #303]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)303)
-* [Lab Report #3 #300]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)300)
-* [Backend Testing Workflow #281]([https://github.com/bounswe/bounswe2023group9/pull/](https://github.com/bounswe/bounswe2023group9/pull/343)281)
+* [Contributor GET API implementation](https://github.com/bounswe/bounswe2023group9/pull/362)
+* [Implementation of GET API's for Theorem - Proof Models](https://github.com/bounswe/bounswe2023group9/pull/348)
+* [Password change put api](https://github.com/bounswe/bounswe2023group9/pull/345): There was a conflict due to change in imports. We met on Discord and solved the conflict by making changes and mutually reviewing.
+* [Backend Dockerfile and Readme.md](https://github.com/bounswe/bounswe2023group9/pull/341)
+* [Profile Page GET API Update #336](https://github.com/bounswe/bounswe2023group9/pull/336)
+* [Profile Page GET API #312](https://github.com/bounswe/bounswe2023group9/pull/312)
+* [Authentication bug fix #303](https://github.com/bounswe/bounswe2023group9/pull/303)
+* [Lab Report #3 #300](https://github.com/bounswe/bounswe2023group9/pull/300)
+* [Backend Testing Workflow #281](https://github.com/bounswe/bounswe2023group9/pull/281)
 
 **Additional information:** I helped to prepare some lab reports.
 
