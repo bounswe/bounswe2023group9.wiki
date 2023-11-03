@@ -423,9 +423,9 @@ I was heavily involved in DevOps and management while also working on the backen
 **Management-related significant issues:** 
 
 
-* Creating and Maintaining the Project Plan
-* Migrating Project plan to Github Projects
-* Creating and maintaining RAM
+* Creating and Maintaining the Project Plan  [#252](https://github.com/bounswe/bounswe2023group9/issues/252), [#244](https://github.com/bounswe/bounswe2023group9/issues/244) 
+* Migrating Project plan to Github Projects [#283](https://github.com/bounswe/bounswe2023group9/issues/283)
+* Creating and maintaining RAM [#262](https://github.com/bounswe/bounswe2023group9/issues/262), [#247](https://github.com/bounswe/bounswe2023group9/issues/247), [#246](https://github.com/bounswe/bounswe2023group9/issues/246)
 
 
 **Pull requests:**
