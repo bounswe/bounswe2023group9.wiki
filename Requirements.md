@@ -23,7 +23,7 @@
         * 1.1.1.1.4 Guests shall be able to sign-up.
 
 	* 1.1.1.2 Basic users
-	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node.
+	    * 1.1.1.2.1 Basic users shall be able to ask questions about a node and have the option to choose whether their identity become public or anonymous when asking a question.
 	    * 1.1.1.2.2 Basic users shall be able to create private annotations for a node.
 	    * 1.1.1.2.3 Basic users shall be able to be notified via email when their questions are replied. 
         * 1.1.1.2.4 Basic users shall be able to perform the same actions as guests except sign-up.
@@ -78,12 +78,11 @@
 	
 * 1.1.4 Profile Preferences
 	* 1.1.4.1 Basic users shall be able to change their passwords. 
-	* 1.1.4.2 Basic users shall be able to become public or anonymous when they ask a question.
-    * 1.1.4.3 Basic users shall have profile pages
-    * 1.1.4.4 Basic users shall be able to let their profile pages show their activity.
-    * 1.1.4.5 Guests shall be able to view other users' profile pages.
-	* 1.1.4.6 Basic users shall be able to edit their own profile information.
-	* 1.1.4.7 Basic users shall be able to turn on or off the email notifications.
+    * 1.1.4.2 Basic users shall have profile pages.
+    * 1.1.4.3 Basic users shall be able to let their profile pages show their activity.
+    * 1.1.4.4 Guests shall be able to view other users' profile pages.
+	* 1.1.4.5 Basic users shall be able to edit their own profile information.
+	* 1.1.4.6 Basic users shall be able to turn on or off the email notifications.
 
  
   
