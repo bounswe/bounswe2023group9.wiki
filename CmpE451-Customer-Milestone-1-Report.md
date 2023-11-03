@@ -262,6 +262,14 @@ I reviewed the requirements and UML diagrams on my own and discussed the results
 * Requirement Update - [#260](https://github.com/bounswe/bounswe2023group9/issues/260)
 
 **Pull requests:**
+* Backend Initial Commit - [#273](https://github.com/bounswe/bounswe2023group9/pull/273)
+* DRF Setup, Some User Models, Authentication APIs - [#276](https://github.com/bounswe/bounswe2023group9/pull/276)
+* Question and Semantic Tag Models - [#317](https://github.com/bounswe/bounswe2023group9/pull/317)
+* Password Change PUT API - [#345](https://github.com/bounswe/bounswe2023group9/pull/345)
+* Profile Settings PUT API - [#350](https://github.com/bounswe/bounswe2023group9/pull/350)
+* Backend CORS Policy - [#280](https://github.com/bounswe/bounswe2023group9/pull/280)
+* Profile Page GET API - [#312](https://github.com/bounswe/bounswe2023group9/pull/312)
+* Node GET API - [#343](https://github.com/bounswe/bounswe2023group9/pull/343)
 
 **Additional information:**
 I helped preparation and submission of some of the weekly progress reports and I back my teammates up when they needed help with technical and non-technical issues. I also made contributions when a teammate was not available to perform his/her assigned tasks during the weeks.
