@@ -261,6 +261,53 @@ I reviewed the requirements and UML diagrams on my own and discussed the results
 **Additional information:**
 I helped preparation and submission of some of the weekly progress reports and I back my teammates up when they needed help with technical and non-technical issues. I also made contributions when a teammate was not available to perform his/her assigned tasks during the weeks.
 
+**Member:** Ömer Faruk Ünal
+
+**Responsibilities:** 
+- I am a member of the frontend team. I joined this team this year, so I needed to inspect all diagrams, requirements, and designs. 
+- I was responsible for both creating and maintaining the Frontend of our application. 
+- I initialized the structure and design of the application, created some screens, and reviewed other codes.
+
+**Main Contributions:** 
+- Because I am more experienced and familiar with the technology I reviewed almost everyone's code, and handled conflicts. 
+- I helped other people dealing with some hard, major conflicts that may affect the app. 
+- Other than that I created the flow in the application and main code structure and MVVM design of the application. 
+- I also coded generic abstract page design that will make everyone's job easier. 
+- I coded the search bar, search function, and authentication flow.
+
+**Code-Related Significant Issues:** 
+- Designing file structure outlines for front-end [#254](https://github.com/bounswe/bounswe2023group9/pull/254)
+- Designed the signup page [#266](https://github.com/bounswe/bounswe2023group9/pull/266)
+- Implemented the Frontend Authentication Flow [#274](https://github.com/bounswe/bounswe2023group9/pull/274)
+- Designed the login page [#267](https://github.com/bounswe/bounswe2023group9/pull/267)
+- Reviewed and fixed home screen [#289](https://github.com/bounswe/bounswe2023group9/pull/289), [#328](https://github.com/bounswe/bounswe2023group9/pull/328)
+- Improved card design for theorems [#328](https://github.com/bounswe/bounswe2023group9/pull/328)
+- Implemented search functionality and improved search bar design [#289](https://github.com/bounswe/bounswe2023group9/pull/289), [#328](https://github.com/bounswe/bounswe2023group9/pull/328)
+- Created a generic abstract parent page that will be used in all other pages [#290](https://github.com/bounswe/bounswe2023group9/pull/290), [#315](https://github.com/bounswe/bounswe2023group9/pull/315)
+- Improved login and signup screen and authentication flow [#314](https://github.com/bounswe/bounswe2023group9/pull/314), [#347](https://github.com/bounswe/bounswe2023group9/pull/347)
+- Implemented node and user providers to connect backend to the UI [#289](https://github.com/bounswe/bounswe2023group9/pull/289), [#331](https://github.com/bounswe/bounswe2023group9/pull/331)
+- Added search functionality to providers
+
+**Management-Related Significant Issues:** 
+- Onboarded the project, revised designs and diagrams. [#237](https://github.com/bounswe/bounswe2023group9/pull/237)
+- Determining Frontend requirements and tasks [#238](https://github.com/bounswe/bounswe2023group9/pull/238)
+- Review of the Project Requirements [#240](https://github.com/bounswe/bounswe2023group9/pull/240)
+- Decision for Backend Technologies [#248](https://github.com/bounswe/bounswe2023group9/pull/248)
+- Decision for Frontend Technologies [#249](https://github.com/bounswe/bounswe2023group9/pull/249)
+
+**Pull Requests:** 
+- **Frontend Initialization #269:** Created the app and initialized the file structures following domain-driven design principles and MVVM app design.
+- **Signup Page #282:** Design of this page has been done by other members. I reviewed the code, suggested some changes. I connected the backend and app via providers and made the page functional.
+- **Profile page #320:** This is a pull request which contains many commits from many members of the frontend team. I did lint checks, fixed some errors. I added responsive try catch blocks, and provided some feedback to users. I handled what happens if the user is not logged in.
+- **Page with bar #309:** Implemented a generic screen that will be used in all other screens. This made many things easier to handle for us.
+- **Revise authentications screen #314:** I fixed errors in the Authentication screens. I improved the flow and added some additional error checks.
+- **Update generic page #346:** Updated generic page. Added some paddings, colors, and made it more user-friendly.
+- **Home page update #353:** Home page items were dummy. I made the home page items navigational by integrating data from the backend. These changes impacted other parts of the application and resulted in a few conflicts. To streamline the process, I patiently waited for other contributors to complete and merge their branches. Subsequently, I merged the frontend into my branch, resolved the conflicts, and then merged my branch back into the frontend.
+
+**Additional Information:** 
+- At some point, we were dependent on the same objects and needed to change them simultaneously without informing others. This caused significant conflicts between branches. Unfortunately, I had to spend a significant amount of time resolving these conflicts. I also conducted reviews on nearly every part of the frontend.
+
+
 ## Member: Zülal Molla
 
 **Responsibilities:**
