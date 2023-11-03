@@ -379,3 +379,79 @@ I Reviewed Profile Page and Account Setting pull requests. Merged them together 
 There were many conflicts because the Account Setting branch was an old version of the Profile page branch. Since there were many updates on the origin branch, there were many conflicts between updated and old areas. Also some of the problems originated from formatting. Lastly, I learned that I should not change the name of the classes since git thinks it's a new file. We had to fix that part too while merging those branches.
 . 
 Additional information:
+
+
+
+
+
+## Member: Hakan Emre Aktaş
+**Responsibilities:**
+I was heavily involved in DevOps and management while also working on the backend of our application. I have dockerized and deployed both the frontend and the backend of our application. I have created the project plan and RAM and migrated the project plan to Github Projects after the product owner requested it. I have implemented the workflow file for the automated testing for the Backend of our application. Furthermore, as a part of the Backend team, I have implemented, tested and documented several API functions. Apart from what is seen, I have also fixed problems related to our database (like duplicate tables). I was also tasked with the Customer Milestone 1 presentation. I have devised the scenario, put the mock data into the database and presented with the help of my teammates.
+
+
+**Main contributions:**
+
+
+* RAM
+* Project Plan
+* Automated testing for Backend
+* Deployment of Backend
+* Dockerization of Backend
+* Deployment of Frontend
+* Dockerization of Frontend
+* Maintaining the Database
+* Search and profile API implementations with their tests and postman documentations
+* Couple of Bug Fixes
+
+
+**Code-related significant issues:**
+
+
+* [Profile Page GET API Update #337](https://github.com/bounswe/bounswe2023group9/issues/337)
+* [Search Functionality for the Home Page #329](https://github.com/bounswe/bounswe2023group9/issues/329)
+* [Backend Dockerfile #339](https://github.com/bounswe/bounswe2023group9/issues/339)
+* [Frontend Dockerfile #368](https://github.com/bounswe/bounswe2023group9/issues/368)
+* [Bug: Backend should return different error messages #287](https://github.com/bounswe/bounswe2023group9/issues/287)
+* [Home Page GET API #286](https://github.com/bounswe/bounswe2023group9/issues/286)
+* [Profile Page GET API #285](https://github.com/bounswe/bounswe2023group9/issues/285)
+* [CORS policy fix for Backend #279](https://github.com/bounswe/bounswe2023group9/issues/279)
+
+
+**Management-related significant issues:** 
+
+
+* Creating and Maintaining the Project Plan
+* Migrating Project plan to Github Projects
+* Creating and maintaining RAM
+
+
+**Pull requests:**
+
+
+**Created:**
+
+
+* [Backend Initial Commit #273](https://github.com/bounswe/bounswe2023group9/pull/273) : I have made the initial commit of the backend
+* [Search/HomePage API #316](https://github.com/bounswe/bounswe2023group9/pull/316) : I have implemented the backend of search
+* [Profile Page GET API #336](https://github.com/bounswe/bounswe2023group9/pull/336) : I have implemented the GET API required for the profile page
+* [BackEnd Dockerfile and Readme #341](https://github.com/bounswe/bounswe2023group9/pull/341) : I have created the dockerfile to dockerize the backend of our application and wrote the instructions to the readme file.
+* [Contributor GET API #362](https://github.com/bounswe/bounswe2023group9/pull/362) : I have implemented the GET API to get Contributor information using user_id of the Contributor.
+* [FrontEnd Dockerfile #367](https://github.com/bounswe/bounswe2023group9/pull/367) : I have created the dockerfile to dockerize the frontend of our application and wrote the instructions to the readme file.
+
+
+**Reviewed:**
+
+
+* [Authentication Implementation #276](https://github.com/bounswe/bounswe2023group9/pull/276) : I have tested the functionality of the implementation
+* [Node, Theorem and Proof Model Implementation #302](https://github.com/bounswe/bounswe2023group9/pull/302) : I have commented on the structure of the database tables
+* [Contributor and Reviewer Model Implementation #310](https://github.com/bounswe/bounswe2023group9/pull/310) : I have checked the code
+* [Semantic Tag and Question Model Implementation #317](https://github.com/bounswe/bounswe2023group9/pull/317) : I have made comments on the implementation
+* [Admin Model Implementation #319](https://github.com/bounswe/bounswe2023group9/pull/319) : I have checked the code 
+* [GET API for Node Model #343](https://github.com/bounswe/bounswe2023group9/pull/343) : I have tested the functionality of the implementation and reported the undesired behavior of the API. It is then resolved.
+* [GET API for Theorem and Proof Models #348](https://github.com/bounswe/bounswe2023group9/pull/348) : I have tested the functionality and approved the PR.
+* [PUT API for Profile Page #350](https://github.com/bounswe/bounswe2023group9/pull/350) : I have tested the functionality of the implementation and merged the PR upon approving it.
+
+
+**Additional information:** I think I prepared the backend tasks part of one of the weekly reports. I would like to add that almost everything went as smoothly as it could for this milestone. We didn’t have any big disagreements, and we are ahead of schedule. Frontend looks even better than I imagined.
+
+
