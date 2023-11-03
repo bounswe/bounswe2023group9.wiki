@@ -86,10 +86,14 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group9/wiki/Sequence-Diagrams)
 
-## 🎯 Milestone Deliverables
+
+## 🎯 451 Milestone Deliverables 
+* [CmpE451 Customer Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/CmpE451-Customer-Milestone-1-Report)
+
+
+## 🎯 352 Milestone Deliverables
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-1-report)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2023group9/wiki/Milestone-2-Report)
-* [CmpE451 Customer Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/CmpE451-Customer-Milestone-1-Report)
 
 ## 📃 Individual Contribution Reports for Milestone 1
 * [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Individual-Contribution-Report-by-Hakan-Emre-Aktas)
