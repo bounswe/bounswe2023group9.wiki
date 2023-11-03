@@ -255,6 +255,11 @@ I reviewed the requirements and UML diagrams on my own and discussed the results
 * Login POST API - [#257](https://github.com/bounswe/bounswe2023group9/issues/257)
 
 **Management-related significant issues:**
+* Tasks For Project Plan - [#238](https://github.com/bounswe/bounswe2023group9/issues/238)
+* Requirements Review - [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+* Initial Project Plan - [#243](https://github.com/bounswe/bounswe2023group9/issues/243)
+* Deciding Backend Technologies - [#248](https://github.com/bounswe/bounswe2023group9/issues/248)
+* Requirement Update - [#260](https://github.com/bounswe/bounswe2023group9/issues/260)
 
 **Pull requests:**
 
