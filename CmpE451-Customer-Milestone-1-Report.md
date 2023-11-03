@@ -458,3 +458,43 @@ I was heavily involved in DevOps and management while also working on the backen
 **Additional information:** I think I prepared the backend tasks part of one of the weekly reports. I would like to add that almost everything went as smoothly as it could for this milestone. We didn’t have any big disagreements, and we are ahead of schedule. Frontend looks even better than I imagined.
 
 
+## Member: Ahmet Abdullah Susuz
+
+**Responsibilities:**
+- I am a member of the frontend team.
+- Focused on connecting APIs from the backend.
+- Prepared transitions between pages.
+- Contributed to the design of the pages.
+
+**Main contributions:**
+- Implemented the usage of the search method from the backend in the frontend.
+- Created a provider for both the node and the user to facilitate this.
+- Implemented the provider for login, signup, and logout using backend APIs.
+
+**Code-related significant issues:**
+- Designing file structure outlines for front-end [#254](https://github.com/bounswe/bounswe2023group9/issues/254)
+- Designed the signup page [#266](https://github.com/bounswe/bounswe2023group9/issues/266)
+- Implemented Frontend Authentication Providers (login, logout, signup) [#274](https://github.com/bounswe/bounswe2023group9/issues/274)
+- Reviewed and contributed to the home screen design. [#289](https://github.com/bounswe/bounswe2023group9/issues/289)
+- Implemented search functionality and improved search bar design. [#289](https://github.com/bounswe/bounswe2023group9/issues/289), [#328](https://github.com/bounswe/bounswe2023group9/issues/328)
+- Improved node details page, fixed errors, added page transitions with arguments, and reviewed other code. [#332](https://github.com/bounswe/bounswe2023group9/issues/332)
+- Reviewed login and signup page revisions. [#314](https://github.com/bounswe/bounswe2023group9/issues/314), [#347](https://github.com/bounswe/bounswe2023group9/issues/347)
+- Implemented node and user providers to connect backend to the UI. [#289](https://github.com/bounswe/bounswe2023group9/issues/289), [#331](https://github.com/bounswe/bounswe2023group9/issues/331)
+
+**Management-related significant issues:**
+- Determining Frontend requirements and tasks. [#238](https://github.com/bounswe/bounswe2023group9/issues/238)
+- Review of the Project Requirements. [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+- Decision for Frontend Technologies. [#249](https://github.com/bounswe/bounswe2023group9/issues/249)
+
+**Pull requests:**
+- Authorization Pages. [#282](https://github.com/bounswe/bounswe2023group9/pull/282), [#320](https://github.com/bounswe/bounswe2023group9/pull/320): I mostly participated in the implementation of the provider. Authorization provider helps the application communicate for authorization actions such as login, logout, and sign up. I also reviewed the design of these pages. This was the first provider and a template for other providers.
+
+- User Models. [#320](https://github.com/bounswe/bounswe2023group9/pull/320): Created user models in the frontend with respect to class diagrams.
+
+- Search API. [#352](https://github.com/bounswe/bounswe2023group9/pull/352): Implemented the search API call in the node and user providers. It calls search results with a given type and collects them to show on the home page.
+
+- Node view page. [#359](https://github.com/bounswe/bounswe2023group9/pull/359): Helped my teammate implement the node view page and also connected results to other pages accordingly with given parameters.
+
+**Additional information:**
+I conducted some research on the GoRouter library to make page transitions and routings easier, which will be implemented later.
+
