@@ -498,3 +498,24 @@ I was heavily involved in DevOps and management while also working on the backen
 **Additional information:**
 I conducted some research on the GoRouter library to make page transitions and routings easier, which will be implemented later.
 
+## Member: Ali Mert Geben
+**Responsibilities:** 
+
+I was a part of the back-end team, so my responsibilities mainly revolved around back-end tasks. I was responsible for implementing some models for the database according to previously created classes accordingly and implementing their functions and fields. One of my responsibilities was implementing API functions to be used for the front-end and I also reviewed my teammates’ work from time to time.
+
+**Main contributions:** 
+
+I researched technologies regarding database and back-end and talked with my teammates to choıse which one to use. After sharing my ideas regarding this technologies I started working on the back-end development of the project.
+
+**Code-related significant issues:**
+Database should be initialized. [#271](https://github.com/bounswe/bounswe2023group9/issues/271)
+Management-related significant issues: 
+	Individual Contribution Part [#393](https://github.com/bounswe/bounswe2023group9/issues/393)
+**Pull requests:**
+
+Created lab report. [#335](https://github.com/bounswe/bounswe2023group9/pull/335) I have checked everything that we have talked about was included in the report.
+Add Node, Theorem, Proof Model/Classes [#302](https://github.com/bounswe/bounswe2023group9/pull/302) I have tested the functionality in my local and confirmed everything was working as intended.
+				
+**Additional information:** 
+
+I have implemented workspace model/class in my branch but didn’t commit it to the main branch since it wasn’t relevant to anything we did in the demo and wasn’t needed in this milestone. Also I wasn’t able to fulfill my responsibilities from time to time due to my health at the start of the semester. I plan to be more active during the next milestone.
