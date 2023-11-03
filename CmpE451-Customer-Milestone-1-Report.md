@@ -234,14 +234,30 @@ I am a member of the frontend team. I mainly worked on designing a good UI for t
 I made a small contribution for the branch of one of the team members: [#353-commit](https://github.com/bounswe/bounswe2023group9/pull/353/commits/47c49e753cc2c62bcd6ba9465a7a85f224857e06)
 
 ## Member: Ömer Şükrü Uyduran
+
 **Responsibilities:**
 I was assigned with my team on reviewing the project requirements and UML diagrams and preparing the project plan. I was also assigned for determining the authentication mechanisms, testing, and development environments together with my teammates.I had a role in the backend team and my technical assignments were made accordingly. I was responsible for backend tech selections, implementation of some classes and models, and some of the APIs with my friends from the backend team. I was also individually assigned for implementation of some of the APIs, classes, models, and their migrations to the database.
+
 **Main contributions:**
 I reviewed the requirements and UML diagrams on my own and discussed the results in a meeting with some teammates who reviewed them too. I determined the authentication mechanisms for our project with my backend teammates.I implemented some classes with their properties and methods. I also made related migrations to the database accordingly. On the other hand, I implemented some of the APIs and documented them in our postman workspace for our frontend team to utilize them. On the other hand, I took part in the tech selection for the backend and I determined the file structure outlines of our backend side. Additionally, I made the initial setup of the backend project too.
 
 **Code-related significant issues:**
+* Password Change PUT API - [#330](https://github.com/bounswe/bounswe2023group9/issues/330)
+* Profile Settings PUT API - [#323](https://github.com/bounswe/bounswe2023group9/issues/323)
+* Semantic Tag Class/Model - [#299](https://github.com/bounswe/bounswe2023group9/issues/299)
+* Question Class/Model - [#298](https://github.com/bounswe/bounswe2023group9/issues/298)
+* API error messages - [#287](https://github.com/bounswe/bounswe2023group9/issues/287)
+* Authenticated User GET API - [#275](https://github.com/bounswe/bounswe2023group9/issues/275)
+* Database Initilization - [#271](https://github.com/bounswe/bounswe2023group9/issues/271)
+* Backend File Structure Outlines - [#270](https://github.com/bounswe/bounswe2023group9/issues/270)
+* User Models - [#255](https://github.com/bounswe/bounswe2023group9/issues/255)
+* Signup POST API - [#256](https://github.com/bounswe/bounswe2023group9/issues/256)
+* Login POST API - [#257](https://github.com/bounswe/bounswe2023group9/issues/257)
+
 **Management-related significant issues:**
+
 **Pull requests:**
+
 **Additional information:**
 I helped preparation and submission of some of the weekly progress reports and I back my teammates up when they needed help with technical and non-technical issues. I also made contributions when a teammate was not available to perform his/her assigned tasks during the weeks.
 
