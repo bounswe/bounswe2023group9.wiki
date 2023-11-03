@@ -123,7 +123,7 @@ In the second week of the semester, the frontend team decided to use Flutter. It
 I took part in the back-end development. I implemented some of the models and API methods alongside tests for them. I also reviewed my teammates' works. Additionally I attended meetings regularly and contributed to discussions such as technology selection, reviewing artifacts from the last year.
 
 **Main contributions:** 
-I have implemented Node, Proof, Theorem models and a GET method for the Nodes. I also wrote tests for these models and Serializer methods.
+I have implemented Node, Proof, Theorem models and a GET method for the Nodes. I also wrote tests for these models and Serializer methods. Additionally, I reviewed many backend-related pull requests of my teammates.
 
 **Code-related significant issues:**
 * [Node View Page GET API](https://github.com/bounswe/bounswe2023group9/issues/324)
