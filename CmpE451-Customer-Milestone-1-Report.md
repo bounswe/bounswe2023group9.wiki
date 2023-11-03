@@ -350,3 +350,32 @@ I contributed to the design and functionality of the signup page.  I wrote provi
 
 **Additional information:**
 I designed and created a logo for the application. Created custom text styles to make the fonts consistent all over the project.
+
+
+Member: Bengisu Kübra Takkin
+Responsibilities: I am a member of the Frontend team. I joined this semester so in the first week, my task was to study project requirements and the diagrams. My responsibility as a frontend team member was to create the pages that are assigned to me, review other pages, fix overflow errors and enhance the design if needed. 
+Main contributions: I was also assigned to review the project requirements because I could see errors better as a new member who tries to learn about the project via reading requirements. After that I was assigned to review and fix sequence diagrams according to updates in requirements. I implemented a profile settings page both for web and mobile. I also contributed to implementing the sign up page and profile page. 
+
+Code-related significant issues: 
+Implementing Signup Page [#288](https://github.com/bounswe/bounswe2023group9/issues/288)
+Implementing Profile Page [#320](https://github.com/bounswe/bounswe2023group9/issues/2320)
+Implementing Profile Settings Page and Enhancing the Desing [#334](https://github.com/bounswe/bounswe2023group9/issues/334)
+
+Management-related significant issues: 
+Creating self Wiki page and editing README.md [#245](https://github.com/bounswe/bounswe2023group9/issues/245)
+Review of Project Requirements [#240](https://github.com/bounswe/bounswe2023group9/issues/240)
+Deciding Frontend Technologies [#249](https://github.com/bounswe/bounswe2023group9/issues/249)
+Diagram Revision [#251](https://github.com/bounswe/bounswe2023group9/issues/251)
+Updating UML Diagrams [#261](https://github.com/bounswe/bounswe2023group9/issues/261)
+
+Pull requests: 
+[Signup page](https://github.com/bounswe/bounswe2023group9/pull/282) 
+[Profile page](https://github.com/bounswe/bounswe2023group9/pull/320) 
+[Account setting](https://github.com/bounswe/bounswe2023group9/pull/360)
+[Changes for Profile Page and Account Settings Page](https://github.com/bounswe/bounswe2023group9/pull/364)
+
+I Reviewed Profile Page and Account Setting pull requests. Merged them together with Leyla Yayladere since we were both working on those two branches. We reviewed and merged the branches with an online meeting.
+
+There were many conflicts because the Account Setting branch was an old version of the Profile page branch. Since there were many updates on the origin branch, there were many conflicts between updated and old areas. Also some of the problems originated from formatting. Lastly, I learned that I should not change the name of the classes since git thinks it's a new file. We had to fix that part too while merging those branches.
+. 
+Additional information:
