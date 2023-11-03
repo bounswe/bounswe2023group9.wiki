@@ -274,19 +274,13 @@ I reviewed the requirements and UML diagrams on my own and discussed the results
 **Additional information:**
 I helped preparation and submission of some of the weekly progress reports and I back my teammates up when they needed help with technical and non-technical issues. I also made contributions when a teammate was not available to perform his/her assigned tasks during the weeks.
 
-**Member:** Ömer Faruk Ünal
+## Member: Ömer Faruk Ünal
 
 **Responsibilities:** 
-- I am a member of the frontend team. I joined this team this year, so I needed to inspect all diagrams, requirements, and designs. 
-- I was responsible for both creating and maintaining the Frontend of our application. 
-- I initialized the structure and design of the application, created some screens, and reviewed other codes.
+I am a member of the frontend team. I joined this team this year, so I needed to inspect all diagrams, requirements, and designs. I was responsible for both creating and maintaining the Frontend of our application. I initialized the structure and design of the application, created some screens, and reviewed other codes.
 
 **Main Contributions:** 
-- Because I am more experienced and familiar with the technology I reviewed almost everyone's code, and handled conflicts. 
-- I helped other people dealing with some hard, major conflicts that may affect the app. 
-- Other than that I created the flow in the application and main code structure and MVVM design of the application. 
-- I also coded generic abstract page design that will make everyone's job easier. 
-- I coded the search bar, search function, and authentication flow.
+Because I am more experienced and familiar with the technology I reviewed almost everyone's code, and handled conflicts. I helped other people dealing with some hard, major conflicts that may affect the app. Other than that I created the flow in the application and main code structure and MVVM design of the application. I also coded generic abstract page design that will make everyone's job easier. I coded the search bar, search function, and authentication flow.
 
 **Code-Related Significant Issues:** 
 - Designing file structure outlines for front-end [#254](https://github.com/bounswe/bounswe2023group9/pull/254)
