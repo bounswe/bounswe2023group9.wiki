@@ -304,12 +304,15 @@ Because I am more experienced and familiar with the technology I reviewed almost
 
 **Pull Requests:** 
 - **Frontend Initialization #269:** Created the app and initialized the file structures following domain-driven design principles and MVVM app design.
-- **Signup Page #282:** Design of this page has been done by other members. I reviewed the code, suggested some changes. I connected the backend and app via providers and made the page functional.
-- **Profile page #320:** This is a pull request which contains many commits from many members of the frontend team. I did lint checks, fixed some errors. I added responsive try catch blocks, and provided some feedback to users. I handled what happens if the user is not logged in.
-- **Page with bar #309:** Implemented a generic screen that will be used in all other screens. This made many things easier to handle for us.
-- **Revise authentications screen #314:** I fixed errors in the Authentication screens. I improved the flow and added some additional error checks.
-- **Update generic page #346:** Updated generic page. Added some paddings, colors, and made it more user-friendly.
-- **Home page update #353:** Home page items were dummy. I made the home page items navigational by integrating data from the backend. These changes impacted other parts of the application and resulted in a few conflicts. To streamline the process, I patiently waited for other contributors to complete and merge their branches. Subsequently, I merged the frontend into my branch, resolved the conflicts, and then merged my branch back into the frontend.
+**Pull Requests:** 
+- **Frontend Initialization [#269](https://github.com/bounswe/bounswe2023group9/pull/269):** Created the app and initialized the file structures following domain-driven design principles and MVVM app design.
+- **Signup Page [#282](https://github.com/bounswe/bounswe2023group9/pull/282):** Design of this page has been done by other members. I reviewed the code, suggested some changes. I connected the backend and app via providers and made the page functional.
+- **Profile page [#320](https://github.com/bounswe/bounswe2023group9/pull/320):** This is a pull request which contains many commits from many members of the frontend team. I did lint checks, fixed some errors. I added responsive try catch blocks, and provided some feedback to users. I handled what happens if the user is not logged in.
+- **Page with bar [#309](https://github.com/bounswe/bounswe2023group9/pull/309):** Implemented a generic screen that will be used in all other screens. This made many things easier to handle for us.
+- **Revise authentications screen [#314](https://github.com/bounswe/bounswe2023group9/pull/314):** I fixed errors in the Authentication screens. I improved the flow and added some additional error checks.
+- **Update generic page [#346](https://github.com/bounswe/bounswe2023group9/pull/346):** Updated generic page. Added some paddings, colors, and made it more user-friendly.
+- **Home page update [#353](https://github.com/bounswe/bounswe2023group9/pull/353):** Home page items were dummy. I made the home page items navigational by integrating data from the backend. These changes impacted other parts of the application and resulted in a few conflicts. To streamline the process, I patiently waited for other contributors to complete and merge their branches. Subsequently, I merged the frontend into my branch, resolved the conflicts, and then merged my branch back into the frontend.
+
 
 **Additional Information:** 
 - At some point, we were dependent on the same objects and needed to change them simultaneously without informing others. This caused significant conflicts between branches. Unfortunately, I had to spend a significant amount of time resolving these conflicts. I also conducted reviews on nearly every part of the frontend.
