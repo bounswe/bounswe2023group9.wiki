@@ -303,8 +303,6 @@ Because I am more experienced and familiar with the technology I reviewed almost
 - Decision for Frontend Technologies [#249](https://github.com/bounswe/bounswe2023group9/pull/249)
 
 **Pull Requests:** 
-- **Frontend Initialization #269:** Created the app and initialized the file structures following domain-driven design principles and MVVM app design.
-**Pull Requests:** 
 - **Frontend Initialization [#269](https://github.com/bounswe/bounswe2023group9/pull/269):** Created the app and initialized the file structures following domain-driven design principles and MVVM app design.
 - **Signup Page [#282](https://github.com/bounswe/bounswe2023group9/pull/282):** Design of this page has been done by other members. I reviewed the code, suggested some changes. I connected the backend and app via providers and made the page functional.
 - **Profile page [#320](https://github.com/bounswe/bounswe2023group9/pull/320):** This is a pull request which contains many commits from many members of the frontend team. I did lint checks, fixed some errors. I added responsive try catch blocks, and provided some feedback to users. I handled what happens if the user is not logged in.
