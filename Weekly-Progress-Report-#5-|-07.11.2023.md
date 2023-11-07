@@ -25,7 +25,7 @@
 | Enhance Home Page | [#328](https://github.com/bounswe/bounswe2023group9/issues/) | Mehmet | 31.10.2023 | 7hr | 7hr | [#353](https://github.com/bounswe/bounswe2023group9/pull/353), [#354](https://github.com/bounswe/bounswe2023group9/pull/354) |
 | Add Search Functionality to Home Page -FE | [#331](https://github.com/bounswe/bounswe2023group9/issues/331) | Abdullah, Ömer Faruk | 31.10.2023 | 10hr | 12hr | [#352](https://github.com/bounswe/bounswe2023group9/pull/352) |
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) | Zülal | 31.10.2023 | 5hr | 7hr | [#359](https://github.com/bounswe/bounswe2023group9/pull/359), [#351](https://github.com/bounswe/bounswe2023group9/pull/351) |
-| Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | Ahmed Bera | 28.10.2023 | 3hr| | |
+| Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | Ahmed Bera | 28.10.2023 | 3hr| 3hr | [#343](https://github.com/bounswe/bounswe2023group9/pull/343) |
 | Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr | | |
 | Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr | | |
 | Theorem Model GET API Implementation | [#327](https://github.com/bounswe/bounswe2023group9/issues/327) | Arda Arslan | 30.10.2023 | 3hr | | |
@@ -47,7 +47,7 @@
 | Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 10hr |
 | Optimize Performance of Node View Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Zülal | 14.11.2023 | 6hr |
 | Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr |
-| Node View Page API | | Ahmed Bera | 12.11.2023 | |
+| Node View Page API Enhancement | [#407](https://github.com/bounswe/bounswe2023group9/issues/407) | Ahmed Bera | 12.11.2023 | 2.5hr |
 | Search Update | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 13.11.2023 | |
 | Request Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ömer Sukru | 13.11.2023 | |
 | ReviewRequest Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ahmed Bera, Arda | 13.11.2023 | |
