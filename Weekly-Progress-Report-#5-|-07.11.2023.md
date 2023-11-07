@@ -55,7 +55,7 @@ None
 
 
 ## Risks
-
+We are currently utilizing free-tier products from cloud service providers. While we are making every effort to design our API and pages to achieve the best possible performance, it's essential to recognize that our performance is inherently tied to the limitations of these free-tier services.
 
 ## Participants
 - Ahmed Bera Pay
