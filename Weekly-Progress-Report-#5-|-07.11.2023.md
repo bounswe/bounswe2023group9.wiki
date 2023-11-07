@@ -48,7 +48,7 @@
 | Enhance Node View Page | [#406](https://github.com/bounswe/bounswe2023group9/issues/406) | Zülal | 14.11.2023 | 6hr |
 | Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr |
 | Node View Page API Enhancement | [#407](https://github.com/bounswe/bounswe2023group9/issues/407) | Ahmed Bera | 12.11.2023 | 2.5hr |
-| Search Update | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 13.11.2023 | |
+| Search Update | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 13.11.2023 | 2h |
 | Request Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ömer Sukru | 13.11.2023 | |
 | ReviewRequest Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ahmed Bera, Arda | 13.11.2023 | |
 | CollaborationRequest Class Implementation | [#305](https://github.com/bounswe/bounswe2023group9/issues/305) | Ahmed Bera, Arda | 13.11.2023 | |
