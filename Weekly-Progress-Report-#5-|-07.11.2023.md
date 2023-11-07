@@ -33,7 +33,7 @@
 
 ## Completed tasks that were not planned for the week
 | Description | Issue | Assignee | Duration | PR |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Workspace Class/Model Implementation | [#356](https://github.com/bounswe/bounswe2023group9/issues/356) | Ali Mert | 4hr |  |
 
 ## Planned vs. Actual
