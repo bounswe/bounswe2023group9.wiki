@@ -16,7 +16,7 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Bengisu, Leyla | 31.10.2023 | 4hr | 6hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
+| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Leyla, Zülal | 31.10.2023 | 4hr | 6hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
 | Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr | 3.5hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Ömer Şükrü | 28.10.2023 | 4hr| | |
 | Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü | 28.10.2023 | 3hr| | [#345](https://github.com/bounswe/bounswe2023group9/pull/345) |
