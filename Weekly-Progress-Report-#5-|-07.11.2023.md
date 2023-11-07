@@ -1,4 +1,4 @@
-# Project Development Weekly Progress Report #6
+# Project Development Weekly Progress Report #5
 
 **Team Name:** Collaborative Science Platform
 
@@ -16,8 +16,8 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Bengisu, Leyla | 31.10.2023 | 4hr | | |
-| Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr | | |
+| Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Bengisu, Leyla | 31.10.2023 | 4hr | 6hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
+| Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr | | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Oğuz| 28.10.2023 | 4hr| | |
 | Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü| 28.10.2023 | 3hr| | |
 | Implement Generic Design | [#315](https://github.com/bounswe/bounswe2023group9/issues/315) | Ömer Faruk| 31.10.2023 | 3hr| 2hr | [#349](https://github.com/bounswe/bounswe2023group9/issues/349) |
