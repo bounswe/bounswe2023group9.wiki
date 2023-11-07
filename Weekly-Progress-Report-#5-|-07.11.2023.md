@@ -32,10 +32,12 @@
 
 
 ## Completed tasks that were not planned for the week
-None
+| Description | Issue | Assignee | Duration | PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Workspace Class/Model Implementation | [#356](https://github.com/bounswe/bounswe2023group9/issues/356) | Ali Mert | 4hr |  |
 
 ## Planned vs. Actual
-
+- Settings Page is currently not connected to the backend. However, this is not a high-priority or blocking task at this time.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
