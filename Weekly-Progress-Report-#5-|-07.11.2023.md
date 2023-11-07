@@ -40,14 +40,15 @@ None
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| GoRouter Implementation | [#308](https://github.com/bounswe/bounswe2023group9/issues/308) | Leyla, Ömer Faruk | 14.11.2023 | |
-| Mobile Graph Page | [#402](https://github.com/bounswe/bounswe2023group9/issues/402) | Mehmet | 14.11.2023 | |
-| Web Graph Page | | Abdullah, Bengisu | 14.11.2023 | |
-| Optimize Performance of Node View Page | | Zülal | 14.11.2023 | |
+| GoRouter Implementation | [#308](https://github.com/bounswe/bounswe2023group9/issues/308) | Leyla, Ömer Faruk | 14.11.2023 | 10hr |
+| Mobile Graph Page | [#402](https://github.com/bounswe/bounswe2023group9/issues/402) | Mehmet | 14.11.2023 | 6hr |
+| Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 10hr |
+| Optimize Performance of Node View Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Zülal | 14.11.2023 | 3hr |
+| Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr |
 | Node View Page API | | Ahmed Bera | 12.11.2023 | |
-| Node Provider | | Zülal | 13.11.2023 | |
+| Node Provider | | Zülal | 13.11.2023 | 3hr |
 | Search Update | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 13.11.2023 | |
-| Request Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ömer | 13.11.2023 | |
+| Request Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ömer Sukru | 13.11.2023 | |
 | ReviewRequest Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ahmed Bera, Arda | 13.11.2023 | |
 | CollaborationRequest Class Implementation | [#305](https://github.com/bounswe/bounswe2023group9/issues/305) | Ahmed Bera, Arda | 13.11.2023 | |
 | Entry Class Implementation | [#401](https://github.com/bounswe/bounswe2023group9/issues/401) | Ali Mert | 13.11.2023 | |
