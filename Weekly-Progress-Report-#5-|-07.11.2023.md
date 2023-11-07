@@ -17,7 +17,7 @@
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enhance Profile Page | [#332](https://github.com/bounswe/bounswe2023group9/issues/332) | Bengisu, Leyla | 31.10.2023 | 4hr | 6hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
-| Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr | | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
+| Enhance Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | 28.10.2023 | 3hr | 3.5hr | [#363](https://github.com/bounswe/bounswe2023group9/pull/363), [#364](https://github.com/bounswe/bounswe2023group9/pull/364) |
 | Profile Settings Page POST API  | [#323](https://github.com/bounswe/bounswe2023group9/issues/323) | Oğuz| 28.10.2023 | 4hr| | |
 | Password Change POST | [#330](https://github.com/bounswe/bounswe2023group9/issues/330) | Ömer Şükrü| 28.10.2023 | 3hr| | |
 | Implement Generic Design | [#315](https://github.com/bounswe/bounswe2023group9/issues/315) | Ömer Faruk| 31.10.2023 | 3hr| 2hr | [#349](https://github.com/bounswe/bounswe2023group9/issues/349) |
@@ -44,7 +44,7 @@
 | --- | --- | --- | --- | --- |
 | GoRouter Implementation | [#308](https://github.com/bounswe/bounswe2023group9/issues/308) | Leyla, Ömer Faruk | 14.11.2023 | 10hr |
 | Mobile Graph Page | [#402](https://github.com/bounswe/bounswe2023group9/issues/402) | Mehmet | 14.11.2023 | 6hr |
-| Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 10hr |
+| Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 6hr |
 | Enhance Node View Page | [#406](https://github.com/bounswe/bounswe2023group9/issues/406) | Zülal | 14.11.2023 | 6hr |
 | Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr |
 | Node View Page API Enhancement | [#407](https://github.com/bounswe/bounswe2023group9/issues/407) | Ahmed Bera | 12.11.2023 | 2.5hr |
