@@ -30,6 +30,8 @@
 | Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr | 3hr | [#348](https://github.com/bounswe/bounswe2023group9/pull/348) 
 | Theorem Model GET API Implementation | [#327](https://github.com/bounswe/bounswe2023group9/issues/327) | Arda Arslan | 30.10.2023 | 3hr | 3hr | [#348](https://github.com/bounswe/bounswe2023group9/pull/348) 
 
+## Completed tasks that were not planned for the week
+None
 
 ## Planned vs. Actual
 - Settings Page is currently not connected to the backend. However, this is not a high-priority or blocking task at this time.
