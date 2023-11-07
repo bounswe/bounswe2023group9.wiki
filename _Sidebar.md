@@ -28,6 +28,7 @@
 * [Progress Report #2 | 10.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%232-%7C-10.10.2023)
 * [Progress Report #3 | 17.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%233-%7C-17.10.2023)
 * [Progress Report #4 | 24.10.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%234-%7C-24.10.2023)
+* [Progress Report #5 | 07.11.2023](https://github.com/bounswe/bounswe2023group9/wiki/Weekly-Progress-Report-%235-%7C-07.11.2023)
 
 
 </details>
