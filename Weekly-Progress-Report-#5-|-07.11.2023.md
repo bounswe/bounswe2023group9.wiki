@@ -38,6 +38,7 @@
 
 ## Planned vs. Actual
 - Settings Page is currently not connected to the backend. However, this is not a high-priority or blocking task at this time.
+- Profile settings page POST API implementation task reassigned to Ömer Şükrü since Oğuz was not able to perform the task due to personal reasons.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
