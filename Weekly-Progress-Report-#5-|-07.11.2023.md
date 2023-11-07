@@ -26,7 +26,7 @@
 | Add Search Functionality to Home Page -FE | [#331](https://github.com/bounswe/bounswe2023group9/issues/331) | Abdullah, Ömer Faruk | 31.10.2023 | 10hr | 12hr | [#352](https://github.com/bounswe/bounswe2023group9/pull/352) |
 | Node View Page | [#321](https://github.com/bounswe/bounswe2023group9/issues/321) | Zülal | 31.10.2023 | 5hr | 7hr | [#359](https://github.com/bounswe/bounswe2023group9/pull/359), [#351](https://github.com/bounswe/bounswe2023group9/pull/351) |
 | Node View GET API  | [#324](https://github.com/bounswe/bounswe2023group9/issues/324) | Ahmed Bera | 28.10.2023 | 3hr| 3hr | [#343](https://github.com/bounswe/bounswe2023group9/pull/343) |
-| Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr | | |
+| Preparation for Deployment and Revision for Customer Milestone 1  | [#325](https://github.com/bounswe/bounswe2023group9/issues/325) | Team | 31.10.2023 | 10hr | 12hr | [#367](https://github.com/bounswe/bounswe2023group9/pull/367), [#395](https://github.com/bounswe/bounswe2023group9/pull/395) |
 | Proof Model GET API Implementation | [#326](https://github.com/bounswe/bounswe2023group9/issues/326) | Arda Arslan | 30.10.2023 | 3hr | | |
 | Theorem Model GET API Implementation | [#327](https://github.com/bounswe/bounswe2023group9/issues/327) | Arda Arslan | 30.10.2023 | 3hr | | |
 
