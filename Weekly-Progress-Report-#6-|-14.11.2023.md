@@ -16,11 +16,11 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| GoRouter Implementation | [#308](https://github.com/bounswe/bounswe2023group9/issues/308) | Leyla, Ömer Faruk | 14.11.2023 | 10hr | | [#421](https://github.com/bounswe/bounswe2023group9/pull/421), [#434](https://github.com/bounswe/bounswe2023group9/pull/434)|
-| Mobile Graph Page | [#402](https://github.com/bounswe/bounswe2023group9/issues/402) | Mehmet | 14.11.2023 | 6hr | | [#414](https://github.com/bounswe/bounswe2023group9/pull/414)|
-| Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 6hr | | [#433](https://github.com/bounswe/bounswe2023group9/pull/433) |
-| Enhance Node View Page | [#406](https://github.com/bounswe/bounswe2023group9/issues/406) | Zülal | 14.11.2023 | 6hr | | [#419](https://github.com/bounswe/bounswe2023group9/pull/419), [#437](https://github.com/bounswe/bounswe2023group9/pull/437) |
-| Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr | | [#415](https://github.com/bounswe/bounswe2023group9/pull/415), [#418](https://github.com/bounswe/bounswe2023group9/pull/418) |
+| GoRouter Implementation | [#308](https://github.com/bounswe/bounswe2023group9/issues/308) | Leyla, Ömer Faruk | 14.11.2023 | 10hr | 8hr | [#421](https://github.com/bounswe/bounswe2023group9/pull/421), [#434](https://github.com/bounswe/bounswe2023group9/pull/434)|
+| Mobile Graph Page | [#402](https://github.com/bounswe/bounswe2023group9/issues/402) | Mehmet | 14.11.2023 | 6hr | 6hr | [#414](https://github.com/bounswe/bounswe2023group9/pull/414)|
+| Web Graph Page | [#404](https://github.com/bounswe/bounswe2023group9/issues/404) | Abdullah, Bengisu | 14.11.2023 | 6hr | 6hr | [#433](https://github.com/bounswe/bounswe2023group9/pull/433) |
+| Enhance Node View Page | [#406](https://github.com/bounswe/bounswe2023group9/issues/406) | Zülal | 14.11.2023 | 6hr | 3hr | [#419](https://github.com/bounswe/bounswe2023group9/pull/419), [#437](https://github.com/bounswe/bounswe2023group9/pull/437) |
+| Organize Frontend File Structure | [#405](https://github.com/bounswe/bounswe2023group9/issues/405)  | Zülal | 14.11.2023 | 1hr | 1hr | [#415](https://github.com/bounswe/bounswe2023group9/pull/415), [#418](https://github.com/bounswe/bounswe2023group9/pull/418) |
 | Node View Page API Enhancement | [#407](https://github.com/bounswe/bounswe2023group9/issues/407) | Ahmed Bera | 12.11.2023 | 2.5hr | | |
 | Search Update | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 13.11.2023 | 2h |
 | Request Class Implementation | [#399](https://github.com/bounswe/bounswe2023group9/issues/399) | Ömer Şükrü | 13.11.2023 | 3hr | | |
@@ -30,7 +30,9 @@
 
 
 ## Completed tasks that were not planned for the week
-? Node provider connection PR: [#430](https://github.com/bounswe/bounswe2023group9/pull/430)
+| Description  | Issue | Assignee | PR |
+| -------- | ----- | -------- | --- |
+| Node provider connection | [#423](https://github.com/bounswe/bounswe2023group9/issues/423) | Ömer Faruk | [#430](https://github.com/bounswe/bounswe2023group9/pull/430)|
 
 ## Planned vs. Actual
 
