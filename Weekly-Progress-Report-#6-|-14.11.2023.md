@@ -56,7 +56,7 @@ None
 ## Risks
 None
 
-## Nice UX Design
+## Nice UX
 
 **already implemented or will be implemented:**
 
