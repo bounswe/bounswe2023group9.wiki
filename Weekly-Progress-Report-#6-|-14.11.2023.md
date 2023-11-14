@@ -52,6 +52,7 @@ None
 |Role-Related Access Control|[#444](https://github.com/bounswe/bounswe2023group9/issues/444)| Arda Arslan| 20.11.2023| 10hr |
 |API Methods Implementation for Requests|[#445](https://github.com/bounswe/bounswe2023group9/issues/445)| Ahmed Bera | 18.11.2023| 4hr |
 |GET API for Workspace Page|[#450](https://github.com/bounswe/bounswe2023group9/issues/450)| Hakan | 20.11.2023| 4hr |
+| Semantic Tag Class/Model Implementation |  | Ömer Şükrü | 21.11.2023 | 5hr |
 
 ## Risks
 None
