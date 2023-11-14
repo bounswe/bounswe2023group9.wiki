@@ -35,6 +35,7 @@
 | Node Provider Connection | [#423](https://github.com/bounswe/bounswe2023group9/issues/423) | Ömer Faruk | [#430](https://github.com/bounswe/bounswe2023group9/pull/430) |
 
 ## Planned vs. Actual
+None
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -52,8 +53,21 @@
 |API Methods Implementation for Requests|[#445](https://github.com/bounswe/bounswe2023group9/issues/445)| Ahmed Bera | 18.11.2023| 4hr |
 |GET API for Workspace Page|[#450](https://github.com/bounswe/bounswe2023group9/issues/450)| Hakan | 20.11.2023| 4hr |
 
-
 ## Risks
+None
+
+## Nice UX Design
+
+**already implemented or will be implemented:**
+
+- Diverse designs created for web and mobile ensure optimal user experience. For instance, we adjust text size and page details on the web to display comprehensive information, while on mobile, we separate elements to enhance readability. Despite these differences, we maintain consistency with colors, shapes, and functionality. This ensures a seamless transition between web and mobile versions, so people using one won't face significant challenges when moving to the other.
+- The collaborative workspace puts all essential tools into one accessible hub. Users can easily search for other researchers, request collaboration, and explore nodes, making it effortless to add references. This streamlined approach fosters efficient collaboration within the platform.
+- 
+
+**would be implemented with limitless resources like time and money:**
+
+- advanced AI-powered search/recommendations based on user preferences and past interactions within platform
+- real-time collaboration features, allowing multiple users to edit and contribute to workspaces simultaneously
 
 ## Participants
 - Ahmed Bera Pay
