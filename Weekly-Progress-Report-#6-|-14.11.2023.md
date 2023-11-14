@@ -67,7 +67,7 @@ None
 **would be implemented with limitless resources like time and money:**
 
 - advanced AI-powered search/recommendations based on user preferences and past interactions within platform
-- real-time collaboration features, allowing multiple users to edit and contribute to workspaces simultaneously
+- real-time collaboration features, allowing multiple contributors to edit and contribute to same workspace simultaneously
 
 ## Participants
 - Ahmed Bera Pay
