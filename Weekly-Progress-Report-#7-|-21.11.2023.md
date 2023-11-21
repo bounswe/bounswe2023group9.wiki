@@ -21,7 +21,7 @@
 | Make Texts Selectable Text and Intro to Annotation | [#432](https://github.com/bounswe/bounswe2023group9/issues/432) | Ömer Faruk | 21.11.2023 | 8hr | 8hr | [458](https://github.com/bounswe/bounswe2023group9/pull/458) |
 | Enhance Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 14.11.2023 | 2hr | 2hr |
 | Web Workspace Page | [#439](https://github.com/bounswe/bounswe2023group9/issues/439) | Zülal | 21.11.2023 | 6hr | 6hr | [471](https://github.com/bounswe/bounswe2023group9/pull/471) |
-| Mobile Workspace Page | [#440](https://github.com/bounswe/bounswe2023group9/issues/440) | Mehmet | 21.11.2023 | 6hr |
+| Mobile Workspace Page | [#440](https://github.com/bounswe/bounswe2023group9/issues/440) | Mehmet | 21.11.2023 | 6hr | 6hr | [#463](https://github.com/bounswe/bounswe2023group9/pull/463) |
 | Web Graph Preview Node | [#441](https://github.com/bounswe/bounswe2023group9/issues/441) | Abdullah | 21.11.2023 | 4hr | 3hr| [#464](https://github.com/bounswe/bounswe2023group9/pull/464)|
 | Enhance Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 4hr |
 |Role-Related Access Control|[#444](https://github.com/bounswe/bounswe2023group9/issues/444)| Arda Arslan| 20.11.2023| 10hr | 4hr| [#467](https://github.com/bounswe/bounswe2023group9/pull/467)|
