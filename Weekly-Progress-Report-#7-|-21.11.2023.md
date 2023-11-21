@@ -5,7 +5,7 @@
 **Date:** 21.11.2023
 
 ## Progress Summary
-**This week**, on backend, ... . On frontend, graph page is enhanced with navigation between nodes on the graph. Workspace page is designed and implemented without functionality for mobile and web.  
+**This week**, on backend, all API functions needed for the workspace page are implemented and merged. On frontend, graph page is enhanced with navigation between nodes on the graph. Workspace page is designed and implemented without functionality for mobile and web.  
 
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
@@ -41,6 +41,7 @@
 
 ## Planned vs. Actual
 - Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
+- We decided to postpone the access related control for now.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
