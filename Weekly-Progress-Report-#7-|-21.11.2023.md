@@ -36,6 +36,7 @@
 | Description  | Issue | Assignee | PR |
 | -------- | ----- | -------- | --- |
 | FE-Workspace Page Models for Frontend | [#461](https://github.com/bounswe/bounswe2023group9/issues/461) | Zülal | [#462](https://github.com/bounswe/bounswe2023group9/pull/462) |
+| Enhancement for Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | [#482](https://github.com/bounswe/bounswe2023group9/pull/482) |
 
 ## Planned vs. Actual
 - Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
