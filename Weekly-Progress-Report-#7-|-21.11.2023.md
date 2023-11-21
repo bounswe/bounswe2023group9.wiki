@@ -25,7 +25,7 @@
 | Web Graph Preview Node | [#441](https://github.com/bounswe/bounswe2023group9/issues/441) | Abdullah | 21.11.2023 | 4hr |
 | Enhance Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 4hr |
 |Role-Related Access Control|[#444](https://github.com/bounswe/bounswe2023group9/issues/444)| Arda Arslan| 20.11.2023| 10hr |
-|API Methods Implementation for Requests|[#445](https://github.com/bounswe/bounswe2023group9/issues/445)| Ahmed Bera | 18.11.2023| 4hr |
+|API Methods Implementation for Requests|[#445](https://github.com/bounswe/bounswe2023group9/issues/445)| Ahmed Bera | 18.11.2023| 4hr | 4hr | [#460](https://github.com/bounswe/bounswe2023group9/pull/460)
 |GET API for Workspace Page|[#450](https://github.com/bounswe/bounswe2023group9/issues/450)| Hakan | 20.11.2023| 4hr | 4hr | [#459](https://github.com/bounswe/bounswe2023group9/pull/459)
 
 | Semantic Tag Class/Model Implementation | [#451](https://github.com/bounswe/bounswe2023group9/issues/451) | Ömer Şükrü | 21.11.2023 | 5hr|
@@ -43,6 +43,7 @@
 ## Planned vs. Actual
 - Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
 - We decided to postpone the access related control for now.
+- Implementation of Request API methods is merged after the planned date due to some improvement needs.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -59,6 +60,9 @@
 | FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr |
 | Semantic Tag Search enhancement | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 27.11.2023 | 5hr |
 | Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr |
+| Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr |
+| Node GET API Update | [#486](https://github.com/bounswe/bounswe2023group9/issues/486) | Ahmed Bera | 27.11.2023 | 3hr |
+
 
 
 
