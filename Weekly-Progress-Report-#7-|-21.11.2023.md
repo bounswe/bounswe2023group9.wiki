@@ -67,7 +67,7 @@
 
 
 ## Risks
-None
+- We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
 
 ## Participants
 - Ahmed Bera Pay
