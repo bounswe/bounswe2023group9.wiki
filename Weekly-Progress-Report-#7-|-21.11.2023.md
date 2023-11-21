@@ -38,6 +38,7 @@
 | -------- | ----- | -------- | --- |
 | FE-Workspace Page Models for Frontend | [#461](https://github.com/bounswe/bounswe2023group9/issues/461) | Zülal | [#462](https://github.com/bounswe/bounswe2023group9/pull/462) |
 | Enhancement for Profile Settings | [#334](https://github.com/bounswe/bounswe2023group9/issues/334) | Bengisu | [#482](https://github.com/bounswe/bounswe2023group9/pull/482) |
+| BE - Implementation of various API methods | [#469](https://github.com/bounswe/bounswe2023group9/issues/469) | Ali Mert | [#470](https://github.com/bounswe/bounswe2023group9/pull/470) |
 
 ## Planned vs. Actual
 - Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
@@ -57,7 +58,7 @@
 | FE - Advance Navigation Bar for Routing Options  | [#422](https://github.com/bounswe/bounswe2023group9/issues/422) | Ömer Faruk | 27.11.2023 | 3hr |
 | FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr |
 | Semantic Tag Search enhancement | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 27.11.2023 | 5hr |
-
+| Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr |
 
 
 
