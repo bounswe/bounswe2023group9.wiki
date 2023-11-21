@@ -23,7 +23,6 @@
 | Web Workspace Page | [#439](https://github.com/bounswe/bounswe2023group9/issues/439) | Zülal | 21.11.2023 | 6hr | 6hr | [471](https://github.com/bounswe/bounswe2023group9/pull/471) |
 | Mobile Workspace Page | [#440](https://github.com/bounswe/bounswe2023group9/issues/440) | Mehmet | 21.11.2023 | 6hr | 6hr | [#463](https://github.com/bounswe/bounswe2023group9/pull/463) |
 | Web Graph Preview Node | [#441](https://github.com/bounswe/bounswe2023group9/issues/441) | Abdullah | 21.11.2023 | 4hr | 3hr| [#464](https://github.com/bounswe/bounswe2023group9/pull/464)|
-| Enhance Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 4hr |
 |Role-Related Access Control|[#444](https://github.com/bounswe/bounswe2023group9/issues/444)| Arda Arslan| 20.11.2023| 10hr | 4hr| [#467](https://github.com/bounswe/bounswe2023group9/pull/467)|
 |API Methods Implementation for Requests|[#445](https://github.com/bounswe/bounswe2023group9/issues/445)| Ahmed Bera | 18.11.2023| 4hr | 4hr | [#460](https://github.com/bounswe/bounswe2023group9/pull/460)
 |GET API for Workspace Page|[#450](https://github.com/bounswe/bounswe2023group9/issues/450)| Hakan | 20.11.2023| 4hr | 4hr | [#459](https://github.com/bounswe/bounswe2023group9/pull/459)
