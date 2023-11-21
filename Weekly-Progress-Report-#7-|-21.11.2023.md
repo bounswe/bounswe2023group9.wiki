@@ -5,7 +5,7 @@
 **Date:** 21.11.2023
 
 ## Progress Summary
-**This week**, on backend, all API functions needed for the workspace page are implemented and merged. Moreover, wikidata api has been utilized and connected to the semantic tag class. On frontend, graph page is enhanced with navigation between nodes on the graph. Workspace page is designed and implemented without functionality for mobile and web. Solutions for rendering math formulas have been researched.
+**This week**, on backend, all API functions needed for the workspace page are implemented and merged. Moreover, wikidata api has been utilized and connected to the semantic tag class. On frontend, graph page is enhanced with navigation between nodes on the graph. Workspace page is designed and implemented without functionality for mobile and web. Solutions for rendering math formulas have been researched. Annotation implementation has begun.
 
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
@@ -64,7 +64,7 @@
 | Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr |
 | Node GET API Update | [#486](https://github.com/bounswe/bounswe2023group9/issues/486) | Ahmed Bera | 27.11.2023 | 3hr |
 | Preparation of API Documentation| [#488](https://github.com/bounswe/bounswe2023group9/issues/488) | Arda Arslan | 27.11.2023 | 5hr |
-| Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 4hr |
+| Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 3hr |
 
 
 
