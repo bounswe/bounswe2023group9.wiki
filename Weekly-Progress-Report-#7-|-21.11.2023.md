@@ -43,6 +43,7 @@
 - Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
 - We decided to postpone the access related control for now. Thus, PR [#467](https://github.com/bounswe/bounswe2023group9/pull/467) is not merged or deleted.
 - Implementation of Request API methods is merged after the planned date due to some improvement needs.
+- Enhancing graph page design is postponed to next week. It's decided to give priority to connecting settings page to the backend instead since it's a design task and it won't affect functional mechanism of the project.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
