@@ -39,11 +39,22 @@
 | FE-Workspace Page Models for Frontend | [#461](https://github.com/bounswe/bounswe2023group9/issues/461) | Zülal | [#462](https://github.com/bounswe/bounswe2023group9/pull/462) |
 
 ## Planned vs. Actual
-None
+- Advance Navigation Bar for Routing Options, issue [#422](https://github.com/bounswe/bounswe2023group9/issues/422), could not be completed. It didn't block anything and change any plans, it will be implemented next week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| FE - Implement Latex | [#473](https://github.com/bounswe/bounswe2023group9/issues/473) | Leyla | 27.11.2023 | 3hr |
+| FE - Configure Please Login Page | [#474](https://github.com/bounswe/bounswe2023group9/issues/474) | Leyla | 27.11.2023 | 2hr |
+| FE - Web Workspace Page Enhancement | [#478](https://github.com/bounswe/bounswe2023group9/issues/478) | Zülal, Bengisu | 27.11.2023 | 2hr |
+| FE - Mobile Workspace Page Enhancement | [#476](https://github.com/bounswe/bounswe2023group9/issues/476) | Mehmet, Bengisu | 27.11.2023 | 5hr |
+| FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr |
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr |
+| FE - Semantic Tag Search | [#479](https://github.com/bounswe/bounswe2023group9/issues/479) | Abdullah, Ömer Faruk | 27.11.2023 | 5hr |
+| FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr |
+| FE - Advance Navigation Bar for Routing Options  | [#422](https://github.com/bounswe/bounswe2023group9/issues/422) | Ömer Faruk | 27.11.2023 | 3hr |
+| FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr |
+
 
 ## Risks
 None
