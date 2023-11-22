@@ -69,25 +69,25 @@
 ## Scenarios
 
 ### Test Scenario
-| Action | Expected Outcome |
-| --- | --- |
-| Open up the website | Observe random nodes on the homepage with a search bar at the top of the page |
-| Search for theorems using keyword | View related nodes |
-| Search for authors using their name or mail | View profiles related to the search |
-| Search for content written by an author using their name or email | View nodes written by the related author |
-| Search for all using keyword | View profiles, nodes, or a mix of both in the results |
-| Click any of the results | Either profile page for that user or node view page of that node opens up |
-| Click to login button | Login page opens up |
-| Login with given credentials | Become an authenticated user |
-| Click to profile | Own profile page opens up |
-| Click to one of the nodes in the profile | Node view page opens up for that node |
-| Click to proofs tab in node view | See proofs of that node |
-| Click to reference tab in node view | See reference of that node |
-| Click to citations tab in node view | See citations of that node |
-| Click to see graph button | Graph page of that node opens |
-| Click to reference in graph | See preview of reference |
-| Click to go that reference in graph | Graph page of that reference node opens up |
-| Click to logout button | User logs out, reverting to a guest status |
+| Step | Action | Expected Outcome |
+| --- | --- | --- |
+| 1. | Open up the website | Observe random nodes on the homepage with a search bar at the top of the page |
+| 2. | Search for theorems using keyword | View related nodes |
+| 3. | Search for authors using their name or mail | View profiles related to the search |
+| 4. | Search for content written by an author using their name or email | View nodes written by the related author |
+| 5. | Search for all using keyword | View profiles, nodes, or a mix of both in the results |
+| 6. | Click any of the results | Either profile page for that user or node view page of that node opens up |
+| 7. | Click to login button | Login page opens up |
+| 8. | Login with given credentials | Become an authenticated user |
+| 9. | Click to profile | Own profile page opens up |
+| 10. | Click to one of the nodes in the profile | Node view page opens up for that node |
+| 11. | Click to proofs tab in node view | See proofs of that node |
+| 12. | Click to reference tab in node view | See reference of that node |
+| 13. | Click to citations tab in node view | See citations of that node |
+| 14. | Click to see graph button | Graph page of that node opens |
+| 15. | Click to reference in graph | See preview of reference |
+| 16. | Click to go that reference in graph | Graph page of that reference node opens up |
+| 17. | Click to logout button | User logs out, reverting to a guest status |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
