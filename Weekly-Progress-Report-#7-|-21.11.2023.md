@@ -66,7 +66,27 @@
 | Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 3hr |
 
 
+## Scenarios
 
+### Test Scenario
+| Action | Expected Outcome |
+| --- | --- |
+| Open up the website | Observe random nodes on the homepage with a search bar at the top of the page |
+| Search for theorems using keyword | View related nodes |
+| Search for authors using their name or mail | View profiles related to the search |
+| Search for content written by an author using their name or email | See nodes written by the related author |
+| Search for all using keyword | Observe profiles, nodes, or a mix of both in the results |
+| Click any of the results | Either profile page for that user or node view page of that node opens up |
+| Click to login button | Login page opens up |
+| Login with given credentials | Become an authenticated user |
+| Click to profile | Own profile page opens up |
+| Click to one of the nodes in the profile | Node view page opens up for that node |
+| Click to proofs tab in node view | See proofs of that node |
+| Click to reference tab in node view | See reference of that node |
+| Click to citations tab in node view | See citations of that node |
+| Click to see graph button | Graph page of that node opens |
+| Click to reference in graph | See preview of reference |
+| Click to logout button | User logs out, reverting to a guest status |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
