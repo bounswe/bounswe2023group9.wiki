@@ -86,6 +86,7 @@
 | Click to citations tab in node view | See citations of that node |
 | Click to see graph button | Graph page of that node opens |
 | Click to reference in graph | See preview of reference |
+| Click to go that reference in graph | Graph page of that reference node opens up |
 | Click to logout button | User logs out, reverting to a guest status |
 
 ## Risks
