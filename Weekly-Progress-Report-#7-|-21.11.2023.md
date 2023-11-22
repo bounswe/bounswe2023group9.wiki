@@ -72,13 +72,13 @@
 | Step | Action | Expected Outcome |
 | --- | --- | --- |
 | 1. | Open up the website | Observe random nodes on the homepage with a search bar at the top of the page |
-| 2. | Search for theorems using keyword | View related nodes |
-| 3. | Search for authors using their name or mail | View profiles related to the search |
-| 4. | Search for content written by an author using their name or email | View nodes written by the related author |
-| 5. | Search for all using keyword | View profiles, nodes, or a mix of both in the results |
+| 2. | Search for **theorem**s using keyword: _finite state machine_ | View related nodes |
+| 3. | Search for **author**s using their name or mail: _Utkan Gezer_ | View _Utkan Gezer_ profile |
+| 4. | Search for content written **by** an author using their name or email: _Utkan Gezer_ | View nodes written by _Utkan Gezer_ |
+| 5. | Search for **both** using keyword  | View profiles, nodes, or a mix of both in the results related to keyword |
 | 6. | Click any of the results | Either profile page for that user or node view page of that node opens up |
-| 7. | Click to login button | Login page opens up |
-| 8. | Login with given credentials | Become an authenticated user |
+| 7. | Click to sign in | Login page opens up |
+| 8. | Login with given credentials; email: john.doe@email.com , password: Pass123! | Become an authenticated user |
 | 9. | Click to profile | Own profile page opens up |
 | 10. | Click to one of the nodes in the profile | Node view page opens up for that node |
 | 11. | Click to proofs tab in node view | See proofs of that node |
