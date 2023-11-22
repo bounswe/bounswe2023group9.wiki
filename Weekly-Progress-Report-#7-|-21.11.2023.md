@@ -74,8 +74,8 @@
 | Open up the website | Observe random nodes on the homepage with a search bar at the top of the page |
 | Search for theorems using keyword | View related nodes |
 | Search for authors using their name or mail | View profiles related to the search |
-| Search for content written by an author using their name or email | See nodes written by the related author |
-| Search for all using keyword | Observe profiles, nodes, or a mix of both in the results |
+| Search for content written by an author using their name or email | View nodes written by the related author |
+| Search for all using keyword | View profiles, nodes, or a mix of both in the results |
 | Click any of the results | Either profile page for that user or node view page of that node opens up |
 | Click to login button | Login page opens up |
 | Login with given credentials | Become an authenticated user |
