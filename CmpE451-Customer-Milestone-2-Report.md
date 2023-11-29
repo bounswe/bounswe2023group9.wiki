@@ -159,7 +159,7 @@ On the backend, we implement unit tests for every model and API call method we d
 
 ## Member: Leyla Yayladere
 
-**Responsibilities:** xx
+**Responsibilities:** I am part of the front-end team, tasked with designing and implementing responsive, reliable, and user-friendly interfaces. My responsibilities also include reviewing team members' work, actively engage in project meetings, and contribute to project discussions and progress documentation.
 
 **Main contributions:** xx
 
