@@ -83,6 +83,7 @@
 
 ## 🎯 451 Milestone Deliverables 
 * [CmpE451 Customer Milestone 1 Report](https://github.com/bounswe/bounswe2023group9/wiki/CmpE451-Customer-Milestone-1-Report)
+* [CmpE451 Customer Milestone 2 Report](https://github.com/bounswe/bounswe2023group9/wiki/CmpE451-Customer-Milestone-2-Report)
 
 
 ## 🎯 352 Milestone Deliverables
