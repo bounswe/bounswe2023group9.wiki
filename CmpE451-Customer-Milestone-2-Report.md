@@ -99,6 +99,26 @@
 
 **Additional information:** xx
 
+## Member: Bengisu Kübra Takkin
+
+**Responsibilities:** xx
+
+**Main contributions:** xx
+
+**Code-related significant issues:**
+- x
+- x
+
+**Management-related significant issues:**
+- x
+- x
+
+**Pull requests:**
+- x
+- x
+
+**Additional information:** xx
+
 ## Member: Hakan Emre Aktaş
 
 **Responsibilities:** xx
@@ -179,6 +199,26 @@
 
 **Additional information:** xx
 
+## Member: Ömer Faruk Ünal
+
+**Responsibilities:** xx
+
+**Main contributions:** xx
+
+**Code-related significant issues:**
+- x
+- x
+
+**Management-related significant issues:**
+- x
+- x
+
+**Pull requests:**
+- x
+- x
+
+**Additional information:** xx
+
 ## Member: Ömer Şükrü Uyduran
 
 **Responsibilities:** xx
@@ -219,42 +259,4 @@
 
 **Additional information:** xx
 
-## Member: Ömer Faruk Ünal
 
-**Responsibilities:** xx
-
-**Main contributions:** xx
-
-**Code-related significant issues:**
-- x
-- x
-
-**Management-related significant issues:**
-- x
-- x
-
-**Pull requests:**
-- x
-- x
-
-**Additional information:** xx
-
-## Member: Bengisu Kübra Takkin
-
-**Responsibilities:** xx
-
-**Main contributions:** xx
-
-**Code-related significant issues:**
-- x
-- x
-
-**Management-related significant issues:**
-- x
-- x
-
-**Pull requests:**
-- x
-- x
-
-**Additional information:** xx
