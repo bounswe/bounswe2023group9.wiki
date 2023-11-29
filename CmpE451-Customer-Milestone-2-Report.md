@@ -14,6 +14,8 @@
 
 # General Test Plan
 
+On the backend, we implement unit tests for every model and API call method we develop. Each team member assigned to implement a specific project feature is also expected to create  unit tests for that particular feature. Using mock data, we test the functionality of the implemented features and then open a pull request. Our merge strategy enforces the successful completion of all unit tests; hence, if some tests fail, the pull request cannot merged. For automated unit testing, we utilize Django's standard test framework. This framework creates a new test database for this purpose, populating the tables with mock data provided by us. The test database is destroyed once the tests are completed.
+
 # Annotations
 ## Status
 ## Plans
@@ -21,23 +23,39 @@
 # Individual Contribution Reports
 ## Member: Ahmed Bera Pay
 
-**Responsibilities:** xx
+**Responsibilities:** I am at the back-end development. I have implemented a few models and some API methods rather. I also reviewed my teammates' works related to backend. Additionally I attended meetings regularly and contributed to discussions about implementation and design choices.
 
-**Main contributions:** xx
+**Main contributions:** I have implemented POST/PUT methods to create and update status of collaboration or review requests. Corresponding tests for these have been developed as well. In order to enhance the GET method for Node responses, I have introduced new Serializer classes to include all fields from models related with Node. Additionally, I reviewed backend-related pull requests of my teammates.
+
 
 **Code-related significant issues:**
-- x
-- x
+* [Node GET API Enhancement](https://github.com/bounswe/bounswe2023group9/issues/407)
+* [BE - API Methods Implementation for Requests](https://github.com/bounswe/bounswe2023group9/issues/445)
+* [BE - POST API Method for Sending Collaboration Request](https://github.com/bounswe/bounswe2023group9/issues/446)
+* [BE - Implementation of Approve for Collaboration Request](https://github.com/bounswe/bounswe2023group9/issues/447)
+* [BE - Implementation of POST Method for Review Request](https://github.com/bounswe/bounswe2023group9/issues/449)
+* [BE - Node GET API Update](https://github.com/bounswe/bounswe2023group9/issues/486)
 
 **Management-related significant issues:**
-- x
-- x
+* [Node GET API Enhancement](https://github.com/bounswe/bounswe2023group9/issues/407)
+* [BE - API Methods Implementation for Requests](https://github.com/bounswe/bounswe2023group9/issues/445)
+* [BE - Node GET API Update](https://github.com/bounswe/bounswe2023group9/issues/486)
+* [Milestone Report #2 should be prepared](https://github.com/bounswe/bounswe2023group9/issues/535)
+
 
 **Pull requests:**
-- x
-- x
+**Created:**
+* [Implement return of random node](https://github.com/bounswe/bounswe2023group9/pull/499)
+* [Implement Request POST Methods](https://github.com/bounswe/bounswe2023group9/pull/460)
+* [Update serializers.py](https://github.com/bounswe/bounswe2023group9/pull/410)
 
-**Additional information:** xx
+**Reviewed:** 
+* [Profile GET API bug fix](https://github.com/bounswe/bounswe2023group9/pull/519)
+* [Milestone Scenarios Added to the Lab Report 7](https://github.com/bounswe/bounswe2023group9/pull/495)
+* [Request parent model implementation](https://github.com/bounswe/bounswe2023group9/pull/426)
+* [Search and Profile GET API Update](https://github.com/bounswe/bounswe2023group9/pull/417)
+
+**Additional information:** 
 
 ## Member: Ahmet Abdullah Susuz
 
