@@ -164,21 +164,31 @@ On the backend, we implement unit tests for every model and API call method we d
 **Main contributions:** xx
 
 **Code-related significant issues:**
-- Latex and MD Renderer Research -  [#431](https://github.com/bounswe/bounswe2023group9/issues/431)
-- Latex Implementation and DB adjustment-  [#473](https://github.com/bounswe/bounswe2023group9/issues/473)
-- Error Handling on Pages-  [#425](https://github.com/bounswe/bounswe2023group9/issues/425)
-- Configuration of Specific Please Login Pages -  [#474](https://github.com/bounswe/bounswe2023group9/issues/474)
-- You May Like Feature on Node Page -  [#517](https://github.com/bounswe/bounswe2023group9/issues/517)
+- GoRouter Implementation [#308](https://github.com/bounswe/bounswe2023group9/issues/308)
+- Latex and MD Renderer Research [#431](https://github.com/bounswe/bounswe2023group9/issues/431)
+- Latex Implementation and DB adjustment [#473](https://github.com/bounswe/bounswe2023group9/issues/473)
+- Error Handling on Pages [#425](https://github.com/bounswe/bounswe2023group9/issues/425)
+- Configuration of Specific Please Login Pages [#474](https://github.com/bounswe/bounswe2023group9/issues/474)
+- You May Like Feature on Node Page [#517](https://github.com/bounswe/bounswe2023group9/issues/517)
 
 **Management-related significant issues:**
 - x
 - x
 
 **Pull requests:**
+- Advanced Routing Implementation [#421](https://github.com/bounswe/bounswe2023group9/pull/421)
 - Latex Implementation [#511](https://github.com/bounswe/bounswe2023group9/pull/511)
 - Error Handling [#466](https://github.com/bounswe/bounswe2023group9/pull/466)
 - Specific Please Login Pages [#496](https://github.com/bounswe/bounswe2023group9/pull/496)
-- You May Like Feature  [#522](https://github.com/bounswe/bounswe2023group9/pull/522)
+- You May Like Feature [#522](https://github.com/bounswe/bounswe2023group9/pull/522)
+- Bug Fix [#434](https://github.com/bounswe/bounswe2023group9/pull/434), [#465](https://github.com/bounswe/bounswe2023group9/pull/465)
+- Reviews:
+  - Mobil Workspace Page [#506](https://github.com/bounswe/bounswe2023group9/pull/506)
+  - Generic UI Enhancement [#514](https://github.com/bounswe/bounswe2023group9/pull/514)
+  - App Bar Bug Fix and Search Bar Enhancement [#520](https://github.com/bounswe/bounswe2023group9/pull/520)
+  - Node View Page [#437](https://github.com/bounswe/bounswe2023group9/pull/437)
+  - Frontend File Organization [#415](https://github.com/bounswe/bounswe2023group9/pull/415)
+
 
 
 **Additional information:** I helped preparation of draft of all weekly progress reports.
