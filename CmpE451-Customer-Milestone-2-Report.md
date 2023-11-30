@@ -275,22 +275,34 @@ On the backend, we implement unit tests for every model and API call method we d
 
 ## Member: Zülal Molla
 
-**Responsibilities:** xx
-
-**Main contributions:** xx
+**Responsibilities:** I am a member of the front-end team. I am responsible for implementing a reliable and user friendly interface. Other than reviewing other members' work, I was mainly in charge of improving node details page and creating the web workspaces page. 
+**Main contributions:** I enhanced UI&UX of the node details page for both mobile and web. I implemented the workspaces page for web application after I created the necessary models. I also created a provider to get data used in the workspaces page.
 
 **Code-related significant issues:**
-- x
-- x
+- Web Workspace Page Enhancement [#478](https://github.com/bounswe/bounswe2023group9/issues/478)
+- Create Workspace Provider [#475](https://github.com/bounswe/bounswe2023group9/issues/475)
+- Workspace Page Models for Frontend [#461](https://github.com/bounswe/bounswe2023group9/issues/461)
+- Web Workspace Page [#439](https://github.com/bounswe/bounswe2023group9/issues/439)
+- Node View Details Page UI Bug [#420](https://github.com/bounswe/bounswe2023group9/issues/420)
+- Enhance Node View Page [#406](https://github.com/bounswe/bounswe2023group9/issues/406)
+- Organize Frontend File Structure [#405](https://github.com/bounswe/bounswe2023group9/issues/405)
 
-**Management-related significant issues:**
-- x
-- x
 
 **Pull requests:**
-- x
-- x
+- **Created:**
+   - frontend files are organized [#415](https://github.com/bounswe/bounswe2023group9/pull/415)
+   - Enhance node view page [#437](https://github.com/bounswe/bounswe2023group9/pull/437)
+   - Improved node details provider [#419](https://github.com/bounswe/bounswe2023group9/pull/419)
+   - workspace models are created [#462](https://github.com/bounswe/bounswe2023group9/pull/462)
+   - Web workspace page [#471](https://github.com/bounswe/bounswe2023group9/pull/471)
+   - provider is implemented for workspace [#502](https://github.com/bounswe/bounswe2023group9/pull/502)
 
-**Additional information:** xx
+- **Reviewed:**
+   - Design of the Graph Page for Mobile [#414](https://github.com/bounswe/bounswe2023group9/pull/414)
+   - Mobile workspace [#463](https://github.com/bounswe/bounswe2023group9/pull/463)
+   - Graph node preview [#464](https://github.com/bounswe/bounswe2023group9/pull/464)
+   - Enhance workspace [#494](https://github.com/bounswe/bounswe2023group9/pull/494)
+
+**Additional information:** 
 
 
