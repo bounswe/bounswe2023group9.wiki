@@ -105,18 +105,37 @@ creation or enhancement of database models and their test cases as well as imple
 test cases for these methods and models.
 
 **Code-related significant issues:**
-- x
-- x
+- Entry Class Implementation #401
+
+- Implementation of various API methods. #469
+
+- Workspace Model/Class Implementation. #356
+
+- Workspace GET API Update. #456
 
 **Management-related significant issues:**
-- x
-- x
+- Individual Contribution Report #537
+
 
 **Pull requests:**
-- x
-- x
+Created:
 
-**Additional information:** xx
+- Workspace GET API Update #500
+
+- Implementation of various API methods #470
+- Entry Class Implementation #429
+- Workspace Model/Class Implementation #413
+There were only minor conflicts in these PRs caused by the placement of
+code blocks. I merely just changed the classes’ place in the code.
+
+Reviewed:
+- Workspace backend bug fix #498
+- Workspace GET APIs #459
+I have reviewed the code and tested the functionality in both of these PRs in
+ my local workspace and both of them passed the tests and there were no
+conflicts.
+
+**Additional information:** Workspace model implementation was started before this milestone but wasn’t finished. I also worked with my teammates to design a test scenario in order to be used in the demo.
 
 ## Member: Arda Arslan
 
