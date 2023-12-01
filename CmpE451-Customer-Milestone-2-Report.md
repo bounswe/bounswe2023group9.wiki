@@ -206,23 +206,31 @@ Apart from them as a Frontend team we will discuss how we can create a conjuncti
 
 ## Member: Mehmet Süzer
 
-**Responsibilities:** xx
+**Responsibilities:** I am a member of the frontend team which is responsible for designing responsive and user-friendly UI. I mainly worked on the design part of the project.
 
-**Main contributions:** xx
+**Main contributions:** I designed the mobile pages of graphs and workspaces. In addition, I solved some overflow and alignment problems in both web and mobile. I made significant changes for the mobile app design to be compatible with the web design.
 
 **Code-related significant issues:**
-- x
-- x
+- Design of the Mobile Graph Page [#402](https://github.com/bounswe/bounswe2023group9/issues/402)
+- Design of the Mobile Workspace Page [#440](https://github.com/bounswe/bounswe2023group9/issues/440)
+- Enhancement of the Mobile Workspace Page [#476](https://github.com/bounswe/bounswe2023group9/issues/476)
 
 **Management-related significant issues:**
 - x
 - x
-
-**Pull requests:**
-- x
 - x
 
-**Additional information:** xx
+**Pull requests (Created):**
+- Mobile Graph Page [#414](https://github.com/bounswe/bounswe2023group9/pull/414)
+- Mobile Workspace Design [#463](https://github.com/bounswe/bounswe2023group9/pull/463)
+- Enhance Workspace [#494](https://github.com/bounswe/bounswe2023group9/pull/494)
+- Further Enhancement for Workspace [#506](https://github.com/bounswe/bounswe2023group9/pull/506)
+
+**Pull requests (Reviewed):**
+- Provider Implementation for Workspace [#502](https://github.com/bounswe/bounswe2023group9/pull/502)
+- List View Fix [#507](https://github.com/bounswe/bounswe2023group9/pull/507)
+
+**Additional information:** I also worked on connecting provider to the workspace page, but the task couldn't be completed until the deployment deadline. Significant refinements on the implementation of the workspace pages were needed to be able to add the providers to these pages. I also helped one of my teammate solving a problem about the router [#471](https://github.com/bounswe/bounswe2023group9/pull/471).
 
 ## Member: Oğuz Pançuk
 
