@@ -532,7 +532,7 @@ Enhancement for Profile Settings task was intended to be completed just before t
 ## Member: Ömer Şükrü Uyduran
 
 **Responsibilities:**
-I was assigned for implementation of Request Class/Model and update of Semantic Tag Class/Model. I was also assigned to make a research for WikiData API and its utilization. Also, I was assigned to update the Workspace POST API considering the updates in the Semantic Tag, authorization checks, and newly utilized Wikidata API.
+I was a member of the backend sub-team and assigned for implementation of Request Class/Model and update of Semantic Tag Class/Model. I was also assigned to make a research for WikiData API and its utilization. Also, I was assigned to update the Workspace POST API considering the updates in the Semantic Tag, authorization checks, and newly utilized Wikidata API.
 
 **Main contributions:**
 I attended to all of the laboratories and meetings. I made contributions while we, as a team or backend sub-team, were making decisions about significant issues. I have communicated with the product owners and discussed the necessary functionalities with them on behalf of the team. I reviewed my teammates' code related contributions, gave feedback to them, and helped them if they needed. Lastly, I have fulfilled all tasks that have been assigned to me. I also documented the APIs that are implemented by me in the postman workspace of the team.
