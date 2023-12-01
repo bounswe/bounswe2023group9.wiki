@@ -37,6 +37,8 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
 
 # Progress According to the Requirements
 
+We have covered the requirements about annotations only in the front-end in the way that contributors are able to add public annotations to their nodes in the node view page. All other mentioned requirements below are covered in this milestone. They are fullfilled in the graph page, node view page, search page, login / signup pages, settings page, profile page. Also, documentation of the related APIs can be found in the API documentation part.
+
 ### Covered Requirements in Customer Milestone 2
 
 ### 1. Functional Requirements
@@ -48,7 +50,6 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
         - 1.1.1.1.2 Guests shall be able to view the contributors and reviewers of the nodes.
         - 1.1.1.1.4 Guests shall be able to sign-up.
     - 1.1.1.2 Basic users
-        - 1.1.1.2.2 Basic users shall be able to create private annotations for a node.
         - 1.1.1.2.4 Basic users shall be able to perform the same actions as guests except sign-up.
     - 1.1.1.3 Contributors
         - 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
@@ -73,9 +74,6 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
     - 1.2.1.3 Nodes shall have semantic tags regarding to their subjects.
     - 1.2.1.4 Nodes shall have a questions/answers section.
     - 1.2.1.6 Nodes shall have public annotations.
-- 1.2.4 Annotations
-    - 1.2.4.1 Public annotations should be visible to anyone.
-    - 1.2.4.2 Private annotations should be visible only to their creator.
 - 1.2.5 Search
     - 1.2.5.1 Searching
         - 1.2.5.1.1 The platform shall allow users to search for users and nodes.
