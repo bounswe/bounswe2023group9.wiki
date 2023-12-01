@@ -124,19 +124,21 @@ test cases for these methods and models.
 **Pull requests:**
 Created:
 
-- Workspace GET API Update #500
+- Workspace GET API Update [#500](https://github.com/bounswe/bounswe2023group9/pull/500)
 
-- Implementation of various API methods #470
-- Entry Class Implementation #429
-- Workspace Model/Class Implementation #413
+- Implementation of various API methods [#470](https://github.com/bounswe/bounswe2023group9/pull/470)
+
+- Entry Class Implementation [#429](https://github.com/bounswe/bounswe2023group9/pull/429)
+
+- Workspace Model/Class Implementation [#413](https://github.com/bounswe/bounswe2023group9/pull/413)
+
 There were only minor conflicts in these PRs caused by the placement of
 code blocks. I merely just changed the classes’ place in the code.
 
 Reviewed:
-- Workspace backend bug fix #498
-- Workspace GET APIs #459
-I have reviewed the code and tested the functionality in both of these PRs in
- my local workspace and both of them passed the tests and there were no
+- Workspace backend bug fix [#498](https://github.com/bounswe/bounswe2023group9/pull/498)
+- Workspace GET APIs [#459](https://github.com/bounswe/bounswe2023group9/pull/459)
+I have reviewed the code and tested the functionality in both of these PRs in my local workspace and both of them passed the tests and there were no
 conflicts.
 
 **Additional information:** Workspace model implementation was started before this milestone but wasn’t finished. I also worked with my teammates to design a test scenario in order to be used in the demo.
