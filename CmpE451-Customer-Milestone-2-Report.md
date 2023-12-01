@@ -449,7 +449,7 @@ Enhancement for Profile Settings task was intended to be completed just before t
 
 **Responsibilities:** I am part of the front-end team, tasked with designing and implementing responsive, reliable, and user-friendly interfaces. My responsibilities also include reviewing team members' work, actively engage in project meetings, and contribute to project discussions and progress documentation.
 
-**Main contributions:** xx
+**Main contributions:** I contributed to the initial implementation and later bug fixes in our routing logic with GoRouter. I created distinct 'please login' pages for workspace, notification, and profile, ensuring proper redirection with GoRouter. I researched and implemented a Latex renderer for the theorems and proofs of nodes. I cleaned the database by removing dummy data and added fundamental theorems in language theory, complexity theory, calculus, and arithmetic in proper format for our Latex renderer called Katex. I also implemented error handling on pages with the same logic, addressing missing error handling or improving messages. Additionally, I always commented or reviewed PR requests that involved changes to the code I was familiar with.
 
 **Code-related significant issues:**
 - GoRouter Implementation [#308](https://github.com/bounswe/bounswe2023group9/issues/308)
