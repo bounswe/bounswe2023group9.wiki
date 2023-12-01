@@ -41,7 +41,7 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
 
 
 # API Endpoints
-
+You may access pdf file of our projects API Documentation from this [Wiki page.](https://github.com/bounswe/bounswe2023group9/wiki/API-Documentation)
 
 
 
