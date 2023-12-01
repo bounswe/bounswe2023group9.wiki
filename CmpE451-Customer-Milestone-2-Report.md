@@ -405,21 +405,26 @@ conflicts.
 
 ## Member: Arda Arslan
 
-**Responsibilities:** xx
+**Responsibilities:** Being a member of back-end team requires understanding of updates from other team members to the database models and representative classes. Also communication with front-end team is very important when writing API endpoints, back-end application must serve the information in the most appropriate way the front-end program requires.
 
-**Main contributions:** xx
+
+**Main contributions:** My main contribution was to write remaining classses and to reflect them on database. I also did prepare the API documentation, wrote the description and example use cases for the ones missing. I checked some methods of implementing access control to our system but this further was postponed upon team decision, prioritization of necessities is considered wisely within team.
+
 
 **Code-related significant issues:**
-- x
-- x
+- ReviewRequest Class Implementation [#400](https://github.com/bounswe/bounswe2023group9/issues/400)
+- CollaborationRequest Class Implementation [#305](https://github.com/bounswe/bounswe2023group9/issues/305)
+- Role Related Access Control [#400](https://github.com/bounswe/bounswe2023group9/issues/400)
+- Preparation of API Documentation [#488](https://github.com/bounswe/bounswe2023group9/issues/488)
 
 **Management-related significant issues:**
-- x
-- x
+-
 
 **Pull requests:**
-- x
-- x
+- CollaborationRequest and ReviewRequest class implementation [#427](https://github.com/bounswe/bounswe2023group9/pull/427)
+- (Reviewed) Entry Class Implementation [#429](https://github.com/bounswe/bounswe2023group9/pull/429)
+- (Reviews) Workspace Model Implementation [#413](https://github.com/bounswe/bounswe2023group9/pull/413)
+
 
 **Additional information:** xx
 
