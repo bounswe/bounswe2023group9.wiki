@@ -1,5 +1,12 @@
 # The Summary of the Project Status and Our Future Plans
 
+Login and sign up pages are available. Anyone who want to use our platform can create an account. In the signup page, there is strong password checker which prevents users from selecting weak passwords. Pages which are not available without authorization have nice and informative messages for user. These pages direct unauthorized users to our login and signup pages. Our home page has a functioning search bar where users can search for theorems and contributors. Furthermore, the semantic search has been implemented. In our home page, some theorems are listed when you first direct to the page. It was empty before. A user can view the profile page of another user by clicking on the card of a user. Also, every theorem has its own page where theorem related stuff such as proofs, references, citations, and questions can be viewed. Those who want to see the references and referents with together the theorem can check our graph page. On can navigate between pages of different theorems easily. We have a well-designed workspace where users can work on their theorems. The UI of the workspace and almost all the functionality needed from the workspace page are ready, but they haven't been merged yet. In the previous milestone, we realized that our system responds slowly. It is more responsive now after some optimizations. 
+
+In the future, we plan to complete the implementation of the workspace. The notification page is a necessity for users to be aware of any changes which are related to them. Collaboration requests, Review results, questions, and so on will be reported to the related users via notifications. In order to provide these, we will add a functioning notification page. The process of reviewing has not been implemented yet. Those who complete their work on their theorems and proofs will be able to send workspaces to the reviewers. Reviewer will give be able to give approval or rejection. In addition, an admin panel is needed for our platform to be user-friendly. Any problem noticed by a user will be reported to admin so that necessary actions can be taken. Finally, Q&A sections will be functioning soon. 
+
+
+
+
 # The Summary of the Customer Feedback and Reflections
 
 # Changes Since Milestone 1 and Our Future Plans
