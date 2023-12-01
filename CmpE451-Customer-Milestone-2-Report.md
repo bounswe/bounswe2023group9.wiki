@@ -235,13 +235,22 @@ On the backend, we implement unit tests for every model and API call method we d
 
 ## Member: Ömer Faruk Ünal
 
-**Responsibilities:** xx
+**Responsibilities:** I am a member of the frontend team. I was responsible for both creating and maintaining the Frontend of our application. For this milestone mostly I dealt with tricky parts. I also reviewed and fixed many pages designed by my teammates.
 
-**Main contributions:** xx
+**Main contributions:** Because I am more experienced and familiar with the technology I reviewed almost everyone's code, and handled conflicts. I helped other people dealing with some hard, major conflicts that may affect the app. I implemented tricky parts that affects all the pages we implemented so far like router, annotation, search bar. I also added new features to the screens that is designed by my teammates.
 
 **Code-related significant issues:**
-- x
-- x
+- GoRouter Implementation [#308](https://github.com/bounswe/bounswe2023group9/issues/308)
+- Advance Navigating Bar Router [#422](https://github.com/bounswe/bounswe2023group9/issues/422)
+- Connect Provider to Graph Page [#423](https://github.com/bounswe/bounswe2023group9/issues/423)
+- Make Texts Selectable Text and Intro to Annotation [#432](https://github.com/bounswe/bounswe2023group9/issues/432)
+- Enhance Graph Page [#442](https://github.com/bounswe/bounswe2023group9/issues/442)
+- Semantic Tag Search [#479](https://github.com/bounswe/bounswe2023group9/issues/479)
+- Share Button [#492](https://github.com/bounswe/bounswe2023group9/issues/492)
+- Fix ListViewBuilder [#493](https://github.com/bounswe/bounswe2023group9/issues/493)
+- Show Random Nodes in Home Page [#508](https://github.com/bounswe/bounswe2023group9/issues/508)
+- UI Improvements [#513](https://github.com/bounswe/bounswe2023group9/issues/513)
+- You May Like [#517](https://github.com/bounswe/bounswe2023group9/issues/517)
 
 **Management-related significant issues:**
 - x
