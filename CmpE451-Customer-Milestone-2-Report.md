@@ -24,6 +24,8 @@ First, we have implemented the graph page which is fully functioning since the d
 
 We plan to add a panel for admin(s) so that the platform does not diverge from its original purpose. Necessary actions will be taken for those who act offensively in our platform by admin(s). Q&A sections will be functioning for those who want to learn more about the theorems and proofs in which they are interested. We will complete the implementation of the workspace. We have always aimed for a user-friendly and responsive platform; therefore, we will work on improving the already-implemented pages as well. Finally, notifications will be implemented so that users can be aware of the changes and actions in our platform.
 
+We have a lot of thing to do until this platform is fully functioning, and we have limited amount of time for that. Since we have spent most our time dealing with small details, we are a little bit off from the plan that we made in the early weeks of the semester. However, we believe that the project will be mostly complete in the final milestone.
+
 # List and Status of Deliverables
 
 # API Endpoints
