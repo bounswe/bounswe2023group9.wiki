@@ -9,6 +9,15 @@ In the future, we plan to complete the implementation of the workspace. The noti
 
 # The Summary of the Customer Feedback and Reflections
 
+ The proofs related with a theorem can be written by several contributors. Even though the platform is keeps track of the list of contributors that have made contributions to theorem and proofs, it is missed to capture the actual contributor of a single entry (proof or theorem). In the previous customer presentation, the customer feedback revealed that there was a need to improve the tracking system for individual contributions to the theorems and proofs. In addition, there are some ambiguities with the tags used to categorize nodes and authors. 
+
+The feedback and reflections from the customer pointed out that the graph concept used in the project is irrelevant with a structure of a real graph. Therefore, the graph section leads a misconception and the "graph" term should be revised to align with the current implementation. 
+
+ In addition, there are some ambiguities with the tags used to categorize nodes and authors. It is not obvious that in which aspects these tags are related with the nodes and authors .Since we have not implemented a tagging system to add new tags, the customer couldn't see the relation clearly.
+Furthermore, the purpose and the usage of the annotations are not clear for the customer up to now. Therefore, we should consider to work on a more understandable user experience for annotations. 
+
+Latex support is also expected in the workspace by the customer. We will implement it later, since the platform have Latex reader in the node view page.
+
 # Changes Since Milestone 1 and Our Future Plans
 
 First, we have implemented the graph page which is fully functioning since the delivery of the milestone 1. Those who want to see the list of references and referents of a theorem can navigate to our graph page from the view page of the theorem. In addition, semantic search has been implemented. Also, the texts in our platforms can, now, be selectable. Pages which cannot be accessed without authorization welcome un-authorized users with informative messages about the platform. We have designed the UI of the workspace and the necessary functionalities related to it are implemented. However, they have not been merged yet. We have improved the responsiveness of our platform.
