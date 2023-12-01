@@ -509,26 +509,6 @@ Enhancement for Profile Settings task was intended to be completed just before t
 
 **Additional information:** I also worked on connecting provider to the workspace page, but the task couldn't be completed until the deployment deadline. Significant refinements on the implementation of the workspace pages were needed to be able to add the providers to these pages. I also helped one of my teammate solving a problem about the router [#471](https://github.com/bounswe/bounswe2023group9/pull/471).
 
-## Member: Oğuz Pançuk
-
-**Responsibilities:** xx
-
-**Main contributions:** xx
-
-**Code-related significant issues:**
-- x
-- x
-
-**Management-related significant issues:**
-- x
-- x
-
-**Pull requests:**
-- x
-- x
-
-**Additional information:** xx
-
 ## Member: Ömer Faruk Ünal
 
 **Responsibilities:** As a member of the frontend team, I have been tasked with both creating and maintaining the frontend of our application. For this milestone, I focused on addressing challenging aspects. Additionally, I took on the responsibility of reviewing and fixing numerous pages designed by my teammates.
