@@ -18,6 +18,8 @@ Furthermore, the purpose and the usage of the annotations are not clear for the 
 
 Latex support is also expected in the workspace by the customer. We will implement it later, since the platform have Latex reader in the node view page.
 
+In the pre-release day, there were some last minute changes and merges; and we had difficulties on resolving the conflicts when mergeing some front-end branches. This even caused some of the additional features we have implemented not to be included in the pre-release. We should make more rebase with the origin parent branches during implementations and communicate with the team members that are working on the same pieces of the project more frequently to avoid this. Also, we should leave a gap before pre-releases for such cases while planning the weeks. Moreover, maybe preparing some plan B for risky situations may help us in the future.
+
 # Changes Since Milestone 1 and Our Future Plans
 
 First, we have implemented the graph page which is fully functioning since the delivery of the milestone 1. Those who want to see the list of references and referents of a theorem can navigate to our graph page from the view page of the theorem. In addition, semantic search has been implemented. Also, the texts in our platforms can, now, be selectable. Pages which cannot be accessed without authorization welcome un-authorized users with informative messages about the platform. We have designed the UI of the workspace and the necessary functionalities related to it are implemented. However, they have not been merged yet. We have improved the responsiveness of our platform.
