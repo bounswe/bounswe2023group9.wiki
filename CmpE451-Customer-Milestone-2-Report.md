@@ -418,7 +418,7 @@ conflicts.
 **Pull requests:**
 - CollaborationRequest and ReviewRequest class implementation [#427](https://github.com/bounswe/bounswe2023group9/pull/427)
 - (Reviewed) Entry Class Implementation [#429](https://github.com/bounswe/bounswe2023group9/pull/429)
-- (Reviews) Workspace Model Implementation [#413](https://github.com/bounswe/bounswe2023group9/pull/413)
+- (Reviewed) Workspace Model Implementation [#413](https://github.com/bounswe/bounswe2023group9/pull/413)
 
 
 **Additional information:** API documentation is not deployed on our servers yet. So we are providing the pdf file of the documentation.
