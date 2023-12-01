@@ -339,23 +339,26 @@ Apart from them as a Frontend team we will discuss how we can create a conjuncti
 
 ## Member: Ahmet Abdullah Susuz
 
-**Responsibilities:** xx
+**Responsibilities:** I was a part of the frontend team, actively contributing to the development and enhancement of various features. I worked on graph page design, structure and enhancement.
 
-**Main contributions:** xx
+**Main contributions:** I am mostly involved in graph pages. I contributed and developed its design and its logic. I helped with its provider structure and also decided some design choices. I implemented token logic. I inserted token logic to user model and change authorization methods according to it.
 
 **Code-related significant issues:**
-- x
-- x
+- Implementation of token for authorization [#480](https://github.com/bounswe/bounswe2023group9/issues/480)
+- Show random node in graph page [#443](https://github.com/bounswe/bounswe2023group9/issues/443)
+- Web Graph Preview Node [#441](https://github.com/bounswe/bounswe2023group9/issues/441)
+- Implementation of the graph page for web [#404](https://github.com/bounswe/bounswe2023group9/issues/404)
+
 
 **Management-related significant issues:**
-- x
-- x
+- Individual Contribution Report [#554](https://github.com/bounswe/bounswe2023group9/issues/554)
 
 **Pull requests:**
-- x
-- x
+- Add token implementation for authorization [#518](https://github.com/bounswe/bounswe2023group9/pull/518)
+- Graph page, node preview popup [#464](https://github.com/bounswe/bounswe2023group9/pull/464)
+- Graph Web Page [#433](https://github.com/bounswe/bounswe2023group9/pull/433)
+- Implement random graph page in opening [#523](https://github.com/bounswe/bounswe2023group9/pull/523)
 
-**Additional information:** xx
 
 ## Member: Ali Mert Geben
 
