@@ -463,8 +463,8 @@ Enhancement for Profile Settings task was intended to be completed just before t
 - You May Like Feature on Node Page [#517](https://github.com/bounswe/bounswe2023group9/issues/517)
 
 **Management-related significant issues:**
-- x
-- x
+- Milestone Report 2 [#535](https://github.com/bounswe/bounswe2023group9/issues/535)
+- I helped preparation of draft of all weekly progress reports, particularly wrote parts related to general team work.Additionally, I reminded my teammates to complete their respective parts.
 
 **Pull requests:**
 - Advanced Routing Implementation [#421](https://github.com/bounswe/bounswe2023group9/pull/421)
@@ -479,10 +479,6 @@ Enhancement for Profile Settings task was intended to be completed just before t
   - App Bar Bug Fix and Search Bar Enhancement [#520](https://github.com/bounswe/bounswe2023group9/pull/520)
   - Node View Page [#437](https://github.com/bounswe/bounswe2023group9/pull/437)
   - Frontend File Organization [#415](https://github.com/bounswe/bounswe2023group9/pull/415)
-
-
-
-**Additional information:** I helped preparation of draft of all weekly progress reports.
 
 ## Member: Mehmet Süzer
 
