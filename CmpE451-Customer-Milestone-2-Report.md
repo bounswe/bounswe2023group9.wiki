@@ -235,9 +235,9 @@ On the backend, we implement unit tests for every model and API call method we d
 
 ## Member: Ömer Faruk Ünal
 
-**Responsibilities:** I am a member of the frontend team. I was responsible for both creating and maintaining the Frontend of our application. For this milestone mostly I dealt with tricky parts. I also reviewed and fixed many pages designed by my teammates.
+**Responsibilities:** As a member of the frontend team, I have been tasked with both creating and maintaining the frontend of our application. For this milestone, I focused on addressing challenging aspects. Additionally, I took on the responsibility of reviewing and fixing numerous pages designed by my teammates.
 
-**Main contributions:** Because I am more experienced and familiar with the technology I reviewed almost everyone's code, and handled conflicts. I helped other people dealing with some hard, major conflicts that may affect the app. I implemented tricky parts that affects all the pages we implemented so far like router, annotation, search bar. I also added new features to the screens that is designed by my teammates.
+**Main contributions:** Because of  my experience and familiarity with the technology stack, I conducted code reviews for almost everyone on the team and managed conflicts. I provided assistance to my colleagues in resolving challenging and significant conflicts. I implemented intricate components that have a widespread impact on all the pages we have developed so far, such as the router, annotation system, and search bar. Furthermore, I introduced new features to the screens designed by my teammates and fixed many of the bugs.
 
 **Code-related significant issues:**
 - GoRouter Implementation [#308](https://github.com/bounswe/bounswe2023group9/issues/308)
@@ -253,8 +253,7 @@ On the backend, we implement unit tests for every model and API call method we d
 - You May Like [#517](https://github.com/bounswe/bounswe2023group9/issues/517)
 
 **Management-related significant issues:**
-- x
-- x
+- Every week, through discussions with my teammates, I allocated work equitably by considering their availability and capabilities. Additionally, I communicated with the Backend team, providing instructions on the results of endpoints to be returned and establishing deadlines to ensure we had enough time for frontend implementation.
 
 **Pull requests:**
 - Advanced Routing Implementation [#421](https://github.com/bounswe/bounswe2023group9/pull/421)
