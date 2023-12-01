@@ -18,7 +18,18 @@ On the backend, we implement unit tests for every model and API call method we d
 
 # Annotations
 ## Status
+We have carefully considered the implementation of annotations in our project, addressing aspects such as eligibility to add annotations, visibility of annotations, and their specific locations.
+
+In the frontend, we devised a design on paper to illustrate how annotations should be presented to users and how users can add new annotations. The decision was made to integrate annotations into the Node View Page, which serves as a detailed page for nodes. This is crucial as certain texts may require additional clarification.
+
+Currently, we have implemented a preliminary structure for annotations in the frontend. At this stage, "anyone" can add and view annotations; however, this functionality is not yet connected to the backend, and all annotations in the projects are currently placeholders.
+
+Additionally, we encountered challenges with our Latex Renderer engine in conjunction with annotations. The integration of these two components may be excessively complex, that we may need alternative solutions to facilitate for addition of annotations.
+
 ## Plans
+Our upcoming plans involve organizing a meeting between the Backend and Frontend teams to collaboratively explore ways to establish communication between the backend and frontend for annotation display. Subsequently, we aim to implement an authorization mechanism to restrict annotation addition to only node contributors. Finally, we will establish a link between the frontend and backend to facilitate the addition and display of annotations in the appropriate locations.
+
+Apart from them as a Frontend team we will discuss how we can create a conjunction between annotation and latex renderer.
 
 # Individual Contribution Reports
 ## Member: Ahmed Bera Pay
