@@ -109,16 +109,16 @@ creation or enhancement of database models and their test cases as well as imple
 test cases for these methods and models.
 
 **Code-related significant issues:**
-- Entry Class Implementation #401
+- Entry Class Implementation [#401](https://github.com/bounswe/bounswe2023group9/issues/401)
 
-- Implementation of various API methods. #469
+- Implementation of various API methods. [#469](https://github.com/bounswe/bounswe2023group9/issues/469)
 
-- Workspace Model/Class Implementation. #356
+- Workspace Model/Class Implementation. [#356](https://github.com/bounswe/bounswe2023group9/issues/356)
 
-- Workspace GET API Update. #456
+- Workspace GET API Update. [#456](https://github.com/bounswe/bounswe2023group9/issues/356)
 
 **Management-related significant issues:**
-- Individual Contribution Report #537
+- Individual Contribution Report [#537](https://github.com/bounswe/bounswe2023group9/issues/537)
 
 
 **Pull requests:**
