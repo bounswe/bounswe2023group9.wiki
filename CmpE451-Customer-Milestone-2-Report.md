@@ -257,8 +257,34 @@ On the backend, we implement unit tests for every model and API call method we d
 - x
 
 **Pull requests:**
-- x
-- x
+- Advanced Routing Implementation [#421](https://github.com/bounswe/bounswe2023group9/pull/421)
+- Web Graph Page [#433](https://github.com/bounswe/bounswe2023group9/pull/433)
+- Annotation design [#458](https://github.com/bounswe/bounswe2023group9/pull/458)
+- Graph node preview [#464](https://github.com/bounswe/bounswe2023group9/pull/464)
+- Share item implementation [#505](https://github.com/bounswe/bounswe2023group9/pull/505)
+- List view UI fix [#507](https://github.com/bounswe/bounswe2023group9/pull/507)
+- Search semantic UI [#509](https://github.com/bounswe/bounswe2023group9/pull/509)
+- Generic UI enhancement [#514](https://github.com/bounswe/bounswe2023group9/pull/514)
+- App bar bug fix - Search bar enhancement [#520](https://github.com/bounswe/bounswe2023group9/pull/520)
+- Add suggestions to node view page [#522](https://github.com/bounswe/bounswe2023group9/pull/522)
+- Reviews:
+    - Random Graph Page [#523](https://github.com/bounswe/bounswe2023group9/pull/523)
+    - Web workspace page enhancements [#521](https://github.com/bounswe/bounswe2023group9/pull/521)
+    - User token added [#518](https://github.com/bounswe/bounswe2023group9/pull/518)
+    - Basic user model created [#516](https://github.com/bounswe/bounswe2023group9/pull/516)
+    - Implement Latex Renderer [#511](https://github.com/bounswe/bounswe2023group9/pull/511)
+    - Graph web and mobile enhancement [#510](https://github.com/bounswe/bounswe2023group9/pull/510)
+    - Provider is implemented for workspace [#502](https://github.com/bounswe/bounswe2023group9/pull/502)
+    - Configuration of different please login pages and their routing [#496](https://github.com/bounswe/bounswe2023group9/pull/496)
+    - Settings provider [#482](https://github.com/bounswe/bounswe2023group9/pull/482)
+    - Web workspace page [#471](https://github.com/bounswe/bounswe2023group9/pull/471)
+    - Error handling in pages [#466](https://github.com/bounswe/bounswe2023group9/pull/466)
+    - AnnotationText Path Fix [#465](https://github.com/bounswe/bounswe2023group9/pull/465)
+    - Mobile workspace [#463](https://github.com/bounswe/bounswe2023group9/pull/463)
+    - Node to graph navigate [#456](https://github.com/bounswe/bounswe2023group9/pull/456)
+    - App bar routing fix [#434](https://github.com/bounswe/bounswe2023group9/pull/434)
+    - Improved node details provider [#419](https://github.com/bounswe/bounswe2023group9/pull/419)
+    - Fixed issues related with the new file structure [#418](https://github.com/bounswe/bounswe2023group9/pull/418)
 
 **Additional information:** xx
 
