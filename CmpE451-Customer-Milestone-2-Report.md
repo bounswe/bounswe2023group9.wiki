@@ -338,43 +338,25 @@ conflicts.
 
 ## Member: Bengisu Kübra Takkin
 
-**Responsibilities:** xx
+## Responsibilities
+I am a part of the frontend team. I am working on both web and mobile page implementation and design. My overall responsibilities were creation or enhancement of frontend pages and writing providers for them. My responsibilities include staying informed about messages and project updates, as well as actively participating in weekly meetings.
 
-**Main contributions:** xx
+## Main Contributions
+* Profile Page Enhancement [#481](https://github.com/bounswe/bounswe2023group9/issues/481)
+* Web Workspace Page Enhancement [#478](https://github.com/bounswe/bounswe2023group9/issues/478)
+* Enhance Graph Page [#442](https://github.com/bounswe/bounswe2023group9/issues/442)
+* Web Graph Page [#433](https://github.com/bounswe/bounswe2023group9/pull/433)
+* Enhancement for Profile Settings [#334](https://github.com/bounswe/bounswe2023group9/issues/334)
 
-**Code-related significant issues:**
-- x
-- x
+## Pull Requests
+* Profile Page Design [#527](https://github.com/bounswe/bounswe2023group9/pull/527)
+* Graph Web and Mobile Enhancement[ #510](https://github.com/bounswe/bounswe2023group9/pull/510)
+* Settings Provider [#482](https://github.com/bounswe/bounswe2023group9/pull/482)
+* Web Graph Page [#433](https://github.com/bounswe/bounswe2023group9/pull/433)
 
-**Management-related significant issues:**
-- x
-- x
+## Additional Information
+Enhancement for Profile Settings task was intended to be completed just before the first milestone. Page design was completed however it wasn’t connected to the backend. In the second milestone, I wrote the provider for the page and connected to the backend. Also profile page design is a completed pull request but not merged to the main branch yet.
 
-**Pull requests:**
-- x
-- x
-
-**Additional information:** xx
-
-## Member: Hakan Emre Aktaş
-
-**Responsibilities:** xx
-
-**Main contributions:** xx
-
-**Code-related significant issues:**
-- x
-- x
-
-**Management-related significant issues:**
-- x
-- x
-
-**Pull requests:**
-- x
-- x
-
-**Additional information:** xx
 
 ## Member: Leyla Yayladere
 
