@@ -97,9 +97,12 @@ Apart from them as a Frontend team we will discuss how we can create a conjuncti
 
 ## Member: Ali Mert Geben
 
-**Responsibilities:** xx
+**Responsibilities:**  I was a part of the back-end team, so my responsibilities mainly
+revolved around back-end tasks like the first milestone. My overall responsibilities were
+creation or enhancement of database models and their test cases as well as implementation of API methods to be used in the front-end and documenting them inside Postman.
 
-**Main contributions:** xx
+**Main contributions:**  I have implemented the Workspace and Entry models into the database with regards to the class diagram that was drawn before. I have also updated the Workspace GET API and implemented various small API methods. Furthermore, I wrote the
+test cases for these methods and models.
 
 **Code-related significant issues:**
 - x
