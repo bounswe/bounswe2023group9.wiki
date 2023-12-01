@@ -94,7 +94,7 @@ We have covered the requirements about annotations only in the front-end in the 
 
 
 # API Endpoints
-You may access pdf file of our projects API Documentation from this [Wiki page.](https://github.com/bounswe/bounswe2023group9/wiki/API-Documentation)
+You may access pdf file of our projects API Documentation from this [wiki page](https://github.com/bounswe/bounswe2023group9/wiki/API-Documentation) and also you can find the interactive swagger documentation in our [related page of live backend](http://13.51.55.11:8000/api/docs/).
 
 
 
