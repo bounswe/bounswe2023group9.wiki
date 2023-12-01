@@ -37,7 +37,7 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
 
 # Progress According to the Requirements
 
-We have covered the requirements about annotations only in the front-end in the way that contributors are able to add public annotations to their nodes in the node view page. All other mentioned requirements below are covered in this milestone. They are fullfilled in the graph page, node view page, search page, login / signup pages, settings page, profile page. Also, documentation of the related APIs can be found in the API documentation part.
+We have covered the requirements about annotations only in the front-end in the way that contributors are able to add public annotations to their nodes in the node view page. Since backend and frontend is not connected through annotation APIs, they are not exactly functional. Also, contributors can see the workspaces they are collaborating however they cannot contribute (add entries) at the moment. All other mentioned requirements below are covered in this milestone. They are fullfilled in the graph page, node view page, search page, login / signup pages, settings page, profile page. Also, documentation of the related APIs can be found in the API documentation part.
 
 ### Covered Requirements in Customer Milestone 2
 
