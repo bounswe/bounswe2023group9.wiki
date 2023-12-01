@@ -37,7 +37,62 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
 
 # Progress According to the Requirements
 
+### Covered Requirements in Customer Milestone 2
 
+### 1. Functional Requirements
+
+### 1.1 User Requirements
+- 1.1.1 User Types
+    - 1.1.1.1 Guests
+        - 1.1.1.1.1 Guests shall be able to view the nodes and their references.
+        - 1.1.1.1.2 Guests shall be able to view the contributors and reviewers of the nodes.
+        - 1.1.1.1.4 Guests shall be able to sign-up.
+    - 1.1.1.2 Basic users
+        - 1.1.1.2.2 Basic users shall be able to create private annotations for a node.
+        - 1.1.1.2.4 Basic users shall be able to perform the same actions as guests except sign-up.
+    - 1.1.1.3 Contributors
+        - 1.1.1.3.8 Contributors shall be able to perform the same actions as basic users.
+- 1.1.2 User Interactions
+    - 1.1.2.3 Contributors shall be able to see and contribute to the workspaces they collaborate.
+- 1.1.3 Sign up & Login
+    - 1.1.3.1 Users shall provide their real names, e-mail addresses, and passwords to sign up.
+    - 1.1.3.2 E-mail addresses shall be unique.
+    - 1.1.3.3 User passwords shall meet safety criteria
+- 1.1.4 Profile Preferences
+    - 1.1.4.1 Basic users shall be able to change their passwords.
+    - 1.1.4.2 Basic users shall have profile pages.
+    - 1.1.4.3 Basic users shall be able to let their profile pages show their activity.
+    - 1.1.4.4 Guests shall be able to view other users' profile pages. 
+    - 1.1.4.5 Basic users shall be able to edit their own profile information.
+    - 1.1.4.6 Basic users shall be able to turn on or off the email notifications.
+
+### 1.2 System Requirements
+
+- 1.2.1 Nodes
+    - 1.2.1.2 Nodes shall be referenceable/linkable to other nodes.
+    - 1.2.1.3 Nodes shall have semantic tags regarding to their subjects.
+    - 1.2.1.4 Nodes shall have a questions/answers section.
+    - 1.2.1.6 Nodes shall have public annotations.
+- 1.2.4 Annotations
+    - 1.2.4.1 Public annotations should be visible to anyone.
+    - 1.2.4.2 Private annotations should be visible only to their creator.
+- 1.2.5 Search
+    - 1.2.5.1 Searching
+        - 1.2.5.1.1 The platform shall allow users to search for users and nodes.
+    - 1.2.5.2 Filtering
+        - 1.2.5.2.1 Nodes shall be filtered by their semantic tags.
+        - 1.2.5.2.2 Nodes shall be filtered by their contributors.
+- 1.2.7 Graph Visualization
+    - 1.2.7.1 The platform shall visualize the graph.
+
+### 2. Non-functional Requirements
+
+- 2.1 Availability
+    - 2.1.1 The system shall be available in the English language.
+- 2.2 Standards
+    - 2.2.1 Annotations shall be compliant with W3C annotation standards
+- 2.4 Security
+    - 2.4.1 User passwords shall be stored as hashed in the database.
 
 
 # API Endpoints
