@@ -606,6 +606,7 @@ I attended to all of the laboratories and meetings. I made contributions while w
 
 - Individual Contibution Report - [#544](https://github.com/bounswe/bounswe2023group9/issues/544)
 - A summary of the customer feedback and reflections - [#542](https://github.com/bounswe/bounswe2023group9/issues/542)
+- Progress according to the requirements - [#559](https://github.com/bounswe/bounswe2023group9/issues/559)
 
 **Pull requests:**
 
