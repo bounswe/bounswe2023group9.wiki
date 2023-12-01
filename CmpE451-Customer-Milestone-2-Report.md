@@ -406,9 +406,10 @@ Enhancement for Profile Settings task was intended to be completed just before t
 - Enhancement of the Mobile Workspace Page [#476](https://github.com/bounswe/bounswe2023group9/issues/476)
 
 **Management-related significant issues:**
-- x
-- x
-- x
+- Individual Contribution Report [#539](https://github.com/bounswe/bounswe2023group9/issues/539)
+- Description of any Changes Since Milestone 1 or Plans for the Future [#541](https://github.com/bounswe/bounswe2023group9/issues/541)
+- List and Status of Deliverables [#547](https://github.com/bounswe/bounswe2023group9/issues/547)
+- The Summary of the Project Status and Our Future Plans [#540](https://github.com/bounswe/bounswe2023group9/issues/540)
 
 **Pull requests (Created):**
 - Mobile Graph Page [#414](https://github.com/bounswe/bounswe2023group9/pull/414)
