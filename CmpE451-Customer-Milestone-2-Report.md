@@ -9,7 +9,7 @@ In the future, we plan to complete the implementation of the workspace. The noti
 
 # The Summary of the Customer Feedback and Reflections
 
- The proofs related with a theorem can be written by several contributors. Even though the platform is keeps track of the list of contributors that have made contributions to theorem and proofs, it is missed to capture the actual contributor of a single entry (proof or theorem). In the previous customer presentation, the customer feedback revealed that there was a need to improve the tracking system for individual contributions to the theorems and proofs. In addition, there are some ambiguities with the tags used to categorize nodes and authors. 
+ The proofs related with a theorem can be written by several contributors. Even though the platform is keeps track of the list of contributors that have made contributions to theorem and proofs, it is missed to capture the actual contributor of a single entry (proof or theorem). In the previous customer presentation, the customer feedback revealed that there was a need to improve the tracking system for individual contributions to the theorems and proofs. 
 
 The feedback and reflections from the customer pointed out that the graph concept used in the project is irrelevant with a structure of a real graph. Therefore, the graph section leads a misconception and the "graph" term should be revised to align with the current implementation. 
 
