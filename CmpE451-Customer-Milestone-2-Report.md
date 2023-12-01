@@ -36,6 +36,8 @@ We have a lot of thing to do until this platform is fully functioning, and we ha
 
 We implement unit tests for every model and API call method we develop. Each team member assigned to implement a specific project feature is also expected to create  unit tests for that particular feature. Using mock data, we test the functionality of the implemented features and then open a pull request. Our merge strategy enforces the successful completion of all unit tests; hence, if some tests fail, the pull request cannot merged. For automated unit testing, we utilize Django's standard test framework. This framework creates a new test database for this purpose, populating the tables with mock data provided by us. The test database is destroyed once the tests are completed.
 
+For the client application, we conducted manual screen tests to ensure that all functionality is working as excepted. We run the tests for various user scenerios , including login/logout, navigation between pages, submitting forms, and viewing and interacting with content. In addition, we tested each others work to detect possible errors and bugs.
+
 # Annotations
 ## Status
 We have carefully considered the implementation of annotations in our project, addressing aspects such as eligibility to add annotations, visibility of annotations, and their specific locations.
