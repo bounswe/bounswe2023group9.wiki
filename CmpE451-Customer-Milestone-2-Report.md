@@ -354,23 +354,43 @@ conflicts.
 
 ## Member: Ömer Şükrü Uyduran
 
-**Responsibilities:** xx
+**Responsibilities:**
+I was assigned for implementation of Request Class/Model and update of Semantic Tag Class/Model. I was also assigned to make a research for WikiData API and its utilization. Also, I was assigned to update the Workspace POST API considering the updates in the Semantic Tag, authorization checks, and newly utilized Wikidata API.
 
-**Main contributions:** xx
+**Main contributions:**
+I attended to all of the laboratories and meetings. I made contributions while we, as a team or backend sub-team, were making decisions about significant issues. I have communicated with the product owners and discussed the necessary functionalities with them on behalf of the team. I reviewed my teammates' code related contributions, gave feedback to them, and helped them if they needed. Lastly, I have fulfilled all tasks that have been assigned to me.
 
 **Code-related significant issues:**
-- x
-- x
+
+- Request Class/Model - [#399](https://github.com/bounswe/bounswe2023group9/issues/399)
+- Semantic Tag Class/Model Update - [#451](https://github.com/bounswe/bounswe2023group9/issues/451)
+- WikiData API Research and Utilization - [#453](https://github.com/bounswe/bounswe2023group9/issues/453)
+- Workspace POST API Update - [#489](https://github.com/bounswe/bounswe2023group9/issues/489)
 
 **Management-related significant issues:**
-- x
-- x
+
+- Individual Contibution Report - [#544](https://github.com/bounswe/bounswe2023group9/issues/544)
 
 **Pull requests:**
-- x
-- x
 
-**Additional information:** xx
+Created:
+
+- Request parent model implementation - [#426](https://github.com/bounswe/bounswe2023group9/pull/426)
+- Semantic tag with wikidata api - [#468](https://github.com/bounswe/bounswe2023group9/pull/468)
+- Workspace post api update - [#501](https://github.com/bounswe/bounswe2023group9/pull/501)
+- add weekly report 7 - [#490](https://github.com/bounswe/bounswe2023group9/pull/490)
+- Backend cumulative pr to main - [#524](https://github.com/bounswe/bounswe2023group9/pull/524)
+
+Reviewed:
+
+- CollaborationRequest and ReviewRequest class - [#427](https://github.com/bounswe/bounswe2023group9/pull/427)
+- Role Related Access Control - [#467](https://github.com/bounswe/bounswe2023group9/pull/467)
+- Implement return of random node - [#499](https://github.com/bounswe/bounswe2023group9/pull/499)
+- Basic user getter implementation - [#504](https://github.com/bounswe/bounswe2023group9/pull/504)
+- Semantic and Random search implementation - [#487](https://github.com/bounswe/bounswe2023group9/pull/487)
+
+**Additional information:**
+I gave detailed feedbacks to my teammates in my reviews and also in personal. I resolved some conflicts before merges. I back my teammates up when they needed help with technical and non-technical issues.
 
 ## Member: Zülal Molla
 
