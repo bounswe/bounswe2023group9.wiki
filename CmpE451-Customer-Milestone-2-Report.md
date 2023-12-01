@@ -26,8 +26,6 @@ We plan to add a panel for admin(s) so that the platform does not diverge from i
 
 We have a lot of thing to do until this platform is fully functioning, and we have limited amount of time for that. Since we have spent most our time dealing with small details, we are a little bit off from the plan that we made in the early weeks of the semester. However, we believe that the project will be mostly complete in the final milestone.
 
-# List and Status of Deliverables
-
 # API Endpoints
 
 # Generated Unit Test Reports
@@ -52,6 +50,19 @@ Additionally, we encountered challenges with our Latex Renderer engine in conjun
 Our upcoming plans involve organizing a meeting between the Backend and Frontend teams to collaboratively explore ways to establish communication between the backend and frontend for annotation display. Subsequently, we aim to implement an authorization mechanism to restrict annotation addition to only node contributors. Finally, we will establish a link between the frontend and backend to facilitate the addition and display of annotations in the appropriate locations.
 
 Apart from them as a Frontend team we will discuss how we can create a conjunction between annotation and latex renderer.
+
+# List and Status of Deliverables
+| Name | Status |
+| ---- | --- |
+| The Summary of the Project Status and Our Future Plans | Delivered |
+| The Summary of the Customer Feedback and Reflections | Delivered |
+| Changes Since Milestone 1 and Our Future Plans | Delivered |
+| Progress According to Requirements | Delivered |
+| API Endpoints | Delivered |
+| Generated Unit Test Reports | Delivered |
+| General Test Plan | Delivered |
+| Annotation Technology and Future Plans | Delivered |
+| Individual Contributions | Delivered |
 
 # Individual Contribution Reports
 ## Member: Ahmed Bera Pay
