@@ -20,6 +20,10 @@ Latex support is also expected in the workspace by the customer. We will impleme
 
 In the pre-release day, there were some last minute changes and merges; and we had difficulties on resolving the conflicts when mergeing some front-end branches. This even caused some of the additional features we have implemented not to be included in the pre-release. We should make more rebase with the origin parent branches during implementations and communicate with the team members that are working on the same pieces of the project more frequently to avoid this. Also, we should leave a gap before pre-releases for such cases while planning the weeks. Moreover, maybe preparing some plan B for risky situations may help us in the future.
 
+
+
+
+
 # Changes Since Milestone 1 and Our Future Plans
 
 First, we have implemented the graph page which is fully functioning since the delivery of the milestone 1. Those who want to see the list of references and referents of a theorem can navigate to our graph page from the view page of the theorem. In addition, semantic search has been implemented. Also, the texts in our platforms can, now, be selectable. Pages which cannot be accessed without authorization welcome un-authorized users with informative messages about the platform. We have designed the UI of the workspace and the necessary functionalities related to it are implemented. However, they have not been merged yet. We have improved the responsiveness of our platform.
@@ -28,7 +32,18 @@ We plan to add a panel for admin(s) so that the platform does not diverge from i
 
 We have a lot of thing to do until this platform is fully functioning, and we have limited amount of time for that. Since we have spent most our time dealing with small details, we are a little bit off from the plan that we made in the early weeks of the semester. However, we believe that the project will be mostly complete in the final milestone.
 
+
+
+
+# Progress According to the Requirements
+
+
+
+
 # API Endpoints
+
+
+
 
 # Generated Unit Test Reports
 ## Backend
@@ -183,11 +198,18 @@ Destroying test database for alias 'default' ('test_postgres')...
 ```
 ## Frontend and Mobile
 
+
+
+
 # General Test Plan
 
 We implement unit tests for every model and API call method we develop. Each team member assigned to implement a specific project feature is also expected to create  unit tests for that particular feature. Using mock data, we test the functionality of the implemented features and then open a pull request. Our merge strategy enforces the successful completion of all unit tests; hence, if some tests fail, the pull request cannot merged. For automated unit testing, we utilize Django's standard test framework. This framework creates a new test database for this purpose, populating the tables with mock data provided by us. The test database is destroyed once the tests are completed.
 
 For the client application, we conducted manual screen tests to ensure that all functionality is working as excepted. We run the tests for various user scenerios , including login/logout, navigation between pages, submitting forms, and viewing and interacting with content. In addition, we tested each others work to detect possible errors and bugs.
+
+
+
+
 
 # Annotations
 ## Status
@@ -204,6 +226,10 @@ Our upcoming plans involve organizing a meeting between the Backend and Frontend
 
 Apart from them as a Frontend team we will discuss how we can create a conjunction between annotation and latex renderer.
 
+
+
+
+
 # List and Status of Deliverables
 | Name | Status |
 | ---- | --- |
@@ -216,6 +242,10 @@ Apart from them as a Frontend team we will discuss how we can create a conjuncti
 | General Test Plan | Delivered |
 | Annotation Technology and Future Plans | Delivered |
 | Individual Contributions | Delivered |
+
+
+
+
 
 # Individual Contribution Reports
 ## Member: Ahmed Bera Pay
