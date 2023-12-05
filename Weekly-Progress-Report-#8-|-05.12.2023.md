@@ -23,9 +23,9 @@
 | FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr | 2hr | [#502](https://github.com/bounswe/bounswe2023group9/pull/502) 
 | FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr | 6hr | NA
 | FE - Semantic Tag Search | [#479](https://github.com/bounswe/bounswe2023group9/issues/479) | Abdullah, Ömer Faruk | 27.11.2023 | 5hr | 5hr | [#509](https://github.com/bounswe/bounswe2023group9/pull/509) 
-| FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr |
+| FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr | 1hr | [#518](https://github.com/bounswe/bounswe2023group9/pull/518)
 | FE - Advance Navigation Bar for Routing Options  | [#422](https://github.com/bounswe/bounswe2023group9/issues/422) | Ömer Faruk | 27.11.2023 | 3hr | 2hr | [#520](https://github.com/bounswe/bounswe2023group9/pull/520)
-| FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr |
+| FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr | 1hr | [#523](https://github.com/bounswe/bounswe2023group9/pull/523)
 | Enhance Mobile and Web Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 3.5hr | 3.5hr | [#510](https://github.com/bounswe/bounswe2023group9/pull/510)
 | Semantic Tag Search enhancement | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 27.11.2023 | 5hr | 5hr | [#487](https://github.com/bounswe/bounswe2023group9/pull/487)
 | Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr |
