@@ -44,6 +44,7 @@
 | FE - Share Button | [#492](https://github.com/bounswe/bounswe2023group9/issues/492) | Ömer Faruk | [#505](https://github.com/bounswe/bounswe2023group9/pull/505)
 | FE - Profile Page Enhancement | [#491](https://github.com/bounswe/bounswe2023group9/issues/481) | Bengisu | [#527](https://github.com/bounswe/bounswe2023group9/pull/527)
 | Workspace Backend Bug Fix | [#497](https://github.com/bounswe/bounswe2023group9/issues/497) | Hakan | [#498](https://github.com/bounswe/bounswe2023group9/pull/498)
+| swagger UI implementation for API documentation | [#578](https://github.com/bounswe/bounswe2023group9/issues/578) | Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)
 
 ## Completed Taks After Milestone 2
 | Description | Issue | Assignee | PR |
