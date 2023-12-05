@@ -71,6 +71,7 @@
 | BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m |
 | BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr |
 | BE - Fix Increment Number of Visits | [#575](https://github.com/bounswe/bounswe2023group9/issues/575) | Ahmed Bera | 12.12.2023 | 15m |
+| BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr |
 | Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr |
 
 ## Remaining Features
