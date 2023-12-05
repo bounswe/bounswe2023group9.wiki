@@ -78,7 +78,7 @@
 | 7 | ORCID | It provides reliability for the platform |
 | 6 | Q&A | It is allows basic users to interact more with the application and supports knowledge sharing |
 | 5 | Email & Notification | It allows users to be notified instantly and engage them more with the platform |
-| 4 | Semantic Search (cont.) | It is implemented already and to be improved and its bugs will be fixed only |
+| 4 | Semantic Search (cont.) | It is implemented already. It is going to be improved and its bugs will be fixed |
 | 3 | Admin Features | It does not affect the main functionalities, only improves user experience and reliability |
 | 2 | Sorting | It does not affect the main functionalities, only improves user experience |
 | 1 | Privacy Policy| It does not affect the main functionalities or user experience |
