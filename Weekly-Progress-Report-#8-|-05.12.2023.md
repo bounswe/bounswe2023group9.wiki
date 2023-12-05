@@ -38,6 +38,10 @@
 ## Completed tasks that were not planned for the week
 | Description  | Issue | Assignee | PR |
 | -------- | ----- | -------- | --- |
+| FE - You May Like | [#517](https://github.com/bounswe/bounswe2023group9/issues/517) | Leyla, Ömer Faruk | [#522](https://github.com/bounswe/bounswe2023group9/pull/522)
+| FE - UI Improvements | [#513](https://github.com/bounswe/bounswe2023group9/issues/513) | Ömer Faruk | [#514](https://github.com/bounswe/bounswe2023group9/pull/514)
+| FE - Show Random Nodes in Home Page | [#508](https://github.com/bounswe/bounswe2023group9/issues/508) | Ömer Faruk | [#509](https://github.com/bounswe/bounswe2023group9/pull/509)
+| FE - Share Button | [#492](https://github.com/bounswe/bounswe2023group9/issues/492) | Ömer Faruk | [#505](https://github.com/bounswe/bounswe2023group9/pull/505)
 
 ## Planned vs. Actual
 
