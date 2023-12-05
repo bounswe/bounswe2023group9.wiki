@@ -1,0 +1,63 @@
+# Project Development Weekly Progress Report #8
+
+**Team Name:** Collaborative Science Platform
+
+**Date:** 05.12.2023
+
+## Progress Summary
+**This week**, on backend, ... . On frontend, ... .
+
+**Subteams:**
+- **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
+- **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
+
+**Our objective for the following week**, ...
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| FE - Implement Latex | [#473](https://github.com/bounswe/bounswe2023group9/issues/473) | Leyla | 27.11.2023 | 3hr |
+| FE - Configure Please Login Page | [#474](https://github.com/bounswe/bounswe2023group9/issues/474) | Leyla | 27.11.2023 | 2hr |
+| FE - Web Workspace Page Enhancement | [#478](https://github.com/bounswe/bounswe2023group9/issues/478) | Zülal | 27.11.2023 | 2hr |
+| FE - Mobile Workspace Page Enhancement | [#476](https://github.com/bounswe/bounswe2023group9/issues/476) | Mehmet | 27.11.2023 | 5hr |
+| FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr |
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr |
+| FE - Semantic Tag Search | [#479](https://github.com/bounswe/bounswe2023group9/issues/479) | Abdullah, Ömer Faruk | 27.11.2023 | 5hr |
+| FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr |
+| FE - Advance Navigation Bar for Routing Options  | [#422](https://github.com/bounswe/bounswe2023group9/issues/422) | Ömer Faruk | 27.11.2023 | 3hr |
+| FE - Show Random Graph  | [#443](https://github.com/bounswe/bounswe2023group9/issues/422) | Abdullah | 27.11.2023 | 2hr |
+| Enhance Mobile and Web Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 3.5hr | 3.5hr | [#510](https://github.com/bounswe/bounswe2023group9/pull/510)
+| Semantic Tag Search enhancement | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 27.11.2023 | 5hr |
+| Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr |
+| Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr |
+| Node GET API Update | [#486](https://github.com/bounswe/bounswe2023group9/issues/486) | Ahmed Bera | 27.11.2023 | 3hr |
+| Preparation of API Documentation| [#488](https://github.com/bounswe/bounswe2023group9/issues/488) | Arda Arslan | 27.11.2023 | 5hr |
+| Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 3hr |
+
+
+## Completed tasks that were not planned for the week
+| Description  | Issue | Assignee | PR |
+| -------- | ----- | -------- | --- |
+
+## Planned vs. Actual
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+## Risks
+- We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
+
+## Participants
+- Ahmed Bera Pay
+- Ahmet Abdullah Susuz
+- Ali Mert Geben
+- Arda Arslan
+- Bengisu Kübra Takkin
+- Hakan Emre Aktaş
+- Leyla Yayladere
+- Mehmet Süzer
+- Ömer Faruk Ünal
+- Ömer Şükrü Uyduran
+- Zülal Molla
