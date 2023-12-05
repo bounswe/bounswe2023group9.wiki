@@ -29,7 +29,7 @@
 | Enhance Mobile and Web Graph Page | [#442](https://github.com/bounswe/bounswe2023group9/issues/442) | Bengisu | 21.11.2023 | 3.5hr | 3.5hr | [#510](https://github.com/bounswe/bounswe2023group9/pull/510)
 | Semantic Tag Search enhancement | [#344](https://github.com/bounswe/bounswe2023group9/issues/344) | Hakan | 27.11.2023 | 5hr | 5hr | [#487](https://github.com/bounswe/bounswe2023group9/pull/487)
 | Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr | | [#500](https://github.com/bounswe/bounswe2023group9/pull/500) |
-| Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr | 30m | NA
+| Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr | 30m | cancelled |
 | Node GET API Update | [#486](https://github.com/bounswe/bounswe2023group9/issues/486) | Ahmed Bera | 27.11.2023 | 3hr | 30m | [#499](https://github.com/bounswe/bounswe2023group9/pull/499)
 | Preparation of API Documentation| [#488](https://github.com/bounswe/bounswe2023group9/issues/488) | Arda Arslan | 27.11.2023 | 5hr | 5hr | [wiki page](https://github.com/bounswe/bounswe2023group9/wiki/API-Documentation) |
 | Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 3hr | 4hr | [#501](https://github.com/bounswe/bounswe2023group9/pull/501) |
