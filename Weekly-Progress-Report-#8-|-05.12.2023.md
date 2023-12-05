@@ -11,7 +11,7 @@
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
 - **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
 
-**Our objective for the following week**, ...
+**Our objective for the following week**, is to complete workspace page in the frontend with the functionalities that were not implemented yet in the last milestone. Also, we will implement Q&A functionality and proceed on the annotation functionality. In the backend, in addition to the Q&A, we are also going to implement API endpoints for admin functionalities and review functionality.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
