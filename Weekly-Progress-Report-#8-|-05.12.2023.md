@@ -46,7 +46,7 @@
 | Workspace Backend Bug Fix | [#497](https://github.com/bounswe/bounswe2023group9/issues/497) | Hakan | [#498](https://github.com/bounswe/bounswe2023group9/pull/498)
 | swagger UI implementation for API documentation | [#578](https://github.com/bounswe/bounswe2023group9/issues/578) | Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)
 
-## Completed Taks After Milestone 2
+## Completed Tasks After Milestone 2
 | Description | Issue | Assignee | PR |
 | -- | -- | -- | -- |
 | Milestone Report #2 was prepared | [#535](https://github.com/bounswe/bounswe2023group9/issues/535) | Team | [#560](https://github.com/bounswe/bounswe2023group9/pull/560) |
