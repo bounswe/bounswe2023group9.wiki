@@ -45,6 +45,10 @@
 | FE - Profile Page Enhancement | [#491](https://github.com/bounswe/bounswe2023group9/issues/481) | Bengisu | [#527](https://github.com/bounswe/bounswe2023group9/pull/527)
 | Workspace Backend Bug Fix | [#497](https://github.com/bounswe/bounswe2023group9/issues/497) | Hakan | [#498](https://github.com/bounswe/bounswe2023group9/pull/498)
 
+## Completed Taks After Milestone 2
+| Description | Issue | Assignee | PR |
+| -- | -- | -- | -- |
+| Milestone Report #2 was prepared | [#535](https://github.com/bounswe/bounswe2023group9/issues/535) | Team | [#560](https://github.com/bounswe/bounswe2023group9/pull/560) |
 
 ## Planned vs. Actual
 - Issue [#477](https://github.com/bounswe/bounswe2023group9/issues/477), We have planned to connect the workspace provider to the workspace page. We sent  requests to GET API and processed their result to display on the workspaces page. But we had unexpected errors while dealing with the POST API's. We had to update our request sending mechanism. Since the issue is more complex than we expected, we couldn't complete it on time.
