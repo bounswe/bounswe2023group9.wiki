@@ -49,6 +49,7 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet, Zülal | 12.12.2023 | hr |
 | FE - Question/Answer Implementation | [#567](https://github.com/bounswe/bounswe2023group9/issues/567) | Abdullah, Bengisu | 12.12.2023 | hr |
 | FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | hr |
 | FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | hr |
