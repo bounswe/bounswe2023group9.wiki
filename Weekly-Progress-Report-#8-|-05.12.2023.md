@@ -42,6 +42,7 @@
 | FE - UI Improvements | [#513](https://github.com/bounswe/bounswe2023group9/issues/513) | Ömer Faruk | [#514](https://github.com/bounswe/bounswe2023group9/pull/514)
 | FE - Show Random Nodes in Home Page | [#508](https://github.com/bounswe/bounswe2023group9/issues/508) | Ömer Faruk | [#509](https://github.com/bounswe/bounswe2023group9/pull/509)
 | FE - Share Button | [#492](https://github.com/bounswe/bounswe2023group9/issues/492) | Ömer Faruk | [#505](https://github.com/bounswe/bounswe2023group9/pull/505)
+| FE - Profile Page Enhancement | [#491](https://github.com/bounswe/bounswe2023group9/issues/481) | Bengisu | [#527](https://github.com/bounswe/bounswe2023group9/pull/527)
 
 ## Planned vs. Actual
 - Issue [#477](https://github.com/bounswe/bounswe2023group9/issues/477), We have planned to connect the workspace provider to the workspace page. We sent  requests to GET API and processed their result to display on the workspaces page. But we had unexpected errors while dealing with the POST API's. We had to update our request sending mechanism. Since the issue is more complex than we expected, we couldn't complete it on time.
