@@ -5,7 +5,7 @@
 **Date:** 05.12.2023
 
 ## Progress Summary
-**This week**, on backend, ... . On frontend, ... .
+**This week**, we enhanced the user-friendliness of several pages and completed final preparations for our milestone. A LaTeX renderer for mathematical formulas was implemented, and we introduced semantic tagging and annotations features. The design and APIs for the workspace page are now set up, although they are not fully integrated yet. Thus, we have implemented all core functionalities of the app, making it ready for presentation and comprehensible to the customer.
 
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
