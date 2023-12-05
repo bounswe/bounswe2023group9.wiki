@@ -21,7 +21,7 @@
 | FE - Web Workspace Page Enhancement | [#478](https://github.com/bounswe/bounswe2023group9/issues/478) | Zülal | 27.11.2023 | 2hr | 3hr | [#521](https://github.com/bounswe/bounswe2023group9/pull/494), [#506](https://github.com/bounswe/bounswe2023group9/pull/521)
 | FE - Mobile Workspace Page Enhancement | [#476](https://github.com/bounswe/bounswe2023group9/issues/476) | Mehmet | 27.11.2023 | 5hr | 10hr | [#494](https://github.com/bounswe/bounswe2023group9/pull/494), [#506](https://github.com/bounswe/bounswe2023group9/pull/506)
 | FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr | 2hr | [#502](https://github.com/bounswe/bounswe2023group9/pull/502) 
-| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr | 6hr | NA
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr | 6hr | postponed |
 | FE - Semantic Tag Search | [#479](https://github.com/bounswe/bounswe2023group9/issues/479) | Abdullah, Ömer Faruk | 27.11.2023 | 5hr | 5hr | [#509](https://github.com/bounswe/bounswe2023group9/pull/509) 
 | FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr | 1hr | [#518](https://github.com/bounswe/bounswe2023group9/pull/518)
 | FE - Advance Navigation Bar for Routing Options  | [#422](https://github.com/bounswe/bounswe2023group9/issues/422) | Ömer Faruk | 27.11.2023 | 3hr | 2hr | [#520](https://github.com/bounswe/bounswe2023group9/pull/520)
