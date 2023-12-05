@@ -31,7 +31,7 @@
 | Workspace Get Update | [#484](https://github.com/bounswe/bounswe2023group9/issues/484) | Ali Mert | 27.11.2023 | 3hr |
 | Node Model Update | [#485](https://github.com/bounswe/bounswe2023group9/issues/485) | Ahmed Bera | 27.11.2023 | 1hr | 30m | NA
 | Node GET API Update | [#486](https://github.com/bounswe/bounswe2023group9/issues/486) | Ahmed Bera | 27.11.2023 | 3hr | 30m | [#499](https://github.com/bounswe/bounswe2023group9/pull/499)
-| Preparation of API Documentation| [#488](https://github.com/bounswe/bounswe2023group9/issues/488) | Arda Arslan | 27.11.2023 | 5hr | 5hr | -- |
+| Preparation of API Documentation| [#488](https://github.com/bounswe/bounswe2023group9/issues/488) | Arda Arslan | 27.11.2023 | 5hr | 5hr | [wiki page](https://github.com/bounswe/bounswe2023group9/wiki/API-Documentation) |
 | Workspace POST API will be updated | [#489](https://github.com/bounswe/bounswe2023group9/issues/489) | Ömer Şükrü | 28.11.2023 | 3hr | 4hr | [#501](https://github.com/bounswe/bounswe2023group9/pull/501) |
 
 
