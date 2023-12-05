@@ -61,7 +61,7 @@
 
 ## Remaining Features
 | Rank | Feature | Reason |
-| --- | --- | --- | --- | --- | -- | -- |
+| --- | --- | --- | 
 | 10 | Workspace (cont.) | It is related with and prerequisite for most of other features. |
 | 9 | Annotation | The customer values a lot |
 | 8 | Review | One of the core features and without it the project is meaningless since the nodes are created after the review of the workspaces |
