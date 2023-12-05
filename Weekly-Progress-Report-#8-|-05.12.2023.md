@@ -59,7 +59,6 @@
 ## Participants
 - Ahmed Bera Pay
 - Ahmet Abdullah Susuz
-- Ali Mert Geben
 - Arda Arslan
 - Bengisu Kübra Takkin
 - Hakan Emre Aktaş
