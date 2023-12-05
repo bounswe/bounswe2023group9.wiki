@@ -20,7 +20,7 @@
 | FE - Configure Please Login Page | [#474](https://github.com/bounswe/bounswe2023group9/issues/474) | Leyla | 27.11.2023 | 2hr | 2hr | [#496](https://github.com/bounswe/bounswe2023group9/pull/496)
 | FE - Web Workspace Page Enhancement | [#478](https://github.com/bounswe/bounswe2023group9/issues/478) | Zülal | 27.11.2023 | 2hr |
 | FE - Mobile Workspace Page Enhancement | [#476](https://github.com/bounswe/bounswe2023group9/issues/476) | Mehmet | 27.11.2023 | 5hr | 10hr | [#494](https://github.com/bounswe/bounswe2023group9/pull/494), [#506](https://github.com/bounswe/bounswe2023group9/pull/506)
-| FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr |
+| FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr | 2hr | [#502](https://github.com/bounswe/bounswe2023group9/pull/502) 
 | FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet | 27.11.2023 | 2hr | 6hr | NA
 | FE - Semantic Tag Search | [#479](https://github.com/bounswe/bounswe2023group9/issues/479) | Abdullah, Ömer Faruk | 27.11.2023 | 5hr | 5hr | [#509](https://github.com/bounswe/bounswe2023group9/pull/509) 
 | FE - User Get Token | [#480](https://github.com/bounswe/bounswe2023group9/issues/480) | Abdullah | 27.11.2023 | 1hr |
@@ -44,7 +44,7 @@
 | FE - Share Button | [#492](https://github.com/bounswe/bounswe2023group9/issues/492) | Ömer Faruk | [#505](https://github.com/bounswe/bounswe2023group9/pull/505)
 
 ## Planned vs. Actual
-- Issue [#477](https://github.com/bounswe/bounswe2023group9/issues/477), .... 
+- Issue [#477](https://github.com/bounswe/bounswe2023group9/issues/477), We have planned to connect the workspace provider to the workspace page. We sent  requests to GET API and processed their result to display on the workspaces page. But we had unexpected errors while dealing with the POST API's. We had to update our request sending mechanism. Since the issue is more complex than we expected, we couldn't complete it on time.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
@@ -53,7 +53,7 @@
 | FE - Question/Answer Implementation | [#567](https://github.com/bounswe/bounswe2023group9/issues/567) | Abdullah, Bengisu | 12.12.2023 | hr |
 | FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | hr |
 | FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | hr |
-| Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | hr |
+| Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr |
 
 ## Project Plans for Remaining Features
 
