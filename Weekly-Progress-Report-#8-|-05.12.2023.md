@@ -58,7 +58,19 @@
 | Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
 | BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr |
 
-## Project Plans for Remaining Features
+## Remaining Features
+| Rank | Feature | Reason |
+| --- | --- | --- | --- | --- | -- | -- |
+| 10 | Workspace (cont.) | It is related with and prerequisite for most of other features. |
+| 9 | Annotation | The customer values a lot |
+| 8 | Review | One of the core features and without it the project is meaningless since the nodes are created after the review of the workspaces |
+| 7 | ORCID | It provides reliability for the platform |
+| 6 | Q&A | It is allows basic users to interact more with the application and supports knowledge sharing |
+| 5 | Email & Notification | It allows users to be notified instantly and engage them more with the platform |
+| 4 | Semantic Search (improvement) | It is implemented already and to be improved only |
+| 3 | Admin Features | It does not affect the main functionalities, only improves user experience and reliability |
+| 2 | Sorting | It does not affect the main functionalities, only improves user experience |
+| 1 | Privacy Policy| It does not affect the main functionalities or user experience |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
