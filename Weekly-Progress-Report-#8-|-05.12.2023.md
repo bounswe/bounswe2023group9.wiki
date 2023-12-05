@@ -49,7 +49,7 @@
 ## Planned vs. Actual
 - Issue [#477](https://github.com/bounswe/bounswe2023group9/issues/477), We have planned to connect the workspace provider to the workspace page. We sent  requests to GET API and processed their result to display on the workspaces page. But we had unexpected errors while dealing with the POST API's. We had to update our request sending mechanism. Since the issue is more complex than we expected, we couldn't complete it on time.
 - Issue [#485](https://github.com/bounswe/bounswe2023group9/issues/485), The intention was to update the model to include and exclude some fields to correctly address the latest implementation of semantic tags. But later it turned out that it was already updated. So no implementation task is done.
-
+- In issue [#497](https://github.com/bounswe/bounswe2023group9/issues/497), the intention was to edit the profile page design and make it seem nicer. However when the task is finished, PR merge is postponed since frontend branch was corrupted. We wanted to merge it to the new branch since its not a critical task.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
