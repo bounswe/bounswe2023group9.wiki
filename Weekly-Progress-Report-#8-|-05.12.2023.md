@@ -16,8 +16,8 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| FE - Implement Latex | [#473](https://github.com/bounswe/bounswe2023group9/issues/473) | Leyla | 27.11.2023 | 3hr |
-| FE - Configure Please Login Page | [#474](https://github.com/bounswe/bounswe2023group9/issues/474) | Leyla | 27.11.2023 | 2hr |
+| FE - Implement Latex | [#473](https://github.com/bounswe/bounswe2023group9/issues/473) | Leyla | 27.11.2023 | 3hr | 5hr | [#511](https://github.com/bounswe/bounswe2023group9/pull/511)
+| FE - Configure Please Login Page | [#474](https://github.com/bounswe/bounswe2023group9/issues/474) | Leyla | 27.11.2023 | 2hr | 2hr | [#496](https://github.com/bounswe/bounswe2023group9/pull/496)
 | FE - Web Workspace Page Enhancement | [#478](https://github.com/bounswe/bounswe2023group9/issues/478) | Zülal | 27.11.2023 | 2hr |
 | FE - Mobile Workspace Page Enhancement | [#476](https://github.com/bounswe/bounswe2023group9/issues/476) | Mehmet | 27.11.2023 | 5hr |
 | FE - Create Workspace Provider | [#475](https://github.com/bounswe/bounswe2023group9/issues/475) | Zülal | 27.11.2023 | 2hr |
