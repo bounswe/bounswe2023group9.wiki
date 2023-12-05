@@ -54,6 +54,8 @@
 | FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | hr |
 | FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | hr |
 | Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr |
+| Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr |  
+| Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
 
 ## Project Plans for Remaining Features
 
