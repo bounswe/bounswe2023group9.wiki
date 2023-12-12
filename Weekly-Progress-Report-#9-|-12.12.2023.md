@@ -31,7 +31,7 @@ In the backend, we will implement the annotations service and the email notifica
 | BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr | 2.5hr | [#589](https://github.com/bounswe/bounswe2023group9/pull/589)
 | BE - Fix Increment Number of Visits | [#575](https://github.com/bounswe/bounswe2023group9/issues/575) | Ahmed Bera | 12.12.2023 | 15m | 15m | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr | 4hr | [#585](https://github.com/bounswe/bounswe2023group9/pull/585)|
-| Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr |
+| Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr | 2hr | NA
 
 
 ## Completed tasks that were not planned for the week
