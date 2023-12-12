@@ -38,6 +38,8 @@
 | -------- | ----- | -------- | --- |
 |Swagger UI Implementation| [#578](https://github.com/bounswe/bounswe2023group9/issues/578)| Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)|
 |Security Update For the APIs| - |Hakan | [#587](https://github.com/bounswe/bounswe2023group9/pull/587)|
+| BE - Reviewer Randomizer and Assigner | [#581](https://github.com/bounswe/bounswe2023group9/issue/581) | Ahmed Bera | [#586](https://github.com/bounswe/bounswe2023group9/pull/586) |
+
 
 ## Planned vs. Actual
 - Issue [#565](https://github.com/bounswe/bounswe2023group9/issues/565) could not be completed due to its challenging relation with LaTeX. It will be done until next week.
