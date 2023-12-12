@@ -22,16 +22,16 @@ In the backend, we will implement the annotations service and the email notifica
 | FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr | 6hr |[#588](https://github.com/bounswe/bounswe2023group9/pull/588) |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | 8hr | 10hr | NA |
 | Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr | 1hr | NA |
-| Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr |  
-| Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
-| BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr |
+| Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr | 5hr | [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
+| Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr | 5hr | [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
+| BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr | 10hr | [#467](https://github.com/bounswe/bounswe2023group9/pull/467)
 | Semantic search bug fixes | [#573](https://github.com/bounswe/bounswe2023group9/issues/573) | Ömer Şükrü | 12.12.2023 | 4hr | 4hr | [#592](https://github.com/bounswe/bounswe2023group9/pull/592)
 | BE - PUT API Method for Review Request Update | [#571](https://github.com/bounswe/bounswe2023group9/issues/571) | Ahmed Bera | 12.12.2023 | 1.5hr | 3hr | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m | 30m | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr | 2.5hr | [#589](https://github.com/bounswe/bounswe2023group9/pull/589)
 | BE - Fix Increment Number of Visits | [#575](https://github.com/bounswe/bounswe2023group9/issues/575) | Ahmed Bera | 12.12.2023 | 15m | 15m | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr | 4hr | [#585](https://github.com/bounswe/bounswe2023group9/pull/585)|
-| Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr | 2hr | NA
+| Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr | 2hr | [Link](https://github.com/orgs/bounswe/projects/25/views/7)
 
 
 ## Completed tasks that were not planned for the week
