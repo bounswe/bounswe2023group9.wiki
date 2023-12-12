@@ -12,6 +12,7 @@
 - **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
 
 **Our objective for the following week**, 
+In the backend, we will implement the annotations service and the email notifications. Also we will add the ORCID integration and update some API methods for workspaces.
 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
