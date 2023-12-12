@@ -1,0 +1,62 @@
+# Project Development Weekly Progress Report #9
+
+**Team Name:** Collaborative Science Platform
+
+**Date:** 12.12.2023
+
+## Progress Summary
+**This week**, we worked adding functionalities to workspace page that were not implemented yet in the last milestone. Also, we started to implement Q&A functionality and continued to find a win-win solution with product owner on frontend for annotation functionality with LaTeX. In the backend, in addition to the Q&A, we implemented API endpoints for admin functionalities and review functionality.
+
+**Subteams:**
+- **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
+- **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
+
+**Our objective for the following week**, 
+
+## What was planned for the week? How did it go?
+| Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet, Zülal | 12.12.2023 | 6hr |
+| FE - Question/Answer Implementation | [#567](https://github.com/bounswe/bounswe2023group9/issues/567) | Abdullah, Bengisu | 12.12.2023 | 7hr |
+| FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr |
+| FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | 8hr |
+| Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr |
+| Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr |  
+| Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
+| BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr |
+| Semantic search bug fixes | [#573](https://github.com/bounswe/bounswe2023group9/issues/573) | Ömer Şükrü | 12.12.2023 | 4hr |
+| BE - PUT API Method for Review Request Update | [#571](https://github.com/bounswe/bounswe2023group9/issues/571) | Ahmed Bera | 12.12.2023 | 1.5hr |
+| BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m |
+| BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr |
+| BE - Fix Increment Number of Visits | [#575](https://github.com/bounswe/bounswe2023group9/issues/575) | Ahmed Bera | 12.12.2023 | 15m |
+| BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr |
+| Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr |
+
+
+## Completed tasks that were not planned for the week
+| Description  | Issue | Assignee | PR |
+| -------- | ----- | -------- | --- |
+
+## Planned vs. Actual
+
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+
+
+## Risks
+- We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
+
+## Participants
+- Ahmed Bera Pay
+- Ahmet Abdullah Susuz
+- Ali Mert Geben
+- Arda Arslan
+- Bengisu Kübra Takkin
+- Hakan Emre Aktaş
+- Leyla Yayladere
+- Mehmet Süzer
+- Ömer Faruk Ünal
+- Ömer Şükrü Uyduran
+- Zülal Molla
