@@ -25,7 +25,7 @@ In the backend, we will implement the annotations service and the email notifica
 | Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr |  
 | Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
 | BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr |
-| Semantic search bug fixes | [#573](https://github.com/bounswe/bounswe2023group9/issues/573) | Ömer Şükrü | 12.12.2023 | 4hr |
+| Semantic search bug fixes | [#573](https://github.com/bounswe/bounswe2023group9/issues/573) | Ömer Şükrü | 12.12.2023 | 4hr | 4hr | [#592](https://github.com/bounswe/bounswe2023group9/pull/592)
 | BE - PUT API Method for Review Request Update | [#571](https://github.com/bounswe/bounswe2023group9/issues/571) | Ahmed Bera | 12.12.2023 | 1.5hr | 3hr | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m | 30m | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr | 2.5hr | [#589](https://github.com/bounswe/bounswe2023group9/pull/589)
@@ -43,7 +43,7 @@ In the backend, we will implement the annotations service and the email notifica
 
 
 ## Planned vs. Actual
-
+- Issue [#581] - (https://github.com/bounswe/bounswe2023group9/issues/581) Sending a review request requires the assignment of reviewers randomly. We did not talk about it explicitly and planned for this week. But since it is a part of the method, that feature is also implemented.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
