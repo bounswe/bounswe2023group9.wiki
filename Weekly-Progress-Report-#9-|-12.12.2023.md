@@ -5,7 +5,7 @@
 **Date:** 12.12.2023
 
 ## Progress Summary
-**This week**, we worked adding functionalities to workspace page that were not implemented yet in the last milestone. Also, we started to implement Q&A functionality and continued to find a win-win solution with product owner on frontend for annotation functionality with LaTeX. In the backend, in addition to the Q&A, we implemented API endpoints for admin functionalities and review functionality.
+**This week**, we worked adding functionalities to workspace page that were not implemented yet in the last milestone. Also, we started to implement Q&A functionality and continued to find a win-win solution with product owner on frontend for annotation functionality with LaTeX. In the backend, in addition to the Q&A, we implemented API endpoints for admin functionalities and review functionality. Token Authentication is added to almost all APIs that require authentication. API functions for Admins are added.
 
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
@@ -29,13 +29,15 @@
 | BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m |
 | BE - Implement Admin Features | [#574](https://github.com/bounswe/bounswe2023group9/issues/574) | Ahmed Bera | 12.12.2023 | 3hr |
 | BE - Fix Increment Number of Visits | [#575](https://github.com/bounswe/bounswe2023group9/issues/575) | Ahmed Bera | 12.12.2023 | 15m |
-| BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr |
+| BE - API for Latest, Trending and For You sections | [#576](https://github.com/bounswe/bounswe2023group9/issues/576) | Hakan | 12.12.2023 | 4hr | 4hr | [#585](https://github.com/bounswe/bounswe2023group9/pull/585)|
 | Project plan will be updated | [#577](https://github.com/bounswe/bounswe2023group9/issues/577) | Team | 12.12.2023 | 2hr |
 
 
 ## Completed tasks that were not planned for the week
 | Description  | Issue | Assignee | PR |
 | -------- | ----- | -------- | --- |
+|Swagger UI Implementation| [#578](https://github.com/bounswe/bounswe2023group9/issues/578)| Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)|
+|Security Update For the APIs| - |Hakan | [#587](https://github.com/bounswe/bounswe2023group9/pull/587)|
 
 ## Planned vs. Actual
 - Issue [#565](https://github.com/bounswe/bounswe2023group9/issues/565) could not be completed due to its challenging relation with LaTeX. It will be done until next week.
@@ -47,7 +49,7 @@
 | FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | Xhr |
 | FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | Xhr |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | Xhr |
-
+| BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
