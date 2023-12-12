@@ -44,7 +44,6 @@
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | Xhr |
-| FE - Implement Notification | [#595](https://github.com/bounswe/bounswe2023group9/issues/595) | Abdullah, Bengisu | 19.12.2023 | Xhr |
 | FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | Xhr |
 
 ## Risks
