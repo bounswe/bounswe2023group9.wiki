@@ -24,7 +24,6 @@ In the backend, we will implement the annotations service and the email notifica
 | Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr | 1hr | NA |
 | Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr | 5hr | [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
 | Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr | 5hr | [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
-| BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr | 10hr | [#467](https://github.com/bounswe/bounswe2023group9/pull/467)
 | Semantic search bug fixes | [#573](https://github.com/bounswe/bounswe2023group9/issues/573) | Ömer Şükrü | 12.12.2023 | 4hr | 4hr | [#592](https://github.com/bounswe/bounswe2023group9/pull/592)
 | BE - PUT API Method for Review Request Update | [#571](https://github.com/bounswe/bounswe2023group9/issues/571) | Ahmed Bera | 12.12.2023 | 1.5hr | 3hr | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
 | BE - Update the Update Request Method | [#572](https://github.com/bounswe/bounswe2023group9/issues/572) | Ahmed Bera | 12.12.2023 | 30m | 30m | [#586](https://github.com/bounswe/bounswe2023group9/pull/586)
@@ -45,6 +44,7 @@ In the backend, we will implement the annotations service and the email notifica
 ## Planned vs. Actual
 - Issue [#581](https://github.com/bounswe/bounswe2023group9/issues/581) - Sending a review request requires the assignment of reviewers randomly. We did not talk about it explicitly and planned for this week. But since it is a part of the method, we implemented it.
 - Issue [#567](https://github.com/bounswe/bounswe2023group9/issues/567) - We did design and connect it to API's but not tested well and design carefully. We will merge it in next week.
+- Issue [#564](https://github.com/bounswe/bounswe2023group9/issues/564) - Deadline extended as final milestone.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
