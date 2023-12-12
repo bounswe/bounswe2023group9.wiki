@@ -16,11 +16,11 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet, Zülal | 12.12.2023 | 6hr |
+| FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet, Zülal | 12.12.2023 | 6hr | 6hr |[#601](https://github.com/bounswe/bounswe2023group9/pull/601), [#591](https://github.com/bounswe/bounswe2023group9/pull/591)|
 | FE - Question/Answer Implementation | [#567](https://github.com/bounswe/bounswe2023group9/issues/567) | Abdullah, Bengisu | 12.12.2023 | 7hr |
-| FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr |
+| FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr | 6hr |[#588](https://github.com/bounswe/bounswe2023group9/pull/588) |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | 8hr | 10hr | NA |
-| Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr |
+| Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr | 1hr | NA |
 | Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr |  
 | Create Question API Endpoint | [#569](https://github.com/bounswe/bounswe2023group9/issues/569) | Arda Arslan | 12.12.2023 | 5hr |
 | BE - Role Related Access Control | [#564](https://github.com/bounswe/bounswe2023group9/issues/564) | Arda Arslan | 12.12.2023 | 10hr |
@@ -45,11 +45,12 @@
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | Xhr |
+| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 8hr |
 | FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | Xhr |
 | FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | Xhr |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | Xhr |
 | BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |
+| FE - Enhancements for Workspace Page | [#602](https://github.com/bounswe/bounswe2023group9/issues/602)  | Zülal | 19.12.2023 | 2hr |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
