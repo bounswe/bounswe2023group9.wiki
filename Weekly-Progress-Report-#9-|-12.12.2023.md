@@ -43,7 +43,6 @@ In the backend, we will implement the annotations service and the email notifica
 
 
 ## Planned vs. Actual
-- Issue [#565](https://github.com/bounswe/bounswe2023group9/issues/565) could not be completed due to its challenging relation with LaTeX. It will be done until next week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
