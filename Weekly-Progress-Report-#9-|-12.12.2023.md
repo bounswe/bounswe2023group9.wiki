@@ -38,12 +38,14 @@
 | -------- | ----- | -------- | --- |
 
 ## Planned vs. Actual
-
+- Issue [#565](https://github.com/bounswe/bounswe2023group9/issues/565) could not be completed due to its challenging relation with LaTeX. It will be done until next week.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-
+| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | Xhr |
+| FE - Implement Notification | [#595](https://github.com/bounswe/bounswe2023group9/issues/595) | Abdullah, Bengisu | 19.12.2023 | Xhr |
+| FE - Start Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | Xhr |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
