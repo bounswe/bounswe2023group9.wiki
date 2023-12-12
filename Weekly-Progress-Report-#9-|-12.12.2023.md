@@ -58,7 +58,7 @@ In the backend, we will implement the annotations service and the email notifica
 | BE - E-Mail Notification Implementation | [#605](https://github.com/bounswe/bounswe2023group9/issues/605)  | Ali Mert | 19.12.2023 | 4hr |
 | BE - API Update for Filtering | [#608](https://github.com/bounswe/bounswe2023group9/issues/608)  | Arda | 19.12.2023 | 2hr |
 | BE - ORCID Integration | [#607](https://github.com/bounswe/bounswe2023group9/issues/607)  | Arda | 19.12.2023 | 2hr |
-| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/605)  | Arda | 19.12.2023 | 2hr |
+| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/599)  | Arda | 19.12.2023 | 2hr |
 
 ## Risks
 - We might encounter challenges rendering LaTeX math formulas and implementing annotations to formulas. A potential workaround could involve separating explanations and formulas for clarity.
