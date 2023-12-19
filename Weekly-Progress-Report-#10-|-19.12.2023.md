@@ -49,9 +49,13 @@ Admin features connection to backend is delayed due to some updates on related A
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 6hr |
-| FE - Add semantic tags (Workspace and User Profile) | [#648](https://github.com/bounswe/bounswe2023group9/issues/648) | Mehmet | 26.12.2023 | 5hr |
-| BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 26.12.2023 | 2hr |
+| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 25.12.2023 | 6hr |
+| FE - Add semantic tags (Workspace and User Profile) | [#648](https://github.com/bounswe/bounswe2023group9/issues/648) | Mehmet | 25.12.2023 | 5hr |
+| FE - Annotation Provider | [#649](https://github.com/bounswe/bounswe2023group9/issues/649) | Leyla | 24.12.2023 | 6hr |
+| FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
+| FE - Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla | 25.12.2023 | 1hr |
+| BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 25.12.2023 | 2hr |
+
 ## Risks
 
 
