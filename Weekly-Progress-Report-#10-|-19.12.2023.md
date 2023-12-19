@@ -44,6 +44,8 @@
 
 We encounter some problem in [#588](https://github.com/bounswe/bounswe2023group9/pull/588). This PR was closed and the work was carried to another PR, [#610](https://github.com/bounswe/bounswe2023group9/pull/610), with some additional tasks. Semantic tags couldnt be added to workspaces since some additional APIs were needed.
 
+Admin features connection to backend is delayed due to some updates on related APIs. After it is deployed we will connect admin features to backend. Also hide/show question/answer part is not implemented since question answer features is just merged to the frontend branch. We will complete the task soon since everything needed is ready now.
+
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
