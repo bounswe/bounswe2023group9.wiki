@@ -34,6 +34,9 @@
 | -------- | ----- | -------- | --- |
 | BE - Create Question API - Modification | [#593](https://github.com/bounswe/bounswe2023group9/issues/593)| Arda |[#594](https://github.com/bounswe/bounswe2023group9/pull/594) |
 | FE - Create Workspace from a Node | [#611](https://github.com/bounswe/bounswe2023group9/issues/611) | Zülal | [#642](https://github.com/bounswe/bounswe2023group9/pull/642) |
+| BE - API to change user roles | [#624](https://github.com/bounswe/bounswe2023group9/issues/624) | Ahmed Bera | [#625](https://github.com/bounswe/bounswe2023group9/pull/625) |
+| Bug - Issue with review randomizer | [#628](https://github.com/bounswe/bounswe2023group9/issues/628) | Ahmed Bera | [#640](https://github.com/bounswe/bounswe2023group9/pull/640) |
+| BE Bug- Node, Question and User do not return removal/ban state | [#637](https://github.com/bounswe/bounswe2023group9/issues/637) | Ahmed Bera | [#640](https://github.com/bounswe/bounswe2023group9/pull/640) |
 
 
 
