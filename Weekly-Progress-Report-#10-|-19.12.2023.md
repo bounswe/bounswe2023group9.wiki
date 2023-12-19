@@ -42,6 +42,8 @@
 
 ## Planned vs. Actual
 
+We encounter some problem in [#588](https://github.com/bounswe/bounswe2023group9/pull/588). This PR was closed and the work was carried to another PR, [#610](https://github.com/bounswe/bounswe2023group9/pull/610), with some additional tasks. Semantic tags couldnt be added to workspaces since some additional APIs were needed.
+
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
