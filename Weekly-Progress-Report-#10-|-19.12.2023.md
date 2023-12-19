@@ -57,7 +57,7 @@ It turned out that some admin features on the backend were missing. So we implem
 | FE - Add semantic tags (Workspace and User Profile) | [#648](https://github.com/bounswe/bounswe2023group9/issues/648) | Mehmet | 25.12.2023 | 5hr |
 | FE - Annotation Provider | [#649](https://github.com/bounswe/bounswe2023group9/issues/649) | Leyla | 24.12.2023 | 6hr |
 | FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
-| Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla, Ömer Şükrü | 25.12.2023 | 1hr |
+| Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla, Ömer Şükrü | 25.12.2023 | 2hr |
 | FE - Tidy Up Q&A and Admin Features | [#655](https://github.com/bounswe/bounswe2023group9/issues/655) | Abdullah, Bengisu | 25.12.2023 | 5hr |
 | FE - Real Privacy Text | [#650](https://github.com/bounswe/bounswe2023group9/issues/650) | Bengisu | 25.12.2023 | 2hr |
 | FE - ORCID Frontend | [#651](https://github.com/bounswe/bounswe2023group9/issues/651) | Bengisu | 25.12.2023 | 1.5hr |
