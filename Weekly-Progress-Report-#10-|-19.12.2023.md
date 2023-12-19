@@ -67,7 +67,7 @@ It turned out that some admin features on the backend were missing. So we implem
 | BE - Admin remove check for APIs | [#658](https://github.com/bounswe/bounswe2023group9/issues/658) | Hakan | 25.12.2023 | 2hr |
 | BE - Annotation GET API Enhancement | [#660](https://github.com/bounswe/bounswe2023group9/issues/660) | Ahmed Bera | 24.12.2023 | 2hr |
 | BE - Workspace API Enhancement | [#661](https://github.com/bounswe/bounswe2023group9/issues/661) | | 24.12.2023 | 3hr |
-| BE - ORCID Check and Basic User Promotion | [#662](https://github.com/bounswe/bounswe2023group9/issues/662) | | 24.12.2023 | 3hr |
+| BE - ORCID Check and Basic User Promotion | [#662](https://github.com/bounswe/bounswe2023group9/issues/662) | Arda | 24.12.2023 | 3hr |
 | Writing Privacy Policy | [#663](https://github.com/bounswe/bounswe2023group9/issues/663) | | 24.12.2023 | 4hr |
 
 ## Risks
