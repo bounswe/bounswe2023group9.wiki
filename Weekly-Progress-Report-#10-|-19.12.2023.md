@@ -55,7 +55,7 @@ Admin features connection to backend is delayed due to some updates on related A
 | BE - Admin remove check for APIs | [#658](https://github.com/bounswe/bounswe2023group9/issues/658) | Hakan | 25.12.2023 | 2hr |
 
 ## Risks
-
+We became aware of the requirement for image annotations through a conversation with Suzan Hoca. As our project does not currently involve images, this requirement is not just about annotation for us but also about implementing a feature for uploading images, etc. Since we haven't received any feedback on this, we have additional one week after final milestone deadline to address this requirement if we decide to implement it. Therefore, a decision can be made after the final milestone presentation.
 
 ## Participants
 - Ahmed Bera Pay
