@@ -7,6 +7,7 @@
 ## Progress Summary
 **This week**,
 On the backend, we implemented the annotations following the W3C standards. We have written GET and POST API for them. Also we have implemented the mail notification system. Additionally, missing workspace and admin features implemented.
+
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
 - **Back-end Team**: Ömer Şükrü, Ahmed Bera, Oğuz, Hakan, Arda, Ali Mert
