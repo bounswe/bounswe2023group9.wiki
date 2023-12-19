@@ -35,7 +35,9 @@
 |Swagger UI Implementation| [#578](https://github.com/bounswe/bounswe2023group9/issues/578)| Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)|
 |Security Update For the APIs| - |Hakan | [#587](https://github.com/bounswe/bounswe2023group9/pull/587)|
 | BE - Reviewer Randomizer and Assigner | [#581](https://github.com/bounswe/bounswe2023group9/issues/581) | Ahmed Bera | [#586](https://github.com/bounswe/bounswe2023group9/pull/586) |
+| BE - Create Question API - Modification | [#593](https://github.com/bounswe/bounswe2023group9/issues/593)| Arda |[#594](https://github.com/bounswe/bounswe2023group9/pull/594) |
 | FE - Create Workspace from a Node | [#611](https://github.com/bounswe/bounswe2023group9/issues/611) | Zülal | [#642](https://github.com/bounswe/bounswe2023group9/pull/642) |
+
 
 
 ## Planned vs. Actual
