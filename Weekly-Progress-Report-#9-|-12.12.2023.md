@@ -19,7 +19,7 @@ In the backend, we will implement the annotations service and the email notifica
 | --- | --- | --- | --- | --- | --- | --- |
 | FE - Connect Provider to Workspace Page | [#477](https://github.com/bounswe/bounswe2023group9/issues/477) | Mehmet, Zülal | 12.12.2023 | 6hr | 6hr |[#601](https://github.com/bounswe/bounswe2023group9/pull/601), [#591](https://github.com/bounswe/bounswe2023group9/pull/591)|
 | FE - Question/Answer Implementation | [#567](https://github.com/bounswe/bounswe2023group9/issues/567) | Abdullah, Bengisu | 12.12.2023 | 7hr | 6hr |
-| FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr | 6hr |[#588](https://github.com/bounswe/bounswe2023group9/pull/588) |
+| FE - Workspace Add New Features  | [#566](https://github.com/bounswe/bounswe2023group9/issues/566) | Mehmet, Leyla, Zülal | 12.12.2023 | 5hr | 6hr |[#610](https://github.com/bounswe/bounswe2023group9/pull/610) |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 12.12.2023 | 8hr | 10hr | NA |
 | Research on authentication with ORCID | [#568](https://github.com/bounswe/bounswe2023group9/issues/568) | Zülal | 12.12.2023 | 1 hr | 1hr | NA |
 | Answer Question API Endpoint | [#570](https://github.com/bounswe/bounswe2023group9/issues/570) | Arda Arslan | 12.12.2023 | 5hr | 5hr | [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
