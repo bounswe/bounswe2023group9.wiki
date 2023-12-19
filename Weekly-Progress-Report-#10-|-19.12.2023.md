@@ -69,6 +69,8 @@ It turned out that some admin features on the backend were missing. So we implem
 | BE - Workspace API Enhancement | [#661](https://github.com/bounswe/bounswe2023group9/issues/661) | | 24.12.2023 | 3hr |
 | BE - ORCID Check and Basic User Promotion | [#662](https://github.com/bounswe/bounswe2023group9/issues/662) | Arda | 24.12.2023 | 3hr |
 | Writing Privacy Policy | [#663](https://github.com/bounswe/bounswe2023group9/issues/663) | | 24.12.2023 | 4hr |
+| Semantic Tag POST API will be implemented | [#665](https://github.com/bounswe/bounswe2023group9/issues/665) | Ömer Şükrü | 26.12.2023 | 3hr |
+| Semantic Tag DELETE API will be implemented | [#666](https://github.com/bounswe/bounswe2023group9/issues/666) | Ömer Şükrü | 26.12.2023 | 3hr |
 
 ## Risks
 We became aware of the requirement for image annotations through a conversation with Suzan Hoca. As our project does not currently involve images, this requirement is not just about annotation for us but also about implementing a feature for uploading images, etc. Since we haven't received any feedback on this, we have additional one week after final milestone deadline to address this requirement if we decide to implement it. Therefore, a decision can be made after the final milestone presentation.
