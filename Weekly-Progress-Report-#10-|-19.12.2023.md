@@ -51,7 +51,7 @@ Admin features connection to backend is delayed due to some updates on related A
 | --- | --- | --- | --- | --- |
 | FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 6hr |
 | FE - Add semantic tags (Workspace and User Profile) | [#648](https://github.com/bounswe/bounswe2023group9/issues/648) | Mehmet | 26.12.2023 | 5hr |
-| BE - E-Mail Notification Triggers | [#654][(https://github.com/bounswe/bounswe2023group9/issues/654)] | Ali Mert | 26.12.2023 | 2hr |
+| BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 26.12.2023 | 2hr |
 ## Risks
 
 
