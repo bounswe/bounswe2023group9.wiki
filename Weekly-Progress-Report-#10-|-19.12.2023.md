@@ -16,17 +16,17 @@
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 8hr |
-| FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | 1hr |
-| FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | 8hr |
-| FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | 10hr |
-| BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |
-| FE - Enhancements for Workspace Page | [#602](https://github.com/bounswe/bounswe2023group9/issues/602)  | Zülal | 19.12.2023 | 2hr |
-| BE - Annotations Implementation | [#603](https://github.com/bounswe/bounswe2023group9/issues/603)  | Ömer Şükrü, Ahmed Bera | 19.12.2023 | 5hr |
-| BE - E-Mail Notification Implementation | [#605](https://github.com/bounswe/bounswe2023group9/issues/605)  | Ali Mert | 19.12.2023 | 4hr |
-| BE - API Update for Filtering | [#608](https://github.com/bounswe/bounswe2023group9/issues/608)  | Arda | 19.12.2023 | 2hr |
-| BE - ORCID Integration | [#607](https://github.com/bounswe/bounswe2023group9/issues/607)  | Arda | 19.12.2023 | 2hr |
-| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/599)  | Arda | 19.12.2023 | 2hr |
+| FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 8hr |  |  |
+| FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | 1hr |  |  |
+| FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | 8hr |  |  |
+| FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | 10hr |  |  |
+| BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |  |  |
+| FE - Enhancements for Workspace Page | [#602](https://github.com/bounswe/bounswe2023group9/issues/602)  | Zülal | 19.12.2023 | 2hr |  |  |
+| BE - Annotations Implementation | [#603](https://github.com/bounswe/bounswe2023group9/issues/603)  | Ömer Şükrü, Ahmed Bera | 19.12.2023 | 5hr | 6hr | [#639](https://github.com/bounswe/bounswe2023group9/pull/639) |
+| BE - E-Mail Notification Implementation | [#605](https://github.com/bounswe/bounswe2023group9/issues/605)  | Ali Mert | 19.12.2023 | 4hr |  |  |
+| BE - API Update for Filtering | [#608](https://github.com/bounswe/bounswe2023group9/issues/608)  | Arda | 19.12.2023 | 2hr |  |  |
+| BE - ORCID Integration | [#607](https://github.com/bounswe/bounswe2023group9/issues/607)  | Arda | 19.12.2023 | 2hr |  |  |
+| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/599)  | Arda | 19.12.2023 | 2hr |  |  |
 
 
 ## Completed tasks that were not planned for the week
