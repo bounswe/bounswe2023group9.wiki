@@ -17,7 +17,7 @@
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
 | FE - Add Review Feature to Workspace Page | [#596](https://github.com/bounswe/bounswe2023group9/issues/596) | Mehmet, Zülal | 26.12.2023 | 8hr | 5hr | [#644](https://github.com/bounswe/bounswe2023group9/issues/644) |
-| FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | 1hr |  | 1hr ||
+| FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | 1hr | 1hr | [#618](https://github.com/bounswe/bounswe2023group9/pull/618)|
 | FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | 8hr | 10hr | [#629](https://github.com/bounswe/bounswe2023group9/pull/629) |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | 10hr |  8hr | [#634](https://github.com/bounswe/bounswe2023group9/pull/634) |
 | BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |  |  |
