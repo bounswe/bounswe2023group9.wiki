@@ -6,7 +6,7 @@
 
 ## Progress Summary
 **This week**,
-On the backend, we implemented the annotations following the W3C standards. We have written GET and POST API for them. Also we have implemented the mail notification system. Additionally, missing workspace and admin features implemented.
+On the backend, we implemented the annotations following the W3C standards. We have written GET and POST API for them. Also we have implemented the mail notification system. Additionally, missing workspace and admin features implemented. On the frontend, we continued to work on annotations. We created user interface for review process. In addition, we implemented admin features for frontend.
 
 **Subteams:**
 - **Front-end Team**: Zülal, Bengisu, Abdullah, Mehmet, Ömer Faruk, Leyla
@@ -14,6 +14,7 @@ On the backend, we implemented the annotations following the W3C standards. We h
 
 **Our objective for the following week**,
 On the backend, we will mostly fix the bugs and implement final missing functionalities. Also a privacy policy will be written. 
+On the frontend, we aim to implement review process completely. We will provide adding semantic tag feature to workspace. Users will be able to add ORCID ID's to their profiles. Also, we will test the platform comprehensively and fix the bugs. 
 ## What was planned for the week? How did it go?
 | Description | Issue | Assignee | Due | Estimated Duration | Actual Duration | PR |
 | --- | --- | --- | --- | --- | --- | --- |
