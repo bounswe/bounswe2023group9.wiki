@@ -46,6 +46,8 @@ We encounter some problem in [#588](https://github.com/bounswe/bounswe2023group9
 
 Admin features connection to backend is delayed due to some updates on related APIs. After it is deployed we will connect admin features to backend. Also hide/show question/answer part is not implemented since question answer features is just merged to the frontend branch. We will complete the task soon since everything needed is ready now.
 
+It turned out that some admin features on the backend were missing. So we implemented those features in addition.
+
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
