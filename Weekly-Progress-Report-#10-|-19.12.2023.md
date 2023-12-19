@@ -59,7 +59,6 @@ It turned out that some admin features on the backend were missing. So we implem
 | FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
 | Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla, Ömer Şükrü | 25.12.2023 | 2hr |
 | FE - Tidy Up Q&A and Admin Features | [#655](https://github.com/bounswe/bounswe2023group9/issues/655) | Abdullah, Bengisu | 25.12.2023 | 5hr |
-| FE - Real Privacy Text | [#650](https://github.com/bounswe/bounswe2023group9/issues/650) | Bengisu | 25.12.2023 | 2hr |
 | FE - ORCID Frontend | [#651](https://github.com/bounswe/bounswe2023group9/issues/651) | Bengisu | 25.12.2023 | 1.5hr |
 | FE - Settings Bug Fix | [#656](https://github.com/bounswe/bounswe2023group9/issues/656) | Abdullah, Bengisu | 25.12.2023 | 3hr |
 | FE - You May Like Return Related Nodes | [#647](https://github.com/bounswe/bounswe2023group9/issues/647) | Ömer Faruk | 25.12.2023 | 3hr |
@@ -69,7 +68,7 @@ It turned out that some admin features on the backend were missing. So we implem
 | BE - Annotation GET API Enhancement | [#660](https://github.com/bounswe/bounswe2023group9/issues/660) | Ahmed Bera | 24.12.2023 | 2hr |
 | BE - Workspace API Enhancement | [#661](https://github.com/bounswe/bounswe2023group9/issues/661) | Ahmed Bera | 24.12.2023 | 3hr |
 | BE - ORCID Check and Basic User Promotion | [#662](https://github.com/bounswe/bounswe2023group9/issues/662) | Arda | 24.12.2023 | 3hr |
-| Writing Privacy Policy | [#663](https://github.com/bounswe/bounswe2023group9/issues/663) | | 24.12.2023 | 4hr |
+| Writing Privacy Policy | [#663](https://github.com/bounswe/bounswe2023group9/issues/663) | Bengisu | 24.12.2023 | 4hr |
 | Semantic Tag POST API will be implemented | [#665](https://github.com/bounswe/bounswe2023group9/issues/665) | Ömer Şükrü | 26.12.2023 | 3hr |
 | Semantic Tag DELETE API will be implemented | [#666](https://github.com/bounswe/bounswe2023group9/issues/666) | Ömer Şükrü | 26.12.2023 | 3hr |
 
