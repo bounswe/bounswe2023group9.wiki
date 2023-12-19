@@ -20,7 +20,7 @@
 | FE - Privacy Policy to Login Page | [#598](https://github.com/bounswe/bounswe2023group9/issues/598) | Abdullah, Bengisu | 19.12.2023 | 1hr | 1hr | [#618](https://github.com/bounswe/bounswe2023group9/pull/618)|
 | FE - Admin Features  | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Abdullah, Bengisu | 19.12.2023 | 8hr | 10hr | [#629](https://github.com/bounswe/bounswe2023group9/pull/629) |
 | FE - Annotation Implementation | [#565](https://github.com/bounswe/bounswe2023group9/issues/565) | Leyla, Ömer Faruk | 19.12.2023 | 10hr |  8hr | [#634](https://github.com/bounswe/bounswe2023group9/pull/634) |
-| BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr |  |  |
+| BE - Workspace API Update | [#600](https://github.com/bounswe/bounswe2023group9/issues/600)  | Hakan  | 19.12.2023 | 8hr | 9hr  | [#621](https://github.com/bounswe/bounswe2023group9/pull/621), [#631](https://github.com/bounswe/bounswe2023group9/pull/631), [#657](https://github.com/bounswe/bounswe2023group9/pull/657) |
 | FE - Enhancements for Workspace Page | [#602](https://github.com/bounswe/bounswe2023group9/issues/602)  | Zülal | 19.12.2023 | 2hr | 2hr | [#643](https://github.com/bounswe/bounswe2023group9/issues/643) |
 | BE - Annotations Implementation | [#603](https://github.com/bounswe/bounswe2023group9/issues/603)  | Ömer Şükrü, Ahmed Bera | 19.12.2023 | 5hr | 6hr | [#639](https://github.com/bounswe/bounswe2023group9/pull/639), [#636](https://github.com/bounswe/bounswe2023group9/pull/636), [#616](https://github.com/bounswe/bounswe2023group9/pull/616) |
 | BE - E-Mail Notification Implementation | [#605](https://github.com/bounswe/bounswe2023group9/issues/605)  | Ali Mert | 19.12.2023 | 4hr | 5hr |[#623](https://github.com/bounswe/bounswe2023group9/pull/623)  |
@@ -32,9 +32,6 @@
 ## Completed tasks that were not planned for the week
 | Description  | Issue | Assignee | PR |
 | -------- | ----- | -------- | --- |
-|Swagger UI Implementation| [#578](https://github.com/bounswe/bounswe2023group9/issues/578)| Hakan | [#579](https://github.com/bounswe/bounswe2023group9/pull/579)|
-|Security Update For the APIs| - |Hakan | [#587](https://github.com/bounswe/bounswe2023group9/pull/587)|
-| BE - Reviewer Randomizer and Assigner | [#581](https://github.com/bounswe/bounswe2023group9/issues/581) | Ahmed Bera | [#586](https://github.com/bounswe/bounswe2023group9/pull/586) |
 | BE - Create Question API - Modification | [#593](https://github.com/bounswe/bounswe2023group9/issues/593)| Arda |[#594](https://github.com/bounswe/bounswe2023group9/pull/594) |
 | FE - Create Workspace from a Node | [#611](https://github.com/bounswe/bounswe2023group9/issues/611) | Zülal | [#642](https://github.com/bounswe/bounswe2023group9/pull/642) |
 
