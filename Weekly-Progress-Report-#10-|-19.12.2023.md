@@ -58,8 +58,9 @@ It turned out that some admin features on the backend were missing. So we implem
 | FE - Annotation Provider | [#649](https://github.com/bounswe/bounswe2023group9/issues/649) | Leyla | 24.12.2023 | 6hr |
 | FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
 | Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla, Ömer Şükrü | 25.12.2023 | 1hr |
-| FE - Tidy Up Q&A and Admin Features | [#655](https://github.com/bounswe/bounswe2023group9/issues/655) | Abdullah | 25.12.2023 | 3hr |
+| FE - Tidy Up Q&A and Admin Features | [#655](https://github.com/bounswe/bounswe2023group9/issues/655) | Abdullah, Bengisu | 25.12.2023 | 5hr |
 | FE - Real Privacy Text | [#650](https://github.com/bounswe/bounswe2023group9/issues/650) | Bengisu | 25.12.2023 | 2hr |
+| FE - ORCID Frontend | [#651](https://github.com/bounswe/bounswe2023group9/issues/651) | Bengisu | 25.12.2023 | 1.5hr |
 | FE - Settings Bug Fix | [#656](https://github.com/bounswe/bounswe2023group9/issues/656) | Abdullah, Bengisu | 25.12.2023 | 3hr |
 | FE - You May Like Return Related Nodes | [#647](https://github.com/bounswe/bounswe2023group9/issues/647) | Ömer Faruk | 25.12.2023 | 3hr |
 | FE - Home Page Advanced Nodes | [#646](https://github.com/bounswe/bounswe2023group9/issues/646) | Ömer Faruk | 25.12.2023 | 4hr |
