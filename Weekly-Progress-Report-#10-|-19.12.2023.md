@@ -24,9 +24,9 @@
 | FE - Enhancements for Workspace Page | [#602](https://github.com/bounswe/bounswe2023group9/issues/602)  | Zülal | 19.12.2023 | 2hr | 2hr | [#643](https://github.com/bounswe/bounswe2023group9/issues/643) |
 | BE - Annotations Implementation | [#603](https://github.com/bounswe/bounswe2023group9/issues/603)  | Ömer Şükrü, Ahmed Bera | 19.12.2023 | 5hr | 6hr | [#639](https://github.com/bounswe/bounswe2023group9/pull/639), [#636](https://github.com/bounswe/bounswe2023group9/pull/636), [#616](https://github.com/bounswe/bounswe2023group9/pull/616) |
 | BE - E-Mail Notification Implementation | [#605](https://github.com/bounswe/bounswe2023group9/issues/605)  | Ali Mert | 19.12.2023 | 4hr |  |  |
-| BE - API Update for Filtering | [#608](https://github.com/bounswe/bounswe2023group9/issues/608)  | Arda | 19.12.2023 | 2hr |  |  |
-| BE - ORCID Integration | [#607](https://github.com/bounswe/bounswe2023group9/issues/607)  | Arda | 19.12.2023 | 2hr |  |  |
-| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/599)  | Arda | 19.12.2023 | 2hr |  |  |
+| BE - API Update for Filtering | [#608](https://github.com/bounswe/bounswe2023group9/issues/608)  | Arda | 19.12.2023 | 2hr | 2hr | [#627](https://github.com/bounswe/bounswe2023group9/pull/627) |
+| BE - ORCID Integration | [#607](https://github.com/bounswe/bounswe2023group9/issues/607)  | Arda | 19.12.2023 | 2hr | 2hr | [#626](https://github.com/bounswe/bounswe2023group9/pull/626) |
+| Node GET API Update | [#599](https://github.com/bounswe/bounswe2023group9/issues/599)  | Arda | 19.12.2023 | 2hr | 1hr | [#617](https://github.com/bounswe/bounswe2023group9/pull/617) |
 
 
 ## Completed tasks that were not planned for the week
