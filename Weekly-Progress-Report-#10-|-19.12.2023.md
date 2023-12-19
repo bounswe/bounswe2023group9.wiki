@@ -56,6 +56,10 @@ Admin features connection to backend is delayed due to some updates on related A
 | FE - Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla | 25.12.2023 | 1hr |
 | BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 25.12.2023 | 2hr |
 | BE - Admin remove check for APIs | [#658](https://github.com/bounswe/bounswe2023group9/issues/658) | Hakan | 25.12.2023 | 2hr |
+| BE - Annotation GET API Enhancement | [#660](https://github.com/bounswe/bounswe2023group9/issues/660) | Ahmed Bera | 24.12.2023 | 2hr |
+| BE - Workspace API Enhancement | [#661](https://github.com/bounswe/bounswe2023group9/issues/661) | | 24.12.2023 | 3hr |
+| BE - ORCID Check and Basic User Promotion | [#662](https://github.com/bounswe/bounswe2023group9/issues/662) | | 24.12.2023 | 3hr |
+| Writing Privacy Policy | [#663](https://github.com/bounswe/bounswe2023group9/issues/663) | | 24.12.2023 | 4hr |
 
 ## Risks
 We became aware of the requirement for image annotations through a conversation with Suzan Hoca. As our project does not currently involve images, this requirement is not just about annotation for us but also about implementing a feature for uploading images, etc. Since we haven't received any feedback on this, we have additional one week after final milestone deadline to address this requirement if we decide to implement it. Therefore, a decision can be made after the final milestone presentation.
