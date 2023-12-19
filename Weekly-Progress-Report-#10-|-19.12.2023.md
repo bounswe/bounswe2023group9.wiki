@@ -52,6 +52,7 @@ Admin features connection to backend is delayed due to some updates on related A
 | FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
 | FE - Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla | 25.12.2023 | 1hr |
 | BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 25.12.2023 | 2hr |
+| BE - Admin remove check for APIs | [#658](https://github.com/bounswe/bounswe2023group9/issues/658) | Hakan | 25.12.2023 | 2hr |
 
 ## Risks
 
