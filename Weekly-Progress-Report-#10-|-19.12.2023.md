@@ -54,6 +54,10 @@ Admin features connection to backend is delayed due to some updates on related A
 | FE - Annotation Provider | [#649](https://github.com/bounswe/bounswe2023group9/issues/649) | Leyla | 24.12.2023 | 6hr |
 | FE - Test of Everything  | [#652](https://github.com/bounswe/bounswe2023group9/issues/652) | Leyla | 24.12.2023 | 2hr |
 | FE - Milestone Scenario  | [#653](https://github.com/bounswe/bounswe2023group9/issues/653) | Leyla | 25.12.2023 | 1hr |
+| FE - Tidy Up Q&A and Admin Features | [#655](https://github.com/bounswe/bounswe2023group9/issues/655) | Abdullah | 25.12.2023 | 3hr |
+| FE - Real Privacy Text | [#650](https://github.com/bounswe/bounswe2023group9/issues/650) | Bengisu | 25.12.2023 | 2hr |
+| FE - Settings Bug Fix | [#656](https://github.com/bounswe/bounswe2023group9/issues/656) | Abdullah, Bengisu | 25.12.2023 | 3hr |
+| FE - You May Like Return Related Nodes | [#647](https://github.com/bounswe/bounswe2023group9/issues/647) | Ömer Faruk | 25.12.2023 | 3hr |
 | BE - E-Mail Notification Triggers | [#654](https://github.com/bounswe/bounswe2023group9/issues/654) | Ali Mert | 25.12.2023 | 2hr |
 | BE - Admin remove check for APIs | [#658](https://github.com/bounswe/bounswe2023group9/issues/658) | Hakan | 25.12.2023 | 2hr |
 | BE - Annotation GET API Enhancement | [#660](https://github.com/bounswe/bounswe2023group9/issues/660) | Ahmed Bera | 24.12.2023 | 2hr |
