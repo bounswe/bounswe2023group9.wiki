@@ -253,6 +253,8 @@ Destroying test database for alias 'default' ('test_postgres')...
 * [Writing Privacy Policy](https://github.com/bounswe/bounswe2023group9/issues/663)
 
 **Pull requests:**
+
+
 **Created:**
 * [Enhance requests](https://github.com/bounswe/bounswe2023group9/pull/586)
 * [Implement Admin API](https://github.com/bounswe/bounswe2023group9/pull/589)
