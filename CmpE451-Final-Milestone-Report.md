@@ -39,7 +39,184 @@ For the mobile application also provide instructions for use with an emulator.
 #### Research
 #### Project plan
 #### Unit tests reports (the unit tests must be in the source code and implemented by the person who implemented the relevent code.)
+```
+python manage.py test --verbosity=2
+Found 69 test(s).
+Creating test database for alias 'default' ('test_postgres')...
+Operations to perform:
+  Synchronize unmigrated apps: corsheaders, messages, rest_framework, staticfiles
+  Apply all migrations: admin, auth, authtoken, contenttypes, database, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying authtoken.0001_initial... OK
+  Applying authtoken.0002_auto_20160226_1747... OK
+  Applying authtoken.0003_tokenproxy... OK
+  Applying database.0001_initial... OK
+  Applying sessions.0001_initial... OK
+System check identified no issues (0 silenced).
+test_add_user_semantic_tag (api.tests.AddUserSemanticTagTestCase.test_add_user_semantic_tag) ... ok
+test_no_context_given (api.tests.AdminFeatureAPITest.test_no_context_given) ... All tests for the Admin Features API are completed!
+ok
+test_update_node_status (api.tests.AdminFeatureAPITest.test_update_node_status) ... All tests for the Admin Features API are completed!
+ok
+test_update_question_status (api.tests.AdminFeatureAPITest.test_update_question_status) ... All tests for the Admin Features API are completed!
+ok
+test_update_user_status (api.tests.AdminFeatureAPITest.test_update_user_status) ... All tests for the Admin Features API are completed!
+ok
+test_user_conversion (api.tests.AdminFeatureAPITest.test_user_conversion) ... All tests for the Admin Features API are completed!
+ok
+test_answer_question_success (api.tests.AnswerQuestionAPITest.test_answer_question_success) ... first if
+second if
+/Users/abera/anaconda3/envs/djangoenv/lib/python3.12/site-packages/django/db/models/fields/__init__.py:1595: RuntimeWarning: DateTimeField Question.answered_at received a naive datetime (2023-12-28 10:34:37.933972) while time zone support is active.
+  warnings.warn(
+All tests for the Answer Question API are completed!
+ok
+test_answer_strangernode_question (api.tests.AnswerQuestionAPITest.test_answer_strangernode_question) ... first if
+All tests for the Answer Question API are completed!
+ok
+test_ask_question_success (api.tests.AskQuestionAPITest.test_ask_question_success) ... All tests for the Ask Question API are completed!
+ok
+test_success (api.tests.ChangePasswordAPITestCase.test_success) ... All tests for the Change Password API are completed!
+ok
+test_wrong_old_password (api.tests.ChangePasswordAPITestCase.test_wrong_old_password) ... All tests for the Change Password API are completed!
+ok
+test_success (api.tests.ChangeProfileSettingsAPITestCase.test_success) ... All tests for the Change Profile Settings API are completed!
+ok
+test_send_collab_request (api.tests.CollaborationRequestAPITestCase.test_send_collab_request) ... Test for the CollaborationRequest API is completed!
+ok
+test_update_collab_request (api.tests.CollaborationRequestAPITestCase.test_update_collab_request) ... Test for the CollaborationRequest API is completed!
+ok
+test_get_contributor_from_id (api.tests.ContributorGETAPITestCase.test_get_contributor_from_id) ... All tests for the Contributor GET API are completed!
+ok
+test_get_invalid (api.tests.NodeAPITestCase.test_get_invalid) ... All tests for the Node API are completed!
+ok
+test_get_random_node (api.tests.NodeAPITestCase.test_get_random_node) ... All tests for the Node API are completed!
+ok
+test_get_random_node_id (api.tests.NodeAPITestCase.test_get_random_node_id) ... All tests for the Node API are completed!
+ok
+test_get_removed_node (api.tests.NodeAPITestCase.test_get_removed_node) ... All tests for the Node API are completed!
+ok
+test_get_valid (api.tests.NodeAPITestCase.test_get_valid) ... All tests for the Node API are completed!
+ok
+test_get_user_profile (api.tests.ProfileGETAPITestCase.test_get_user_profile) ... ok
+test_get_proof_from_id_not_found (api.tests.ProofGETAPITestCase.test_get_proof_from_id_not_found) ... All tests for the Proof GET API are completed!
+ok
+test_get_proof_from_id_valid (api.tests.ProofGETAPITestCase.test_get_proof_from_id_valid) ... All tests for the Proof GET API are completed!
+ok
+test_send_review_request (api.tests.ReviewRequestAPITestCase.test_send_review_request) ... Test for the ReviewRequest API is completed!
+ok
+test_search (api.tests.SearchAPITestCase.test_search) ... ok
+test_add_semantic_tag (api.tests.SemanticTagAPITestCase.test_add_semantic_tag) ... All tests for the Semantic Tag API are completed!
+ok
+test_remove_workspace_tag (api.tests.SemanticTagAPITestCase.test_remove_workspace_tag) ... All tests for the Semantic Tag API are completed!
+ok
+test_user_signup (api.tests.SignUpAPIViewTestCase.test_user_signup) ... All tests for the Sign Up API are completed!
+ok
+test_get_theorem_from_id_not_found (api.tests.TheoremGETAPITestCase.test_get_theorem_from_id_not_found) ... All tests for the Theorem GET API are completed!
+ok
+test_get_theorem_from_id_valid (api.tests.TheoremGETAPITestCase.test_get_theorem_from_id_valid) ... All tests for the Theorem GET API are completed!
+ok
+test_get_user_detail_authenticated (api.tests.UserDetailAPITestCase.test_get_user_detail_authenticated) ... All tests for the User Detail API are completed!
+ok
+test_get_user_detail_not_authenticated (api.tests.UserDetailAPITestCase.test_get_user_detail_not_authenticated) ... All tests for the User Detail API are completed!
+ok
+test_create_workspace (api.tests.WorkspacePOSTAPITestCase.test_create_workspace) ... All tests for the Workspace POST API are completed!
+ok
+test_remove_workspace_proof (api.tests.WorkspaceProofTestCase.test_remove_workspace_proof) ... All tests for setting/removing workspace proof are completed!
+ok
+test_set_workspace_proof (api.tests.WorkspaceProofTestCase.test_set_workspace_proof) ... All tests for setting/removing workspace proof are completed!
+ok
+test_admin_create (database.tests.AdminModelTestCase.test_admin_create) ... Test for the Admin Model is completed!
+ok
+test_basic_user_create (database.tests.BasicUserModelTestCase.test_basic_user_create) ... All tests for the Basic User Model are completed!
+ok
+test_basic_user_str (database.tests.BasicUserModelTestCase.test_basic_user_str) ... All tests for the Basic User Model are completed!
+ok
+test_basic_user_serializer_fields (database.tests.BasicUserSerializerTestCase.test_basic_user_serializer_fields) ... All tests for the BasicUserSerializer are completed!
+ok
+test_accept (database.tests.CollaborationRequestTestCase.test_accept) ... Test for the CollaborationRequest Model is completed!
+ok
+test_reject (database.tests.CollaborationRequestTestCase.test_reject) ... Test for the CollaborationRequest Model is completed!
+ok
+test_contributor_create (database.tests.ContributorModelTestCase.test_contributor_create) ... All tests for the Contributor Model are completed!
+ok
+test_create_workspace (database.tests.ContributorModelTestCase.test_create_workspace) ... All tests for the Contributor Model are completed!
+ok
+test_delete_nonexistent_workspace (database.tests.ContributorModelTestCase.test_delete_nonexistent_workspace) ... All tests for the Contributor Model are completed!
+ok
+test_delete_workspace (database.tests.ContributorModelTestCase.test_delete_workspace) ... All tests for the Contributor Model are completed!
+ok
+test_contributor_serializer_fields (database.tests.ContributorSerializerTestCase.test_contributor_serializer_fields) ... All tests for the ContributorSerializer are completed!
+ok
+test_entry_model (database.tests.EntryModelTestCase.test_entry_model) ... All tests for the Entry Model are completed!
+ok
+test_increment_num_visits (database.tests.NodeModelTestCase.test_increment_num_visits) ... All tests for the Node Model are completed!
+ok
+test_node_model (database.tests.NodeModelTestCase.test_node_model) ... All tests for the Node Model are completed!
+ok
+test_reference_symmetry (database.tests.NodeReferenceTestCase.test_reference_symmetry) ... All tests for the Node Reference Model are completed!
+ok
+test_references (database.tests.NodeReferenceTestCase.test_references) ... All tests for the Node Reference Model are completed!
+ok
+test_proof_model (database.tests.ProofModelTestCase.test_proof_model) ... All tests for the Proof Model are completed!
+ok
+test_create (database.tests.RegisterSerializerTestCase.test_create) ... All tests for the RegisterSerializer are completed!
+ok
+test_validate_true (database.tests.RegisterSerializerTestCase.test_validate_true) ... All tests for the RegisterSerializer are completed!
+ok
+test_accept (database.tests.RequestModelTestCase.test_accept) ... ok
+test_db (database.tests.RequestModelTestCase.test_db) ... ok
+test_reject (database.tests.RequestModelTestCase.test_reject) ... ok
+test_accept (database.tests.ReviewRequestTestCase.test_accept) ... Test for the ReviewRequest Model is completed!
+ok
+test_reject (database.tests.ReviewRequestTestCase.test_reject) ... Test for the ReviewRequest Model is completed!
+ok
+test_get_review_requests (database.tests.ReviewerModelTestCase.test_get_review_requests) ... All tests for the Reviewer Model are completed!
+ok
+test_inheritance (database.tests.ReviewerModelTestCase.test_inheritance) ... All tests for the Reviewer Model are completed!
+ok
+test_reviewer_create (database.tests.ReviewerModelTestCase.test_reviewer_create) ... All tests for the Reviewer Model are completed!
+ok
+test_reviewer_serializer_fields (database.tests.ReviewerSerializerTestCase.test_reviewer_serializer_fields) ... All tests for the ReviewerSerializer are completed!
+ok
+test_nodes (database.tests.SemanticTagModelTestCase.test_nodes) ... All tests for the Semantic Tag Model are completed!
+ok
+test_search (database.tests.SemanticTagModelTestCase.test_search) ... All tests for the Semantic Tag Model are completed!
+ok
+test_theorem_model (database.tests.TheoremModelTestCase.test_theorem_model) ... All tests for the Theorem Model are completed!
+ok
+test_user_serializer_fields (database.tests.UserSerializerTestCase.test_user_serializer_fields) ... All tests for the UserSerializer are completed!
+ok
+test_finalize_workspace (database.tests.WorkspaceModelTestCase.test_finalize_workspace) ... All tests for the Workspace Model are completed!
+ok
+test_workspace_model (database.tests.WorkspaceModelTestCase.test_workspace_model) ... All tests for the Workspace Model are completed!
+ok
 
+----------------------------------------------------------------------
+Ran 69 tests in 341.458s
+
+OK
+Destroying test database for alias 'default' ('test_postgres')...
+```
 ### Individual Milestone Report
 The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
