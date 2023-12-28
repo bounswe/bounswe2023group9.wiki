@@ -22,8 +22,12 @@ Three example API calls related to the core functionality of your application. Y
 For each user of your user interface designs, provide the relevant links to the source code in your project repository
 Provide screenshots with meaningful content for the Web and Mobile user interfaces you have implemented.
 ### Annotations
-Describe the status of annotations in your project
-Which parts of the standards you used in your implementation.
+* Describe the status of annotations in your project
+* Which parts of the standards you used in your implementation.
+*
+On the backend, we have implemented annotations based on W3C standards. These standards have the following conformance keywords: "may," "must," "must not," "not recommended," "recommended," "should," and "should not". Our implementation aligns with the "must" and "must not" standards, but the "should" and "recommended" standards are partially implemented. For instance, we have implemented the annotation delete feature, but the edit functionality is not available. Our annotation data models, request and response bodies constructed according to W3C standards.
+
+We were notified about image annotations in the last week before the final milestone, and as a result, we are still working on implementing image annotations in the week following the milestone. Ultimately, our platform will support two types of annotations: one for textual annotations related to theorems, claims, and proofs, one for selections on images associated with questions asked for a theorem or claim.
 ### Scenarios
 Provide an extensive scenario that encompasses all core functionalities of your project.
 Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
@@ -287,16 +291,16 @@ I collaborated with Ömer Şükrü on the reorganization of the project plan.
 
 
 
-The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
+* The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
- While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
-a. Member: Info about myself (name, group), Subgroup if applicable (such as backend, frontend, android)
-b. Responsibilities: Overall description of the responsibilities that are assigned to me
-c. Main contributions: Overall description of my contributions to the project until Customer Milestone Presentation
-Code related significant issues: My issues that contribute to the code base demonstrated during the demo
-Management related significant issues: My issues that contribute to the management of our software project
-Note that only the most-significant ones, we track all your issues separately.
-d. Pull requests: My pull requests
-e. Unit Tests: All unit tests that you have personally written for your project since the beginning of the project.
-f. Additional information: Further relevant information related to my contributions (optional)
-Team evaluation: You will also provide team evaluation via Moodle. For this task, review the entire project and reflect on the work of yourself and team members.
+ #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
+* a. Member: Info about myself (name, group), Subgroup if applicable (such as backend, frontend, android)
+* b. Responsibilities: Overall description of the responsibilities that are assigned to me
+* c. Main contributions: Overall description of my contributions to the project until Customer Milestone Presentation
+* Code related significant issues: My issues that contribute to the code base demonstrated during the demo
+** Management related significant issues: My issues that contribute to the management of our software project
+** Note that only the most-significant ones, we track all your issues separately.
+* d. Pull requests: My pull requests
+* e. Unit Tests: All unit tests that you have personally written for your project since the beginning of the project.
+* f. Additional information: Further relevant information related to my contributions (optional)
+
