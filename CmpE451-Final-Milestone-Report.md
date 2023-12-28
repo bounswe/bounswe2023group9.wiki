@@ -298,8 +298,8 @@ I collaborated with Ömer Şükrü on the reorganization of the project plan.
 * b. Responsibilities: Overall description of the responsibilities that are assigned to me
 * c. Main contributions: Overall description of my contributions to the project until Customer Milestone Presentation
 * Code related significant issues: My issues that contribute to the code base demonstrated during the demo
-** Management related significant issues: My issues that contribute to the management of our software project
-** Note that only the most-significant ones, we track all your issues separately.
+    * Management related significant issues: My issues that contribute to the management of our software project
+    * Note that only the most-significant ones, we track all your issues separately.
 * d. Pull requests: My pull requests
 * e. Unit Tests: All unit tests that you have personally written for your project since the beginning of the project.
 * f. Additional information: Further relevant information related to my contributions (optional)
