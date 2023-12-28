@@ -218,6 +218,75 @@ OK
 Destroying test database for alias 'default' ('test_postgres')...
 ```
 ### Individual Milestone Report
+
+# Individual Contribution Reports
+
+## Member: Ahmed Bera Pay
+
+**Responsibilities:** I was responsible on the implementation of various functionalities and mechanisms discussed in our regular meetings. As most of the data models were already implemented before the second milestone, my responsibilities included the addition of new features and providing them as APIs and addressing bugs, particularly related with my implementations.
+
+
+**Main contributions:** I mainly contributed to the implementation of diverse functionalities such as request mechanisms in the platform and admin features. One of my significant contributions was the research and implementation related to annotations aligning with W3C standards. I also helped bug fixing in the last week to the milestone.
+
+**Code-related significant issues:**
+* [BE - PUT API Method for Review Request Update](https://github.com/bounswe/bounswe2023group9/issues/571)
+* [BE - Update the Update Request Method](https://github.com/bounswe/bounswe2023group9/issues/572)
+* [BE - Implement Admin Features](https://github.com/bounswe/bounswe2023group9/issues/574)
+* [BE - Fix Increment Number of Visits](https://github.com/bounswe/bounswe2023group9/issues/575)
+* [BE - Project plan will be updated](https://github.com/bounswe/bounswe2023group9/issues/577)
+* [BE - Reviewer Randomizer and Assigner](https://github.com/bounswe/bounswe2023group9/issues/581)
+* [BE - Annotations Implementation](https://github.com/bounswe/bounswe2023group9/issues/603)
+* [BE - API to change user roles](https://github.com/bounswe/bounswe2023group9/issues/624)
+* [Bug - Issue with review randomizer](https://github.com/bounswe/bounswe2023group9/issues/628)
+* [BE Bug- Node, Question and User do not return removal/ban state](https://github.com/bounswe/bounswe2023group9/issues/637)
+* [BE - Annotation GET API Enhancement](https://github.com/bounswe/bounswe2023group9/issues/660)
+* [Backend Implementation Update for Image Annotations](https://github.com/bounswe/bounswe2023group9/issues/731)
+
+**Management-related significant issues:**
+* [BE - ORCID Integration](https://github.com/bounswe/bounswe2023group9/issues/607)
+* [BE - API Update for Filtering](https://github.com/bounswe/bounswe2023group9/issues/608)
+* [BE - ORCID Check and Basic User Promotion](https://github.com/bounswe/bounswe2023group9/issues/662)
+* [Writing Privacy Policy](https://github.com/bounswe/bounswe2023group9/issues/663)
+
+**Pull requests:**
+**Created:**
+* [Enhance requests](https://github.com/bounswe/bounswe2023group9/pull/586)
+* [Implement Admin API](https://github.com/bounswe/bounswe2023group9/pull/589)
+* [Implement GET API](https://github.com/bounswe/bounswe2023group9/pull/616)
+* [Implement user conversion](https://github.com/bounswe/bounswe2023group9/pull/625)
+* [Backend bugfix](https://github.com/bounswe/bounswe2023group9/pull/640)
+* [Update update_content_status](https://github.com/bounswe/bounswe2023group9/pull/668)
+* [Get annotation update](https://github.com/bounswe/bounswe2023group9/pull/669)
+* [Implement delete](https://github.com/bounswe/bounswe2023group9/pull/691)
+* [Fix user ban](https://github.com/bounswe/bounswe2023group9/pull/700)
+* [Update hide check](https://github.com/bounswe/bounswe2023group9/pull/706)
+* [BE - Image annotation](https://github.com/bounswe/bounswe2023group9/pull/732)
+
+
+**Reviewed:** 
+* [Profile GET API bug fix](https://github.com/bounswe/bounswe2023group9/pull/519)
+* [Profile GET API Semantic Tag Update](https://github.com/bounswe/bounswe2023group9/pull/704)
+* [Reset Workspace State API](https://github.com/bounswe/bounswe2023group9/pull/701)
+* [Workspace Bug Fix #697](https://github.com/bounswe/bounswe2023group9/pull/697)
+* [Semantic tag post api and remove workspace tag put api](https://github.com/bounswe/bounswe2023group9/pull/673)
+* [Workspace Bug Fix #657](https://github.com/bounswe/bounswe2023group9/pull/657)
+* [Annotations post api](https://github.com/bounswe/bounswe2023group9/pull/636)
+* [Workspace API Enhancement](https://github.com/bounswe/bounswe2023group9/pull/621)
+* [fix semantic tag bugs](https://github.com/bounswe/bounswe2023group9/pull/592)
+
+
+**Unit Tests**
+I have written the relevant unit tests when I have implemented the functionality. Therefore the unit tests written by me are included in my pull requests. There are not seperate pull requests for unit tests.
+
+**Additional information:** 
+I collaborated with Ömer Şükrü on the reorganization of the project plan.
+
+
+
+
+
+
+
 The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
  While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
