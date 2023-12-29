@@ -27,8 +27,7 @@ Reviewers can see the list of workspaces that they already accepted to review an
 
 
 ### Management
-Describe any changes your team has executed based on experiences from previous milestones to improve your development process:
-Describe the impact of any changes, be specific:
+### The changes we made and their Impacts
 
 1. In the last milestone we couldn't present the workspace page because the task of connecting the frontend to backend was left to the last day. Unfortunately, the task couldn't be completed due of the lack of some features in the frontend, such as not providing ids of references in the add reference pop up, and many conflicts in the git. In this milestone, we cumulatively connected the frontend to backend instead of leaving it to the last day. 
 
@@ -36,14 +35,15 @@ Describe the impact of any changes, be specific:
 
 3. In the weeks before the second milestone, The number of people that worked on the same files was usually more than one. AS a result, many conflicts had to be resolved to combine the work of different people. After the second milestone, We assigned tasks more individually. Each person was responsible of a part/file of the platform/repository. Hence, the number conflicts decreased.
 
-Provide reflections related to your Final Milestone Demo including lessons learned:
+### Final Demo Reflections
 
 Our final demo was not as good as we expected. Some bugs that hadn't been handled caused problem during the demo. We couldn't show the full functionality of our platform in the given time. It would have been better to spend more time fixing the bugs before the demo. 
 
 We also think that it was not a good idea to start explaining the platform starting from the admin features. Instead, we should have made a brief introduction to our platform. Our main product customer was familiar to our platform; therefore, we didn't think it was necessary to explain what a workspace, an entry is etc. However, there were some people in the audience who had no idea about our platform. As a result, they didn't understand some concepts and the purpose of our scientific collaboration platform in the beginning of the demo. 
 
 
-Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons:
+
+### What could have done differently?
 
 After each milestone, we gave a week break to the project. As a result we lost 2 weeks in total. We could have spend this time solving the bugs we encountered up to that time. In addition, weekly tasks were usually completed in a hurry on Sunday and Monday evenings, which resulted in poor works. The weekly tasks could have been completed in a much more controlled way. As discussed above, the task of connecting the front end to the back end could have been done cumulatively from the beginning of the project. 
 
