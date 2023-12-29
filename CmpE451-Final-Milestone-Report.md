@@ -334,6 +334,8 @@ Mock-ups can be found in the following links:
 -	[Collaborator]( https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
 #### Research
+We did a comprehensive research on annotations, beginning with an exploration of the concept itself and then delving into the W3C standards. We carefully examined the general standard guidelines for annotations and researched the “vocabulary” concept. Additionally, we spent some time to better understand the structure upon which the standards are built. 
+Believing gained a good understanding of the fundamentals of annotations and their standards, including the protocols for retrieval and creation, we proceeded to the implementation.
 #### Project plan
 
 Project plan can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan).
