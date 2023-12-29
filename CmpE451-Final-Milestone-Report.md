@@ -462,7 +462,66 @@ I collaborated with Ömer Şükrü on the reorganization of the project plan.
 **Additional information:**
 I reported some of the bugs related to backend to Hakan Aktaş. After they are fixed, I updated the relevant parts in the frontend.
 
+## Member: Ömer Faruk Ünal
 
+**Responsibilities:** As a member of the frontend team, my role involves creating and maintaining the frontend of our application. In this milestone, my main focus was tackling challenging aspects. I also took up the responsibility of reviewing and fixing multiple pages that my teammates had designed. And since this is final milestone, I tested everything did many fixes and last minute additions.
+
+**Main contributions:** Due to my experience with our tech tools, I've been reviewing everyone's code and handling team conflicts. I played a big role in building important parts of our project, like the router, annotation system, and search bar, which are used on all our pages.
+I also added new features to my teammates' screens and fixed lots of bugs. In the first two weeks of a recent project phase, I faced a tough challenge: implementing LaTeX in annotations. Even though it might seem like I only finished one issue in those two weeks, it was more complicated than it seems. I had to find a workaround after trying different methods that didn't work.
+
+**Code-related significant issues:**
+- Annotation Implementation [#565](https://github.com/bounswe/bounswe2023group9/issues/565)
+- Fix Selectable-Clickable Problems [#622](https://github.com/bounswe/bounswe2023group9/issues/622)
+- Multiple Latex Proofs, shown as blank [#635](https://github.com/bounswe/bounswe2023group9/issues/635)
+- Home Page Advanced Nodes [#646](https://github.com/bounswe/bounswe2023group9/issues/646)
+- You May Like Return Related Nodes [#647](https://github.com/bounswe/bounswe2023group9/issues/647)
+- Annotation Provider [#649](https://github.com/bounswe/bounswe2023group9/issues/649)
+- Change name "Graph" to something else [#674](https://github.com/bounswe/bounswe2023group9/issues/674)
+- Share Button change app url [#675](https://github.com/bounswe/bounswe2023group9/issues/675)
+- Disable Notification [#679](https://github.com/bounswe/bounswe2023group9/issues/679)
+- Home Page Node Options Bug [#682](https://github.com/bounswe/bounswe2023group9/issues/682)
+- If User is Already Logged In [#684](https://github.com/bounswe/bounswe2023group9/issues/684)
+- Node View Semantic Tags [#721](https://github.com/bounswe/bounswe2023group9/issues/721)
+- Login With Shared Preferences Raises an Error [#729](https://github.com/bounswe/bounswe2023group9/issues/729)
+
+**Management-related significant issues:**
+- Every week, through discussions with my teammates, I allocated work equitably by considering their availability and capabilities. Additionally, I communicated with the Backend team, providing instructions on the results of endpoints to be returned and establishing deadlines to ensure we had enough time for frontend implementation.
+
+**Pull requests:**
+- Make texts unselectable [#633](https://github.com/bounswe/bounswe2023group9/pull/633)
+- Annotation Implementation [#634](https://github.com/bounswe/bounswe2023group9/pull/634)
+- home page advanced nodes [#677](https://github.com/bounswe/bounswe2023group9/pull/677)
+- share button change app url [#678](https://github.com/bounswe/bounswe2023group9/pull/678)
+- Change name graph to relation [#680](https://github.com/bounswe/bounswe2023group9/pull/680)
+- Remove notification page [#681](https://github.com/bounswe/bounswe2023group9/pull/681)
+- home page node options bug [#683](https://github.com/bounswe/bounswe2023group9/pull/683)
+- Fix auth token disappears error [#685](https://github.com/bounswe/bounswe2023group9/pull/685)
+- bug fix for showing multiple proofs [#686](https://github.com/bounswe/bounswe2023group9/pull/686)
+- Provider for GET and POST annotations [#688](https://github.com/bounswe/bounswe2023group9/pull/688)
+- you may like return related nodes [#693](https://github.com/bounswe/bounswe2023group9/pull/693)
+- Node view semantic tags [#713](https://github.com/bounswe/bounswe2023group9/pull/713)
+- Final Milestone Frontend [#715](https://github.com/bounswe/bounswe2023group9/pull/715)
+- Solved flutter's bug on web release with some library [#728](https://github.com/bounswe/bounswe2023group9/pull/728)
+- Reviews:
+    - Random Graph Page [#523](https://github.com/bounswe/bounswe2023group9/pull/523)
+    - Web workspace page enhancements [#521](https://github.com/bounswe/bounswe2023group9/pull/521)
+    - User token added [#518](https://github.com/bounswe/bounswe2023group9/pull/518)
+    - Basic user model created [#516](https://github.com/bounswe/bounswe2023group9/pull/516)
+    - Implement Latex Renderer [#511](https://github.com/bounswe/bounswe2023group9/pull/511)
+    - Graph web and mobile enhancement [#510](https://github.com/bounswe/bounswe2023group9/pull/510)
+    - Provider is implemented for workspace [#502](https://github.com/bounswe/bounswe2023group9/pull/502)
+    - Configuration of different please login pages and their routing [#496](https://github.com/bounswe/bounswe2023group9/pull/496)
+    - Settings provider [#482](https://github.com/bounswe/bounswe2023group9/pull/482)
+    - Web workspace page [#471](https://github.com/bounswe/bounswe2023group9/pull/471)
+    - Error handling in pages [#466](https://github.com/bounswe/bounswe2023group9/pull/466)
+    - AnnotationText Path Fix [#465](https://github.com/bounswe/bounswe2023group9/pull/465)
+    - Mobile workspace [#463](https://github.com/bounswe/bounswe2023group9/pull/463)
+    - Node to graph navigate [#456](https://github.com/bounswe/bounswe2023group9/pull/456)
+    - App bar routing fix [#434](https://github.com/bounswe/bounswe2023group9/pull/434)
+    - Improved node details provider [#419](https://github.com/bounswe/bounswe2023group9/pull/419)
+    - Fixed issues related with the new file structure [#418](https://github.com/bounswe/bounswe2023group9/pull/418)
+
+**Additional information:** xx
 
 
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
