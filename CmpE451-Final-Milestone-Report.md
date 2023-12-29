@@ -430,7 +430,36 @@ I have written the relevant unit tests when I have implemented the functionality
 **Additional information:** 
 I collaborated with Ömer Şükrü on the reorganization of the project plan.
 
+## Member: Ali Mert Geben
 
+**Responsibilities:** I was a part of the backend subgroup. My main responsibilities revolved around implementing new functions according to our discussions in the group meetings. Since most of the models and API functions were implemented before this milestone, my main responsibilities were addressing bugs and implementing new functionalites to the application.
+
+**Main contributions:** My primary responsibility involved the successful implementation of an email notification system in order to meet our specific requirements. To achieve this, I researched integrating SMTP functionality using Django. Additionally, I created an email address, "collabscienceplatform@gmail.com," to send dispatch of emails to users. I used app password to maintain security.
+
+**Code-related significant issues:**
+* [BE - Review Request Notification Update](https://github.com/bounswe/bounswe2023group9/issues/702)
+* [BE - E-Mail Notification Triggers](https://github.com/bounswe/bounswe2023group9/issues/654)
+* [BE - E-Mail Notification Implementation](https://github.com/bounswe/bounswe2023group9/issues/605)
+
+**Pull requests:**
+
+**Created:**
+* [Review Request Notification Update](https://github.com/bounswe/bounswe2023group9/pull/703)
+* [Implementation of E-Mail Notification Triggers](https://github.com/bounswe/bounswe2023group9/pull/692)
+* [E-Mail Notification Implementation](https://github.com/bounswe/bounswe2023group9/pull/623)
+
+**Reviewed:** 
+* [Profile GET API Semantic Tag Update](https://github.com/bounswe/bounswe2023group9/pull/704)
+* [Workspace Bug Fix](https://github.com/bounswe/bounswe2023group9/pull/699)
+* [Related Nodes API implemented.](https://github.com/bounswe/bounswe2023group9/pull/687)
+* [orcid introduced.](https://github.com/bounswe/bounswe2023group9/pull/626)
+* [Created QuestionID is returned after creation.](https://github.com/bounswe/bounswe2023group9/pull/594)
+
+**Unit Tests**
+I created the necessary unit tests while implementing the functionality, so the pull requests I submit include the tests.
+
+**Additional information:**
+None
 
 ## Member: Mehmet Süzer
 
