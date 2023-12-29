@@ -136,8 +136,14 @@ In addition, we spent most of the lab sessions discussing the requirements and g
 
 
 
+## Progress based on teamwork:
 
-Progress based on teamwork:
+
+### Hakan Emre Aktas
+
+As a member of the backend team, I have implemented several API endpoints with their tests and documentation. I tried to be as active as possible in the discussions we had during the weekly meetings on implementation, requirements, and design. I also maintained the database and made sure all the changes made in the implementation were reflected in the database. Furthermore, I was responsible for the DevOps of both the front-end and the back-end of the application.
+
+
 
 A Summary of work performed by each team member (in tabular format) Status of the requirements:
 
