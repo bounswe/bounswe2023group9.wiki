@@ -7,7 +7,19 @@ Cmpe451 2023 - Final Project Deliverables
 ### Executive summary
 Provide a summary of your project status in terms of requirements. Create a table for the status of all deliverables:
 
-All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems. He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. After everything is done, a contributor can finalize his/her workspace and send it to reviewers. 
+All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. 
+
+Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. 
+
+Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems.He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. He/she can edit existing entries. Entries can be labeled as claim or proof. In addition, entries can be labeled as disproof if the workspace created from another node. A workspace can have exactly one claim (theorem) and multiple proofs. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. 
+
+A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. Contributors can accept or reject collaboration requests. Before responding the request, contributors can see a read-only version of the workspace. Contributors are able to add semantic tags to their workspaces to categorize them.  
+
+After everything is done, a contributor can finalize his/her workspace and send it to reviewers. Contributors can see the comments of the reviewers anonymously. 
+
+Reviewers can see the list of workspaces that they already accepted to review and they have been requested to be review. Reviewer can see the workspaces they have been requested to be review before accepting the request. If a reviewer accept a review request, he/she can add their comment on the workspace and approve or reject the work. Reviewers can't see the contributors of the workspaces that they are assigned as reviewer. If randomly selected two reviewers approve the work, a node with the content of the workspace is created and published.
+
+
 
 
 
