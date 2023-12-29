@@ -319,20 +319,100 @@ Provide an extensive scenario that encompasses all core functionalities of your 
 Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
 ### Use and Maintenance
 Assure that the user and system manuals are correct by installing the application on alternative computers and mobile devices.
-### Project Artifacts
+# Project Artifacts
      
- #### Manuals
+ ## Manuals
 User Manual: Instructions for how to use the system.
 System Manual: System requirements and installation instructions for the web and mobile application. Must include docker installation instructions.
 For the mobile application also provide instructions for use with an emulator.
-#### Software Requirements Specification (SRS) Software design documents (using UML) User scenarios and mockups
+ ### Mobile app Emulation
+
+
+### Run Back End 
+o build a docker image, 
+ - `docker build --tag <your-tag> .`
+
+Please be sure your database server is running before run the container. You can check below for database setup.
+
+To run the container,
+ - `docker run -p 8000:8000 <your-tag>`
+
+The first port number (8000) is the port number of your machine your service runs. Please be sure that the specified port is available. The second one is your container's port number and should be same as the one exported in the Dockerfile. (8000 for this project.)
+
+Dont forget to set the following environment variables,
+- DJANGO_SECRET_KEY: You can generate one by running `python3 -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'`. Note that, this key should be kept hidden from public and you cannot change it later since all of the hashes are generated from this key.
+- DATABASE_NAME: should be the name of the PostgreSQL database
+- DATABASE_USER: should be the username of the owner of the created database, for root user: postgres
+- DATABASE_PASSWORD: should be the password of the owner of the created database, for root user: postgres
+- DATABASE_HOST: should be the address of your database server, in local: 127.0.0.1
+- DATABASE_PORT: should be the port number of your database server, default: 5432
+- EMAIL_HOST_USER: should be a real gmail email address, this is for sending user's email notifications
+- EMAIL_HOST_PASSWORD: should be the password of the gmail email address used as EMAIL_HOST_USER
+- ADMIN_EMAIL: should be the same as EMAIL_HOST_USER
+
+You can set them while running the container like the following
+- `docker run -p 8000:8000 -e DJANGO_SECRET_KEY=<your-secret-key> <your-tag>`
+
+### Run Web Application
+#### Running the Flutter App locally
+follow these steps:
+
+1. Make sure you have Flutter installed. If not, you can install it by following the official Flutter installation guide: [Flutter Installation](https://flutter.dev/docs/get-started/install).
+
+2. Navigate to your project directory:
+
+`cd your-path-to-project/collaborative_science_platform`
+
+3.  Ensure you have the latest dependencies by running:
+
+`flutter pub get`
+
+4. Build and run the web version of your app with the following command:
+
+`flutter build web --release`
+
+`flutter run -d web`
+
+#### Releasing an Android App
+
+1. Navigate to your project directory:
+
+`cd your-path-to-project/collaborative_science_platform`
+
+2. Build the release APK for Android using the following command:
+
+`flutter build apk --split-per-abi`
+
+This will generate the APK files in the `build/app/outputs/flutter-apk` directory.
+
+ **Using Docker**
+
+To create a docker image, run:
+
+
+
+`docker build -t <tag-name> .`
+
+
+
+To create a container from that image:
+
+
+`docker run -p 80:80 <tag-name>`
+
+
+After starting the container you can access the website at `http://localhost`
+
+### Software Requirements Specification (SRS)  
 Requirements Specification can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
 
+### Software design documents (using UML)
  Diagrams can be found in the following links:
 - [Use Case Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram)
 - [Class Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Use-Case-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group9/wiki/Sequence-Diagrams)
 
+### User scenarios and mockups
 
 Mock-ups can be found in the following links:
 -	[Contributor]( https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
@@ -340,14 +420,14 @@ Mock-ups can be found in the following links:
 -	[Guest User]( https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
 -	[Collaborator]( https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
 
-#### Research
+### Research
 We did a comprehensive research on annotations, beginning with an exploration of the concept itself and then delving into the W3C standards. We carefully examined the general standard guidelines for annotations and researched the “vocabulary” concept. Additionally, we spent some time to better understand the structure upon which the standards are built. 
 Believing gained a good understanding of the fundamentals of annotations and their standards, including the protocols for retrieval and creation, we proceeded to the implementation.
-#### Project plan
+### Project plan
 
 Project plan can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan).
 
-#### Unit tests reports
+### Unit tests reports
 * #### Unit tests for the main backend application
 ```
 python manage.py test --verbosity=2
