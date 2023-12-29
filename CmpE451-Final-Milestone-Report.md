@@ -301,12 +301,12 @@ Reviewers see the same screens with contributors except the workspaces page.
 
 
 ### Annotations
-* Describe the status of annotations in your project
-* Which parts of the standards you used in your implementation.
-*
 On the backend, we have implemented annotations based on W3C standards. These standards have the following conformance keywords: "may," "must," "must not," "not recommended," "recommended," "should," and "should not". Our implementation aligns with the "must" and "must not" standards, but the "should" and "recommended" standards are partially implemented. For instance, we have implemented the annotation delete feature, but the edit functionality is not available. Our annotation data models, request and response bodies constructed according to W3C standards.
 
+On the frontend, we've established an intuitive annotation system for theorems and proofs of nodes. Users can select text, which is then highlighted in green, and right-click to access the "Add Annotation" option. This action triggers a pop-up for entering the annotation text, along with a KaTeX rendered version of the selected text, a feature designed to address challenges in annotating KaTeX content. For existing annotations, right-clicking offers two options: "Show Annotation," which displays both the annotation body and the KaTeX rendered text, and "Update Annotation," allowing users to edit and replace an existing annotation at the same location with new content, operates through a combination of DELETE and POST API calls. Our platform supports two types of annotations: _Public Annotations_, marked in pink, which can be added by node contributors and are visible to all visitors of that node page, and _Individual Annotations_, highlighted in purple, for personal notes by logged-in users and can be added by non-contributors of that node, visible only to their creator. These annotations are stored in the same manner on the annotation server. Individual annotations are showed to only their creator through page rendering and API calls using unique user parameters.
+
 We were notified about image annotations in the last week before the final milestone, and as a result, we are still working on implementing image annotations in the week following the milestone. Ultimately, our platform will support two types of annotations: one for textual annotations related to theorems, claims, and proofs, one for selections on images associated with questions asked for a theorem or claim.
+
 ### Scenarios
 Provide an extensive scenario that encompasses all core functionalities of your project.
 Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
