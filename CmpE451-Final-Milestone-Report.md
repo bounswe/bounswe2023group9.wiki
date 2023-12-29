@@ -4,6 +4,10 @@ Cmpe451 2023 - Final Project Deliverables
 
 ### Executive summary
 Provide a summary of your project status in terms of requirements. Create a table for the status of all deliverables
+
+All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems. He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. After everything is done, a contributor can finalize his/her workspace and send it to reviewers. 
+
+
 ### Final release notes
 ### Management
 Describe any changes your team has executed based on experiences from previous milestones to improve your development process
