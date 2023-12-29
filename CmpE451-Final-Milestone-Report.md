@@ -123,6 +123,8 @@ We also think that it was not a good idea to start explaining the platform start
 
 Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons:
 
+After each milestone, we gave a week break to the project. As a result we lost 2 weeks in total. We could have spend this time solving the bugs we encountered up to that time. In addition, weekly tasks were usually completed in a hurry on Sunday and Monday evenings, which resulted in poor works. The weekly tasks could have been completed in a much more controlled way. As discussed above, the task of connecting the frontend to the backend could have been done cumulatively from the beginning of the project. 
+
 Progress based on teamwork:
 
 A Summary of work performed by each team member (in tabular format) Status of the requirements:
