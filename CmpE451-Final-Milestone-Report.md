@@ -135,20 +135,12 @@ In addition, we spent most of the lab sessions discussing the requirements and g
 
 We first designed the login and signup pages and implemented the necessary API for them. Then, we started working on the general structure of the pages. After we selected a suitable design for it, we started implementing the home page. We added a search bar to search contributors and theorems, and we added a list view to list what was pulled from the database depending on the search filters. We also completed the general layout of the profile page. After the first milestone, We started working on the relations page, also known as 'graph' page. In this page, a user can see the references and citations of a theorem in a single page. After it was completed, the workspace page was our main concern. Since the most of the features related to our platform were about the workspace page, we spent several weeks working on the workspace page. some of the features are creating entries, rendering katex, sending collaboration request, referencing other theorems, sending to review, and accepting/rejecting review requests. In the last weeks before the final milestone, we added annotations and semantic tags. Finally, the platform was adjusted for the use cases of an admin.
 
-### Hakan Emre Aktas
-
-As a member of the backend team, I have implemented several API endpoints with their tests and documentation. I tried to be as active as possible in the discussions we had during the weekly meetings on implementation, requirements, and design. I also maintained the database and made sure all the changes made in the implementation were reflected in the database. Furthermore, I was responsible for the DevOps of both the front-end and the back-end of the application.
-
-### Mehmet Süzer
-
-As a member of the frontend team, I mainly focused on designing pages, creating reusable widgets, and fixing render bugs. I also reported some of the problems that I encountered in the last weeks to the backend team . I spend a great deal of time making web and mobile design similar. I wrote providers for user and workspace semantic tags.
-
 | Name | Work |
 | --------| ------------ | 
-| [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas) | | 
+| [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas) | As a member of the backend team, I have implemented several API endpoints with their tests and documentation. I tried to be as active as possible in the discussions we had during the weekly meetings on implementation, requirements, and design. I also maintained the database and made sure all the changes made in the implementation were reflected in the database. Furthermore, I was responsible for the DevOps of both the front-end and the back-end of the application. | 
 | [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay) | 
 | [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-%C5%9E%C3%BCkr%C3%BC-Uyduran) | | 
-| [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-S%C3%BCzer) | | 
+| [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-S%C3%BCzer) | As a member of the frontend team, I mainly focused on designing pages, creating reusable widgets, and fixing render bugs. I also reported some of the problems that I encountered in the last weeks to the backend team . I spend a great deal of time making web and mobile design similar. I wrote providers for user and workspace semantic tags. | 
 | [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz) | | 
 | [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Ali-Mert-Geben) | | 
 | [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan) | | 
