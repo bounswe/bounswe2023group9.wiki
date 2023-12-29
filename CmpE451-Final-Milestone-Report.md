@@ -529,6 +529,42 @@ I also added new features to my teammates' screens and fixed lots of bugs. In th
 **Additional information:** xx
 
 
+## Member: Zülal Molla
+
+**Responsibilities:** I am member of the frontend team. My main responsibility is designing and creating user interfaces. I was in charge of designing and implementing the node details page and workspaces page. Also, I was responsible for writing providers and models to connect these pages to the backend.
+
+**Main contributions:** I designed and implemented workspaces page for web. I connected the frontend of the both web and mobile workspaces page. I edited the workspaces page to implement reviewer features. I implemented the objection process for the published nodes.  
+
+**Code-related significant issues:**
+* [Review Feature of Workspaces](https://github.com/bounswe/bounswe2023group9/issues/596)
+* [Reviewers should not see the contributors of a Review Request](https://github.com/bounswe/bounswe2023group9/issues/705)
+* [FE - Create Workspace from a Node](https://github.com/bounswe/bounswe2023group9/issues/611)
+* [FE - Enhancements for Workspace Page](https://github.com/bounswe/bounswe2023group9/issues/602)
+* [FE - Fix Workspace Provider](https://github.com/bounswe/bounswe2023group9/issues/583)
+
+**Pull requests:**
+
+**Created:**
+* [Fe reset workspace button](https://github.com/bounswe/bounswe2023group9/pull/717)
+* [Fe entry types](https://github.com/bounswe/bounswe2023group9/pull/712)
+* [update contributors section's visibility](https://github.com/bounswe/bounswe2023group9/pull/708)
+* [Display review comments ](https://github.com/bounswe/bounswe2023group9/pull/707)
+* [update collaboration request ](https://github.com/bounswe/bounswe2023group9/pull/696)
+* [user type update](https://github.com/bounswe/bounswe2023group9/pull/695)
+* [Fe user permissions for review process](https://github.com/bounswe/bounswe2023group9/pull/676)
+* [596 fe add review feature to workspace page](https://github.com/bounswe/bounswe2023group9/pull/644)
+* [Create workspace from a node](https://github.com/bounswe/bounswe2023group9/pull/642)
+* [Connect provider to workspace page2](https://github.com/bounswe/bounswe2023group9/pull/601)
+
+**Reviewed:** 
+* [647 fe you may like return related nodes](https://github.com/bounswe/bounswe2023group9/pull/693)
+* [Fix auth token disappears error](https://github.com/bounswe/bounswe2023group9/pull/685)
+* [Workspace](https://github.com/bounswe/bounswe2023group9/pull/610)
+
+**Additional information:**
+ I made research on ORCID authentication.[FE - Research on authentication with ORCID](https://github.com/bounswe/bounswe2023group9/issues/568)
+
+
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
  #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
