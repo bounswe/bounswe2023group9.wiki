@@ -323,6 +323,20 @@ User Manual: Instructions for how to use the system.
 System Manual: System requirements and installation instructions for the web and mobile application. Must include docker installation instructions.
 For the mobile application also provide instructions for use with an emulator.
 #### Software Requirements Specification (SRS) Software design documents (using UML) User scenarios and mockups
+Requirements Specification can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Requirements).
+
+ Diagrams can be found in the following links:
+- [Use Case Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Class-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2023group9/wiki/Use-Case-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2023group9/wiki/Sequence-Diagrams)
+
+
+Mock-ups can be found in the following links:
+-	[Contributor]( https://github.com/bounswe/bounswe2023group9/wiki/Scientist-Contributor)
+-	[Reviewer]( https://github.com/bounswe/bounswe2023group9/wiki/Reviewer)
+-	[Guest User]( https://github.com/bounswe/bounswe2023group9/wiki/Guest-to-Normal-User)
+-	[Collaborator]( https://github.com/bounswe/bounswe2023group9/wiki/Collaborator)
+
 #### Research
 #### Project plan
 #### Unit tests reports (the unit tests must be in the source code and implemented by the person who implemented the relevent code.)
