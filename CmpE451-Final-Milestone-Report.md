@@ -348,6 +348,7 @@ Believing gained a good understanding of the fundamentals of annotations and the
 Project plan can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan).
 
 #### Unit tests reports
+* #### Unit tests for the main backend application
 ```
 python manage.py test --verbosity=2
 Found 69 test(s).
@@ -526,7 +527,58 @@ Ran 69 tests in 341.458s
 OK
 Destroying test database for alias 'default' ('test_postgres')...
 ```
+* #### Unit tests for the annotations application
+```
+python manage.py test --verbosity=2
+Found 5 test(s).
+Creating test database for alias 'default' ('test_postgres')...
+Operations to perform:
+  Synchronize unmigrated apps: corsheaders, messages, staticfiles
+  Apply all migrations: admin, annotations, auth, contenttypes, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying annotations.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial... OK
+System check identified no issues (0 silenced).
+test_delete_annotation (annotations.tests.AnnotationGetTest.test_delete_annotation) ... DELETE
+All Annotation Get API Tests Completed
+ok
+test_get_annotation_by_id (annotations.tests.AnnotationGetTest.test_get_annotation_by_id) ... GET
+All Annotation Get API Tests Completed
+ok
+test_get_matched_annotations (annotations.tests.AnnotationGetTest.test_get_matched_annotations) ... All Annotation Get API Tests Completed
+ok
+test_image_annotation (annotations.tests.AnnotationGetTest.test_image_annotation) ... GET
+All Annotation Get API Tests Completed
+ok
+test_create_annotation (annotations.tests.AnnotationPostTest.test_create_annotation) ... All Annotation Post API Tests Completed
+ok
 
+----------------------------------------------------------------------
+Ran 5 tests in 20.276s
+
+OK
+Destroying test database for alias 'default' ('test_postgres')...
+```
 # Individual Contribution Reports
 
 ## Member: Ahmed Bera Pay
