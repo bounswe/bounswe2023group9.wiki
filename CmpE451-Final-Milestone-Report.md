@@ -625,6 +625,37 @@ I have participated to weekly meetings, participated to discussions and workload
 - orcid introduced. [#626](https://github.com/bounswe/bounswe2023group9/pull/626)
 - User can add SM Tag [#627](https://github.com/bounswe/bounswe2023group9/pull/627)
 
+
+## Member: Bengisu Kübra Takkin
+
+**Responsibilities:** I am member of the frontend team. My main responsibility is designing and creating user interfaces. I was in charge of designing and implementing the admin features and question/answer features. Also, I was responsible for writing privacy policy. 
+
+**Main contributions:** I designed and implemented admin features (These features are banning users, giving user reviewer status, hiding question/answers and hiding nodes) for both web and mobile. I wrote providers and connected them to backend. I contributed to implementation of question/answer features and writing of the privacy policy. I added required features for ORCID and privacy policy to the frontend and connected them to backend.
+
+**Code-related significant issues:**
+* [FE - Question/Answer Implementation](https://github.com/bounswe/bounswe2023group9/issues/595)
+* [FE - Admin Features](https://github.com/bounswe/bounswe2023group9/issues/597)
+* [FE - Privacy Policy to Login Page](https://github.com/bounswe/bounswe2023group9/issues/598)
+* [FE - Real Privacy Text](https://github.com/bounswe/bounswe2023group9/issues/650)
+* [FE - ORCID Frontend](https://github.com/bounswe/bounswe2023group9/issues/651)
+* [FE - Settings Bug Fix](https://github.com/bounswe/bounswe2023group9/issues/656)
+
+**Management related significant issues:**
+* [FE - Writing Privacy Policy](https://github.com/bounswe/bounswe2023group9/issues/663)
+
+**Pull requests:**
+* [Privacy policy](https://github.com/bounswe/bounswe2023group9/pull/618)
+* [bug fixed in settings](https://github.com/bounswe/bounswe2023group9/pull/710)
+* [Admin features frontend](https://github.com/bounswe/bounswe2023group9/pull/716)
+* [Privacy policy text](https://github.com/bounswe/bounswe2023group9/pull/718)
+* [Orcid](https://github.com/bounswe/bounswe2023group9/pull/722)
+
+**Reviewed:** 
+* [Question answer pages](https://github.com/bounswe/bounswe2023group9/pull/632)
+
+
+
+
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
  #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
