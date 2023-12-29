@@ -21,6 +21,13 @@ Another type of user is admin. An Admin can hide questions and theorems if he/sh
 
 ### Final release notes
 
+Almost all of the desired functionality is implemented as one can see in the software requirements status table. Some known errors/bugs:
+- References/Citations are not updated upon creation of a node.
+- There is a bug related to SSL that prevents the addition of semantic tags to workspaces in the deployed version of web application. Works fine in mobile and local web application
+- There are some overflows in admin buttons.
+- The profile settings page is unresponsive. It saves the information when the save button is pressed, but it does not give feedback. Please wait a bit after clicking and then close the pop-up.
+- Semantic Search works but is a bit difficult to perform. We tried to make it better, but it is caused by the flutter widget.
+- In the deployed version of the web application, refreshing the page causes the user to log out. This does not happen in the local web app. Please click some other page and go back if you need to refresh the page.  
 
 ### Management
 ### The changes we made and their Impacts
