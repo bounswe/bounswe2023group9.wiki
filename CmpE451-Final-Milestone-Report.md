@@ -654,8 +654,7 @@ I have participated to weekly meetings, participated to discussions and workload
 * [Question answer pages](https://github.com/bounswe/bounswe2023group9/pull/632)
 
 
-
-
+-----
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
  #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
