@@ -829,6 +829,72 @@ I have participated to weekly meetings, participated to discussions and workload
 **Additional information:**
 I helped cleaning the database by removing dummy/test data and creating various meaningful data for users, theorems & proofs, semantic tags, and annotations to show our platform to customer more efficiently before preparing scenario and presentation. 
 
+
+## Member: Hakan Emre Aktas
+
+**Responsibilities:** I am a member of the backend team. My responsibilities include API endpoint design, implementation, testing, and documentation. I was also responsible for management-related tasks such as preparing the project plan and RAM. I was also tasked with the DevOps of the front end and the back-end of the application. 
+
+**Main contributions:** I implemented many API endpoints such as search, profile GET and most of the APIs related to the workspace page. I also deployed and maintained the back end and the front end of the application. I also solved many issues related to the database.
+
+**Code-related significant issues:**
+- Profile Page GET API [#285](https://github.com/bounswe/bounswe2023group9/issues/285)
+- Home Page GET API [#286](https://github.com/bounswe/bounswe2023group9/issues/286)
+- Dockerfile should be created [#339](https://github.com/bounswe/bounswe2023group9/issues/339)
+- BE - Implementation of GET APIs for Workspace page [#450](https://github.com/bounswe/bounswe2023group9/issues/450)
+- Workspace APIs bug fix [#497](https://github.com/bounswe/bounswe2023group9/issues/497)
+- BE - Latest, Trending and For You additions for search [#576](https://github.com/bounswe/bounswe2023group9/issues/576)
+- BE - Implementation of Swagger UI for API documentation [#578](https://github.com/bounswe/bounswe2023group9/issues/578)
+
+
+**Management-related significant issues:**
+- Review of the RAM table [#262](https://github.com/bounswe/bounswe2023group9/issues/262)
+- Review of the Project Plan [#252](https://github.com/bounswe/bounswe2023group9/issues/252)
+- A Responsibility Assignment Matrix (RAM) will be prepared [#246](https://github.com/bounswe/bounswe2023group9/issues/246)
+- A project plan wiki page will be published [#244](https://github.com/bounswe/bounswe2023group9/issues/244)
+
+**Pull requests:**
+- Workspace backend bug fix [#498](https://github.com/bounswe/bounswe2023group9/pull/498)
+- Profile Page GET API [#312](https://github.com/bounswe/bounswe2023group9/pull/312)
+- Backend Home Page GET API implementation [#316](https://github.com/bounswe/bounswe2023group9/pull/316)
+- Security Update [#587](https://github.com/bounswe/bounswe2023group9/pull/587)
+- Workspace GET APIs [#459](https://github.com/bounswe/bounswe2023group9/pull/459)
+- Workspace API Enhancement [#621](https://github.com/bounswe/bounswe2023group9/pull/621)
+- Workspace Bug Fix [#657](https://github.com/bounswe/bounswe2023group9/pull/657)
+- Related Nodes API implemented [#687](https://github.com/bounswe/bounswe2023group9/pull/687)
+- Workspace Bug Fix [#697](https://github.com/bounswe/bounswe2023group9/pull/697)
+- Reset Workspace State API [#701](https://github.com/bounswe/bounswe2023group9/pull/701)
+- Fix of Several Bugs [#709](https://github.com/bounswe/bounswe2023group9/pull/709)
+- user semantic tag add/remove implemented [#711](https://github.com/bounswe/bounswe2023group9/pull/711)
+- Reviews:
+  - fix annotation target selector start error [#725](https://github.com/bounswe/bounswe2023group9/pull/725)
+  - Setup instructions [#719](https://github.com/bounswe/bounswe2023group9/pull/719)
+  - Update hide check[#706](https://github.com/bounswe/bounswe2023group9/pull/706)
+  - Review Request Notification Update [#703](https://github.com/bounswe/bounswe2023group9/pull/703)
+  - Implementation of E-Mail Notification Triggers [#692](https://github.com/bounswe/bounswe2023group9/pull/692)
+  - Implement delete [#691](https://github.com/bounswe/bounswe2023group9/pull/691)
+  - Semantic tag post api and remove workspace tag put api [#673](https://github.com/bounswe/bounswe2023group9/pull/673)
+  - Implement disproof functionality[#670](https://github.com/bounswe/bounswe2023group9/pull/670)
+  - Get annotation update [#669](https://github.com/bounswe/bounswe2023group9/pull/669)
+  - Update update_content_status [#668](https://github.com/bounswe/bounswe2023group9/pull/668)
+  - Backend bugfix[#640](https://github.com/bounswe/bounswe2023group9/pull/640)
+  - Implement user conversion [#625](https://github.com/bounswe/bounswe2023group9/pull/625)
+  - E-Mail Notification Implementation[#623](https://github.com/bounswe/bounswe2023group9/pull/623)
+  - Implement Admin API [#589](https://github.com/bounswe/bounswe2023group9/pull/589)
+  - Enhance requests[#586](https://github.com/bounswe/bounswe2023group9/pull/586)
+
+**Unit Tests:**
+- Workspace GET APIs [#459](https://github.com/bounswe/bounswe2023group9/pull/459)
+- Search and Profile GET API Update [#417](https://github.com/bounswe/bounswe2023group9/pull/417)
+- Contributor GET API implementation [#362](https://github.com/bounswe/bounswe2023group9/pull/362)
+- Profile Page GET API Update[#336](https://github.com/bounswe/bounswe2023group9/pull/336)
+- Backend Home Page GET API implementation [#316](https://github.com/bounswe/bounswe2023group9/pull/316)
+- Profile Page GET API [#312](https://github.com/bounswe/bounswe2023group9/pull/312)
+
+
+**Additional information:**
+Self-Reflection: I should have written more tests. I stopped writing them entirely at some point. I thought they were not significant since I was already checking everything using Postman before each commit. I realized later that they are very important to make sure that everything functions correctly in the long run. This did not create a big problem overall, but there were several bugs that could have been prevented if I wrote the tests for them.
+
+
 -----
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
