@@ -1,7 +1,7 @@
 Cmpe451 2023 - Final Project Deliverables
 
-### Video Link
-https://drive.google.com/drive/folders/19cJjTXpYUrv4onLyVnvAxpwDbQdP1dSB?usp=sharing
+### Maximum of 5 minutes video of your system being used with a good scenario. Must include both web and mobile UIs. This can be a simple screencast or a video on youtube or vimeo.
+
 
 ### Executive summary
 
@@ -20,6 +20,10 @@ Reviewers can see the list of workspaces that they already accepted to review an
 Another type of user is admin. An Admin can hide questions and theorems if he/she finds it inappropriate. The admin also can ban users. Finally, the reviewers are selected by admin. If the admin finds a reviewer inadequate, he/she can unrank a reviewer to contributor. 
 
 ### Final release notes
+
+Web Link : http://13.51.205.39/
+Back-End URL: http://13.51.55.11:8000/
+Annotation Service URL: http://13.51.55.11:8001/
 
 Almost all of the desired functionality is implemented as one can see in the software requirements status table. Some known errors/bugs:
 - References/Citations are not updated upon creation of a node.
