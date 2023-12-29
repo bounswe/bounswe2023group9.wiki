@@ -144,7 +144,7 @@ We first designed the login and signup pages and implemented the necessary API f
 | [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz) | | 
 | [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Ali-Mert-Geben) | | 
 | [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan) | | 
-| [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla) | | 
+| [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla)| I am a member of the frontend team. I mostly worked on the design and the implementation of the user interfaces for both mobile and web. I wrote several providers to make user interfaces functional. Screens that I had a significant contribution to are node details page and workspaces page. I also wrote some widgets to be used in other pages. I made research on ORCID authentication process. | 
 | [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere) | |  
 | [Omer Faruk Unal](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-Faruk-%C3%9Cnal) | | 
 | [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin) | | 
