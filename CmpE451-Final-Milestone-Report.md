@@ -165,9 +165,150 @@ A Summary of work performed by each team member (in tabular format) Status of th
 
 We prepared an API documentation using Swagger/OpenAPI. You can find it [here](http://13.51.55.11:8000/api/docs/)
 You can also find several examples in the documentation. Most of the functions have at least one example in them (not all, unfortunately). We added several examples to some of the most crucial API calls like get_node and search. All of the required parameters should be included in the documentation as well. PLEASE don't forget to add the Authorization token if you wish to use the API functions that require authentication (All POST/PUT/DELETE functions and some of the GET functions).
+
 ### User Interface / User Experience
-For each user of your user interface designs, provide the relevant links to the source code in your project repository
-Provide screenshots with meaningful content for the Web and Mobile user interfaces you have implemented.
+**Source Code**
+* [Home Page](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/home_page)
+* [Workspaces Page](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/workspace_page)
+* [Node Details Page](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/node_details_page)
+* [Relations Page](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/graph_page)
+* [Sign-In, Sign-up Screens](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/auth_screens)
+* [Profile Page
+](https://github.com/bounswe/bounswe2023group9/tree/main/project/FrontEnd/collaborative_science_platform/lib/screens/profile_page)
+
+**Screenshots** 
+
+Home page and relations page are same for all user types.
+
+### Mobile
+**Home Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/54028102-43be-4c95-b91f-35a621ce0c8a" width="300">
+
+**Relations Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/6732715a-e44b-4889-aa18-ca4449663980" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/37b6cdbe-5fa5-4e65-89ce-109aeea526b3" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/be022b34-0481-439a-b40a-473202321659" width="300">
+
+### Web
+**Home Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/7ea2b91f-4951-4cbe-a8be-0c0869a388f0)
+**Relations Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/b07bf178-0861-4e14-9042-8d175552ccb7)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/6c3cfd53-ecd9-4acd-b7c7-691eb91f2afb)
+
+
+## Guest User
+### Mobile
+|Workspaces Screen | Node Details|Profile Screen|
+|---|---|---|
+|<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/ae74d069-1641-48dd-85b3-825a45757f3c" width="300"> | <img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/93609dfd-cd0c-4d1a-a70c-3eb507bfc79e" width="300">|<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/4a97f6de-9a2d-4564-a019-bf0029dfd582" width="300">|
+
+| Sign In Screen |Sign Up Screen|
+|---|---|
+|<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/2e65848a-7ade-4b53-8bf4-8db3d13c50bd" width="300">| <img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/0964f9a0-4d49-4a7b-9737-bc389e362dd2" width="300">| 
+
+### Web
+
+**Workspaces Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/65d90924-6c9a-4378-be3d-aa20ff84c196)
+**Node Details**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/0f16067d-2157-4199-9474-624f8909f3c8)
+**Sign In Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/2cff10d9-d916-40a7-8931-4b2042514670)
+**Sign Up Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/2f28a221-d2c7-4c59-9392-4505bcb0cd68)
+
+***
+
+## Basic User
+### Mobile
+|Workspaces Screen | Node Details |Profile Screen|
+|---|---|---|
+|<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/4798d52e-8626-415e-a1f9-65f006a475b2" width="300"> | <img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/93609dfd-cd0c-4d1a-a70c-3eb507bfc79e" width="300">|<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/5781053b-fe82-4547-947b-f70c7ef135f8" width="300">|
+
+### Web
+**Workspaces Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/2fc53308-05a1-41cf-9b65-0df82c36276a)
+**Node Details**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/0f16067d-2157-4199-9474-624f8909f3c8)
+**Profile Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/151a0679-b1cc-4bc2-a2c4-04ec718845dc)
+***
+
+## Contributor
+### Mobile
+
+**Workspaces Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/72391eec-0192-4194-a9c0-e0b79155f66d" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/fb019c31-1487-4ac3-9be9-2e68d13685a7" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/d688889c-a0a0-47d0-8349-f1e1478658e2" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/e9f9678c-1c86-48af-b24c-028f9f4a9467" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/a49e37f3-7d0d-467a-96a4-902b2ee31be9" width="300">
+
+**Node Details**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/a7725644-3456-46a5-974a-5254905db0ac" width="300">
+
+**Profile Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/0accf956-2035-4e72-b2ea-f8e1e76c1d01" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/84565e94-4d52-4078-8aa3-b96e52abf306" width="300">
+
+### Web
+**Workspaces Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/557c5f9a-a26a-4b4c-a038-5a6f8376cc69)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/d8baf25c-2885-4fee-81c3-926f7c79bad0)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/3b2faf1a-5488-4031-8631-7f553bc96dc8)
+
+**Node Details**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/1655a497-7c9a-4fbb-aff1-7103bb965e04)
+
+**Profile Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/7528c9da-7b7a-4ded-ba99-7de7dfd02964)
+
+***
+
+## Reviewer
+Reviewers see the same screens with contributors except the workspaces page.
+### Mobile
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/f3923646-0338-43da-9ef8-cf67c5120c66" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/27c2754c-3375-43d6-ad8b-d825a95e7252" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/66e43492-0d7a-4620-aed3-76020e06d0dd" width="300">
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/5d0da824-da18-466d-b16b-769fa58b84d7" width="300">
+
+### Web
+**Workspaces Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/95f0f472-b7ed-4c82-a587-e8069224dd8b)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/ef0e29e6-56e7-479d-bb00-65d10dbe9b95)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/1b877190-1a08-4f65-82d3-4f0e13fbb8dc)
+
+***
+## Admin
+### Mobile
+**Workspaces Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/27af590c-93c6-4981-a0cd-c044643053b5" width="300">
+
+**Node Details Screen**
+
+<img src="https://github.com/bounswe/bounswe2023group9/assets/111250696/ea467386-bed3-4083-804f-382ede724dd2" width="300">
+
+### Web
+**Workspaces Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/113efc73-eea1-4d5c-a890-727347ba3d84)
+
+**Node Details Screen**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/c53e86eb-12a3-460e-b2de-d840fc4fed87)
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/f852dee4-a548-4971-967a-6222a8a1fb54)
+
+**Profile Screen of Other Users**
+![image](https://github.com/bounswe/bounswe2023group9/assets/111250696/6b579493-9a48-4e94-9dce-215c7e7f119c)
+
+
 ### Annotations
 * Describe the status of annotations in your project
 * Which parts of the standards you used in your implementation.
