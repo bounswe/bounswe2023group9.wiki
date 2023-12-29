@@ -2,14 +2,16 @@ Cmpe451 2023 - Final Project Deliverables
 
 ### Maximum of 5 minutes video of your system being used with a good scenario. Must include both web and mobile UIs. This can be a simple screencast or a video on youtube or vimeo.
 
+
+
 ### Executive summary
-Provide a summary of your project status in terms of requirements. Create a table for the status of all deliverables
+Provide a summary of your project status in terms of requirements. Create a table for the status of all deliverables:
 
 All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems. He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. After everything is done, a contributor can finalize his/her workspace and send it to reviewers. 
 
 
-### Software Requirements Status
 
+### Software Requirements Status
 
 
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
@@ -99,27 +101,32 @@ All types of users (guests, basic users, contributors, reviewers, admin) are imp
 |2.4.1 |User passwords shall be stored as hashed in the database. | Completed | |
 
 
-
-
 ### Final release notes
+
+
 ### Management
 Describe any changes your team has executed based on experiences from previous milestones to improve your development process:
-
-1. We connected the frontend to backend cumulatively.
-2. The frontend and backend teams worked more collaboratively. 
-
 Describe the impact of any changes, be specific:
 
 1. In the last milestone we couldn't present the workspace page because the task of connecting the frontend to backend was left to the last day. Unfortunately, the task couldn't be completed due of the lack of some features in the frontend, such as not providing ids of references in the add reference pop up, and many conflicts in the git. In this milestone, we cumulatively connected the frontend to backend instead of leaving it to the last day. 
 
 2. The frontend and the backend team have usually worked separately up to the second milestone. In the last couple of weeks, This was not the case. We worked more interactively and solved the bugs and errors more quickly. As a result, our progress was much faster. 
 
+3. In the weeks before the second milestone, The number of people that worked on the same files was usually more than one. AS a result, many conflicts had to be resolved to combine the work of different people. After the second milestone, We assigned tasks more individually. Each person was responsible of a part/file of the platform/repository. Hence, the number conflicts decreased.
 
-Provide reflections related to your Final Milestone Demo including
-lessons learned
-Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons.
-Progress based on teamwork
-A Summary of work performed by each team member (in tabular format) Status of the requirements
+Provide reflections related to your Final Milestone Demo including lessons learned:
+
+Our final demo was not as good as we expected. Some bugs that hadn't been handled caused problem during the demo. We couldn't show the full functionality of our platform in the given time. It would have been better to spend more time fixing the bugs before the demo. 
+
+We also think that it was not a good idea to start explaining the platform starting from the admin features. Instead, we should have made a brief introduction to our platform. Our main product customer was familiar to our platform; therefore, we didn't think it was necessary to explain what a workspace, an entry is etc. However, there were some people in the audience who had no idea about our platform. As a result, they didn't understand some concepts and the purpose of our scientific collaboration platform in the beginning of the demo. 
+
+
+Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons:
+
+Progress based on teamwork:
+
+A Summary of work performed by each team member (in tabular format) Status of the requirements:
+
     
 
 
