@@ -29,7 +29,7 @@ Reviewers can see the list of workspaces that they already accepted to review an
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
 | ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
 |1.1.1.1.1 | Guests shall be able to view the nodes and their references. | Completed | |
-|1.1.1.1.2 | Guests shall be able to view the contributors and reviewers of the nodes. | Completed | |
+|1.1.1.1.2 | Guests shall be able to view the contributors and reviewers of the nodes. | 50% Completed | We decided not to display reviewers of the nodes publicly|
 |1.1.1.1.3 | Guests shall be able to view the questions, answers, semantic tags, and public annotations of each node. | Completed | |
 |1.1.1.1.4 | Guests shall be able to sign-up. | Completed | |
 |1.1.1.2.1 | Basic users shall be able to ask questions about a node and have the option to choose whether their identity become public or anonymous when asking a question. | Completed | |
@@ -41,9 +41,9 @@ Reviewers can see the list of workspaces that they already accepted to review an
 |1.1.1.3.3 | Contributors shall be able to be notified via email . | Completed | |
 |1.1.1.3.3.4 |Contributors shall be able to be notified via email when another contributor sends a collaboration request. | Completed | |
 |1.1.1.3.3.5 |Contributors shall be able to be notified via email when a user asks a question about his/her node. | Completed | |
-|1.1.1.3.4 |Contributors shall be able to add annotations that will be public after creating a node from the workspace to the workspaces they create before the reviewing process. | Completed | |
+|1.1.1.3.4 |Contributors shall be able to add annotations that will be public after creating a node from the workspace to the workspaces they create before the reviewing process. | 80% Completed | Contributors cannot add annotations to workspaces |
 |1.1.1.3.5 |Contributors shall be able to issue an objection against a node. | Completed | |
-|1.1.1.3.6  | Contributors shall be able to link external scientific materials to support his/her claim/node. | Completed | |
+|1.1.1.3.6  | Contributors shall be able to link external scientific materials to support his/her claim/node. | Not Done | Contributors may add external links directly to the entries. |
 |1.1.1.3.7  |Contributors shall be able to track the progress of their workspace and edit the entries. | Completed | |
 |1.1.1.3.8  | Contributors shall be able to perform the same actions as basic users. | Completed | |
 |1.1.1.3.9 | Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.| Completed | |
