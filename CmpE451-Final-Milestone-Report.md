@@ -797,6 +797,34 @@ I have participated to weekly meetings, participated to discussions and workload
 * [Question answer pages](https://github.com/bounswe/bounswe2023group9/pull/632)
 
 
+## Member: Leyla Yayladere
+
+**Responsibilities:** I am part of the front-end team, tasked with designing and implementing responsive, reliable, and user-friendly interfaces. My responsibilities also include reviewing team members' work, actively engage in project meetings, and contribute to project discussions and progress documentation.
+
+**Main contributions:** I contributed to annotation implementation which was problematic with LaTeX rendering. I connected the frontend of annotation mechanism logic to backend for POST, GET, and DELETE APIs. Additionally, I always commented or reviewed PR requests that involved changes to the code I was familiar with.
+
+**Code-related significant issues:**
+- FE - Annotation Implementation [#565](https://github.com/bounswe/bounswe2023group9/issues/565)
+- FE - Annotation Provider [#649](https://github.com/bounswe/bounswe2023group9/issues/649)
+- Bug - Multiple Latex Proofs, shown as blank [#635](https://github.com/bounswe/bounswe2023group9/issues/635)
+
+**Management-related significant issues:**
+- Milestone Scenario [#653](https://github.com/bounswe/bounswe2023group9/issues/653)
+- FE - Test of Everything [#652](https://github.com/bounswe/bounswe2023group9/issues/652)
+
+**Pull requests:**
+- Provider for GET, POST, and DELETE annotations, integrity with frontend's annotation mechanism [#688](https://github.com/bounswe/bounswe2023group9/pull/688)
+- bug fix for showing multiple proofs [#686](https://github.com/bounswe/bounswe2023group9/pull/686)
+- Reviews:
+  - Node view semantic tags [#713](https://github.com/bounswe/bounswe2023group9/pull/713)
+  - 596 fe add review feature to workspace page [#644](https://github.com/bounswe/bounswe2023group9/pull/644)
+  - Create workspace from a node [#642](https://github.com/bounswe/bounswe2023group9/pull/642)
+  - FE Annotation Implementation [#634](https://github.com/bounswe/bounswe2023group9/pull/634)
+  - Admin features frontend [#629](https://github.com/bounswe/bounswe2023group9/pull/629)
+
+**Additional information:**
+I helped cleaning the database by removing dummy/test data and creating various meaningful data for users, theorems & proofs, semantic tags, and annotations to show our platform to customer more efficiently before preparing scenario and presentation. 
+
 -----
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
