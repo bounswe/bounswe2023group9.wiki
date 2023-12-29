@@ -10,24 +10,93 @@ All types of users (guests, basic users, contributors, reviewers, admin) are imp
 
 ### Software Requirements Status
 
+
+
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
-| ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |                                               |
+| ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
 |1.1.1.1.1 | Guests shall be able to view the nodes and their references. | Completed | |
 |1.1.1.1.2 | Guests shall be able to view the contributors and reviewers of the nodes. | Completed | |
 |1.1.1.1.3 | Guests shall be able to view the questions, answers, semantic tags, and public annotations of each node. | Completed | |
 |1.1.1.1.4 | Guests shall be able to sign-up. | Completed | |
 |1.1.1.2.1 | Basic users shall be able to ask questions about a node and have the option to choose whether their identity become public or anonymous when asking a question. | Completed | |
 |1.1.1.2.2 | Basic users shall be able to create private annotations for a node. | Completed | |
-|1.1.1.2.3 | Basic users shall be able to be notified via email when their questions are replied.
- | Completed | |
+|1.1.1.2.3 | Basic users shall be able to be notified via email when their questions are replied. | Completed | |
 |1.1.1.2.4 | Basic users shall be able to perform the same actions as guests except sign-up. | Completed | |
 |1.1.1.3.1 | Contributors shall be able to create workspaces. | Completed | |
 |1.1.1.3.2 | Contributors shall be able to reference their workspaces from existing nodes. | Completed | |
 |1.1.1.3.3 | Contributors shall be able to be notified via email . | Completed | |
-|1.1.1.3.3.1 | Contributors shall be able to be notified via email when a node which he/she contributed is referenced by another contributor. | Completed | |
-| |  | Completed | |
-| |  | Completed | |
-| |  | Completed | |
+|1.1.1.3.3.4 |Contributors shall be able to be notified via email when another contributor sends a collaboration request. | Completed | |
+|1.1.1.3.3.5 |Contributors shall be able to be notified via email when a user asks a question about his/her node. | Completed | |
+|1.1.1.3.4 |Contributors shall be able to add annotations that will be public after creating a node from the workspace to the workspaces they create before the reviewing process. | Completed | |
+|1.1.1.3.5 |Contributors shall be able to issue an objection against a node. | Completed | |
+|1.1.1.3.6  | Contributors shall be able to link external scientific materials to support his/her claim/node. | Completed | |
+|1.1.1.3.7  |Contributors shall be able to track the progress of their workspace and edit the entries. | Completed | |
+|1.1.1.3.8  | Contributors shall be able to perform the same actions as basic users. | Completed | |
+|1.1.1.3.9 | Contributors shall be able to send their workspaces to review which is further to be added to the graph as a node.| Completed | |
+|1.1.1.3.10 |Contributors shall be able to add semantic tags to their workspaces. | Completed | |
+|1.1.1.4.1 |Reviewers shall be able to accept or reject the workspaces which are submitted by contributors | Completed | |
+|1.1.1.4.2 |Reviewers shall be able to accept or reject the objections issued by contributors. | Completed | |
+|1.1.1.4.3 |  Reviewers shall be able to add comments to entries regarding to the review process.| Completed | |
+|1.1.1.4.4  |Reviewers shall be able to perform the same actions as contributors. | Completed | |
+|1.1.1.5.1 | Admins shall be able to remove (hide) nodes. | Completed | |
+|1.1.1.5.2 | Admins shall be able to ban user accounts. | Completed | |
+|1.1.1.5.3 |Admins shall be able to remove (hide) questions. | Completed | |
+|1.1.1.5.4  |Admins shall be able to remove (hide) answers. | Completed | |
+|1.1.1.5.5  | Admins shall be able to choose which contributors can be reviewers.| Completed | |
+|1.1.1.5.6 |Admins shall be able to perform the same actions as basic users. | Completed | |
+|1.1.2.1 |Contributors shall be able to send a collaboration request to another contributor. | Completed | |
+|1.1.2.2 | Contributors shall be able to accept or reject a collaboration request.| Completed | |
+|1.1.2.3 | Contributors shall be able to see and contribute to the workspaces they collaborate.| Completed | |
+|1.1.2.4 |Contributors shall be able to reply asked questions about his/her nodes. | Completed | |
+|1.1.3.1  |Users shall provide their real names, e-mail addresses, and passwords to sign up. | Completed | |
+| 1.1.3.2|  E-mail addresses shall be unique.| Completed | |
+|1.1.3.3 |User passwords shall meet safety criteria | Completed | |
+|1.1.3.4 | E-mail addresses shall be confirmed. | Completed | |
+| 1.1.3.5|Basic users shall provide and confirm their ORCID-ID in order to be a contributor. | Completed | |
+|1.1.4.1 | Basic users shall be able to change their passwords. | Completed | |
+| 1.1.4.2 |Basic users shall have profile pages. | Completed | |
+|1.1.4.3 | Basic users shall be able to let their profile pages show their activity. | Completed | |
+| 1.1.4.4 | Guests shall be able to view other users' profile pages. | Completed | |
+| 1.1.4.5| Basic users shall be able to edit their own profile information.| Completed | |
+| 1.1.4.6| Basic users shall be able to turn on or off the email notifications.| Completed | |
+|1.2.1.1  |Nodes shall contain bits of knowledge that can represent a type of knowledge at any step in the scientific knowledge development process. | Completed | |
+|1.2.1.2  |Nodes shall be referenceable/linkable to other nodes. | Completed | |
+| 1.2.1.3 | Nodes shall have semantic tags regarding to their subjects.| Completed | |
+| 1.2.1.4 | Nodes shall have a questions/answers section.| Completed | |
+| 1.2.1.5 | Nodes shall be objectable by contributors.| Completed | |
+| 1.2.1.6 | Nodes shall have public annotations.| Completed | |
+| 1.2.1.7 | Nodes shall be created and published upon approval of a workspace.| Completed | |
+| 1.2.2.1 | The platform shall assign some number of randomly chosen related reviewers (according to semantic tags) for a node or objection. | Completed | |
+| 1.2.2.2 |The platfrom shall not allow contributors and reviewers to see each others' identities when a node or an objection is being reviewed. | Completed | |
+| 1.2.2.3 |The platform shall provide the contributors a report prepared by reviewers when a review process is rejected. | Completed | |
+| 1.2.2.4 | A reviewer cannot be assigned as a reviewer for his/her own workspace. | Completed | |
+| 1.2.2.5 |Workspaces' chosen first and final entries are sent to the reviewers to be reviewed. | Completed | |
+|1.2.3.1 |Questions shall be sorted either by date or by popularity. | Completed | |
+|1.2.3.2 |Questions shall be repliable by the contributors of the node. | Completed | |
+|1.2.4.1 |Public annotations should be visible to anyone. | Completed | |
+|1.2.4.2 |  Private annotations should be visible only to their creator.| Completed | |
+|1.2.5.1.1 | The platform shall allow users to search for users and nodes.| Completed | |
+|1.2.5.2.1 |Nodes shall be filtered by their semantic tags. | Completed | |
+|1.2.5.2.2 |Nodes shall be filtered by their contributors. | Completed | |
+|1.2.5.2.3 |Nodes shall be filtered by their reviewers. | Completed | |
+|1.2.5.3.1 | Nodes shall be sorted by their publish date.| Completed | |
+|1.2.5.3.2 |Nodes shall be sorted by their popularity. | Completed | |
+|1.2.5.3.2.1  |Nodes shall be sorted by their visits. | Completed | |
+| 1.2.5.3.2.2 |Nodes shall be sorted by their number of references. | Completed | |
+|1.2.7.1 |The platform shall visualize the graph. | Completed | |
+|1.2.8.1 |Email notifications shall include a message which contains information about the cause or reason behind it. | Completed | |
+| 1.2.8.2|Email notifications shall only be delivered to users who are directly concerned. | Completed | |
+| 1.2.8.3| Email notifications shall be sent immediately after the event that triggers them occurs.| Completed | |
+| 1.2.8.4| Email notifications should be sent only once. | Completed | |
+|1.2.9.1 |Workspaces shall let contributors add editable entries. | Completed | |
+|1.2.9.2 | Workspaces shall be collaborative via sending request to desired contributors.| Completed | |
+|1.2.9.3 |Workspaces shall have first and final entries chosen by the contributors before they are submitted for the review. | Completed | |
+|1.2.9.4 | Workspaces shall let referenced nodes to be cited in the current work. | Completed | |
+|1.2.9.5 |Workspaces shall be visible to only the contributors of the workspace. | Completed | |
+|2.1.1 |The system shall be available in the English language. | Completed | |
+|2.2.1 |Annotations shall be compliant with W3C annotation standards | Completed | |
+|2.3.1 |The system shall comply with the rules defined by GDPR and KVKK. | Completed | |
+|2.4.1 |User passwords shall be stored as hashed in the database. | Completed | |
 
 
 
