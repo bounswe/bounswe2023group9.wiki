@@ -8,6 +8,30 @@ Provide a summary of your project status in terms of requirements. Create a tabl
 All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems. He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. After everything is done, a contributor can finalize his/her workspace and send it to reviewers. 
 
 
+### Software Requirements Status
+
+| ID   | Name                                                                                                      | Status       | Notes                                                  |
+| ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |                                               |
+|1.1.1.1.1 | Guests shall be able to view the nodes and their references. | Completed | |
+|1.1.1.1.2 | Guests shall be able to view the contributors and reviewers of the nodes. | Completed | |
+|1.1.1.1.3 | Guests shall be able to view the questions, answers, semantic tags, and public annotations of each node. | Completed | |
+|1.1.1.1.4 | Guests shall be able to sign-up. | Completed | |
+|1.1.1.2.1 | Basic users shall be able to ask questions about a node and have the option to choose whether their identity become public or anonymous when asking a question. | Completed | |
+|1.1.1.2.2 | Basic users shall be able to create private annotations for a node. | Completed | |
+|1.1.1.2.3 | Basic users shall be able to be notified via email when their questions are replied.
+ | Completed | |
+|1.1.1.2.4 | Basic users shall be able to perform the same actions as guests except sign-up. | Completed | |
+|1.1.1.3.1 | Contributors shall be able to create workspaces. | Completed | |
+|1.1.1.3.2 | Contributors shall be able to reference their workspaces from existing nodes. | Completed | |
+|1.1.1.3.3 | Contributors shall be able to be notified via email . | Completed | |
+|1.1.1.3.3.1 | Contributors shall be able to be notified via email when a node which he/she contributed is referenced by another contributor. | Completed | |
+| |  | Completed | |
+| |  | Completed | |
+| |  | Completed | |
+
+
+
+
 ### Final release notes
 ### Management
 Describe any changes your team has executed based on experiences from previous milestones to improve your development process:
