@@ -335,6 +335,9 @@ Mock-ups can be found in the following links:
 
 #### Research
 #### Project plan
+
+Project plan can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan).
+
 #### Unit tests reports (the unit tests must be in the source code and implemented by the person who implemented the relevent code.)
 ```
 python manage.py test --verbosity=2
