@@ -661,6 +661,18 @@ Ran 5 tests in 20.276s
 OK
 Destroying test database for alias 'default' ('test_postgres')...
 ```
+
+## Software
+
+You can find the django database dump [here](https://github.com/bounswe/bounswe2023group9/files/13796102/data_dump.json).
+
+To load it run `python manage.py loaddata data_dump.json`
+
+Please do not run this when you are connected to the remote database.
+
+
+
+
 # Individual Contribution Reports
 
 ## Member: Ahmed Bera Pay
