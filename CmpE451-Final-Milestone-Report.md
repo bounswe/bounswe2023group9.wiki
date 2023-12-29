@@ -129,8 +129,19 @@ Progress based on teamwork:
 
 A Summary of work performed by each team member (in tabular format) Status of the requirements:
 
-    
-
+| Name | Work |
+| --------| ------------ | 
+| [Hakan Emre Aktas](https://github.com/bounswe/bounswe2023group9/wiki/Hakan-Emre-Aktas) | | 
+| [Ahmed Bera Pay](https://github.com/bounswe/bounswe2023group9/wiki/Ahmed-Bera-Pay) | 
+| [Ömer Şükrü Uyduran](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-%C5%9E%C3%BCkr%C3%BC-Uyduran) | | 
+| [Mehmet Süzer](https://github.com/bounswe/bounswe2023group9/wiki/Mehmet-S%C3%BCzer) | | 
+| [Ahmet Abdullah Susuz](https://github.com/bounswe/bounswe2023group9/wiki/Ahmet-Abdullah-Susuz) | | 
+| [Ali Mert Geben](https://github.com/bounswe/bounswe2023group9/wiki/Ali-Mert-Geben) | | 
+| [Arda Arslan](https://github.com/bounswe/bounswe2023group9/wiki/Arda-Arslan) | | 
+| [Zülal Molla](https://github.com/bounswe/bounswe2023group9/wiki/Z%C3%BClal-Molla) | | 
+| [Leyla Yayladere](https://github.com/bounswe/bounswe2023group9/wiki/Leyla-Yayladere) | |  
+| [Omer Faruk Unal](https://github.com/bounswe/bounswe2023group9/wiki/%C3%96mer-Faruk-%C3%9Cnal) | | 
+| [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin) | | 
 
 
 
