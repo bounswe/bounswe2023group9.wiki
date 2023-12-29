@@ -138,6 +138,7 @@ In addition, we spent most of the lab sessions discussing the requirements and g
 
 ## Progress based on teamwork:
 
+We first designed the login and signup pages and implemented the necessary API for them. Then, we started working on the general structure of the pages. After we selected a suitable design for it, we started implementing the home page. We added a search bar to search contributors and theorems, and we added a list view to list what was pulled from the database depending on the search filters. We also completed the general layout of the profile page. After the first milestone, We started working on the relations page, also known as 'graph' page. In this page, a user can see the references and citations of a theorem in a single page. After it was completed, the workspace page was our main concern. Since the most of the features related to our platform were about the workspace page, we spent several weeks working on the workspace page. some of the features are creating entries, rendering katex, sending collaboration request, referencing other theorems, sending to review, and accepting/rejecting review requests. In the last weeks before the final milestone, we added annotations and semantic tags. Finally, the platform was adjusted for the use cases of an admin.
 
 ### Hakan Emre Aktas
 
