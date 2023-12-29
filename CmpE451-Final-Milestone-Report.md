@@ -1,8 +1,5 @@
 Cmpe451 2023 - Final Project Deliverables
 
-### Maximum of 5 minutes video of your system being used with a good scenario. Must include both web and mobile UIs. This can be a simple screencast or a video on youtube or vimeo.
-
-
 ### Executive summary
 
 All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. 
@@ -326,11 +323,6 @@ Assure that the user and system manuals are correct by installing the applicatio
 # Project Artifacts
      
  ## Manuals
-User Manual: Instructions for how to use the system.
-System Manual: System requirements and installation instructions for the web and mobile application. Must include docker installation instructions.
-For the mobile application also provide instructions for use with an emulator.
- ### Mobile app Emulation
-
 
 ### Run Back End 
 o build a docker image, 
