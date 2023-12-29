@@ -1,7 +1,7 @@
 Cmpe451 2023 - Final Project Deliverables
 
-### Maximum of 5 minutes video of your system being used with a good scenario. Must include both web and mobile UIs. This can be a simple screencast or a video on youtube or vimeo.
-
+### Video Link
+https://drive.google.com/drive/folders/19cJjTXpYUrv4onLyVnvAxpwDbQdP1dSB?usp=sharing
 
 ### Executive summary
 
