@@ -340,7 +340,7 @@ Believing gained a good understanding of the fundamentals of annotations and the
 
 Project plan can be found [here](https://github.com/bounswe/bounswe2023group9/wiki/Project-Plan).
 
-#### Unit tests reports (the unit tests must be in the source code and implemented by the person who implemented the relevent code.)
+#### Unit tests reports
 ```
 python manage.py test --verbosity=2
 Found 69 test(s).
