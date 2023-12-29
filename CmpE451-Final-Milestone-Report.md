@@ -1034,17 +1034,3 @@ I helped cleaning the database by removing dummy/test data and creating various 
 Self-Reflection: I should have written more tests. I stopped writing them entirely at some point. I thought they were not significant since I was already checking everything using Postman before each commit. I realized later that they are very important to make sure that everything functions correctly in the long run. This did not create a big problem overall, but there were several bugs that could have been prevented if I wrote the tests for them.
 
 
------
-* The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
- 
- #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
-* a. Member: Info about myself (name, group), Subgroup if applicable (such as backend, frontend, android)
-* b. Responsibilities: Overall description of the responsibilities that are assigned to me
-* c. Main contributions: Overall description of my contributions to the project until Customer Milestone Presentation
-* Code related significant issues: My issues that contribute to the code base demonstrated during the demo
-    * Management related significant issues: My issues that contribute to the management of our software project
-    * Note that only the most-significant ones, we track all your issues separately.
-* d. Pull requests: My pull requests
-* e. Unit Tests: All unit tests that you have personally written for your project since the beginning of the project.
-* f. Additional information: Further relevant information related to my contributions (optional)
-
