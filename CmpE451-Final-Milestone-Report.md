@@ -289,6 +289,34 @@ I collaborated with Ömer Şükrü on the reorganization of the project plan.
 
 
 
+## Member: Mehmet Süzer
+
+**Responsibilities:** I was a member of the frontend team. My main responsibilities were designing pages and connecting the frontend to the backend by writing providers. I created some custom widgets such as the app button so that all pages of the platform looks similar. I was also responsible for fixing bugs related to render overflow. 
+
+**Main contributions:** Since we used Flutter for both web and mobile, I contributed to both web and mobile designs. I mainly worked on the designs of the login, signup, home, relations, and workspace pages. I also implemented some custom widget which are usable in different parts of the platform. I solved many render overflow bugs. I also wrote some providers to connect the frontend to the backend. I worked a lot to make both mobile and web design to be similar.
+
+**Code-related significant issues:**
+* [Add Semantic Tags](https://github.com/bounswe/bounswe2023group9/issues/648)
+* [Review Feature of Workspaces](https://github.com/bounswe/bounswe2023group9/issues/596)
+* [New Features in Workspace](https://github.com/bounswe/bounswe2023group9/issues/566)
+
+**Management-related significant issues:**
+*
+
+**Pull requests:**
+
+**Created:**
+* [New Features in Workspace](https://github.com/bounswe/bounswe2023group9/pull/588)
+* [Bug Fix, Latex for Entries, Message in Collaboration Request, and So on](https://github.com/bounswe/bounswe2023group9/pull/610)
+* [Semantic Tags in workspace](https://github.com/bounswe/bounswe2023group9/pull/698)
+* [Semantic Tags in Profile](https://github.com/bounswe/bounswe2023group9/pull/723)
+
+**Reviewed:** 
+* [Update Collaboration Request](https://github.com/bounswe/bounswe2023group9/pull/696)
+* [Update in Workspace Provider](https://github.com/bounswe/bounswe2023group9/pull/584)
+
+**Additional information:**
+I reported some of the bugs related to backend to Hakan Aktaş. After they are fixed, I updated the relevant parts in the frontend.
 
 
 
