@@ -167,6 +167,9 @@ A Summary of work performed by each team member (in tabular format) Status of th
 
  Provide progress according to requirements, being either not started, in progress, or completed
 ### API Endpoints
+
+[API Documentation](http://13.51.55.11:8000/api/docs/)
+
 We prepared an API documentation using Swagger/OpenAPI. You can find it [here](http://13.51.55.11:8000/api/docs/)
 You can also find several examples in the documentation. Most of the functions have at least one example in them (not all, unfortunately). We added several examples to some of the most crucial API calls like get_node and search. All of the required parameters should be included in the documentation as well. PLEASE don't forget to add the Authorization token if you wish to use the API functions that require authentication (All POST/PUT/DELETE functions and some of the GET functions).
 ### User Interface / User Experience
