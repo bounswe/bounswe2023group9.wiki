@@ -594,6 +594,30 @@ I also added new features to my teammates' screens and fixed lots of bugs. In th
  I made research on ORCID authentication.[FE - Research on authentication with ORCID](https://github.com/bounswe/bounswe2023group9/issues/568)
 
 
+## Member: Arda Arslan
+
+**Responsibilities:** In the final episode of our project development, my main responsibility was to implement some of the missing functionalities in the back-end program,in order to fulfill requirements of the project.
+
+**Main contributions:** I've introduced necessary urls to enlarge our api and provided views to propagate necessary actions query to the endpoint necessitates. Communication with front-end team was important to establish desired communication between front and back-end programs which in turn made us create adjustment issues to fine tune the responses the way front-end team wants.
+
+**Code-related significant issues:**
+- Create Question API Endpoint [#569](https://github.com/bounswe/bounswe2023group9/issues/569)
+- Answer Question API Endpoint [#570](https://github.com/bounswe/bounswe2023group9/issues/570)
+- Create Question API - Modification [#593](https://github.com/bounswe/bounswe2023group9/issues/593)
+- Node GET API Update [#599](https://github.com/bounswe/bounswe2023group9/issues/599)
+- ORCID Integration [#607](https://github.com/bounswe/bounswe2023group9/issues/607)
+- API Update for Filtering [#608](https://github.com/bounswe/bounswe2023group9/issues/608)
+
+**Management-related significant issues:**
+I have participated to weekly meetings, participated to discussions and workload distribution.
+
+**Pull requests:**
+- Creating and Answering Question API Implementation [#582](https://github.com/bounswe/bounswe2023group9/pull/582)
+- Created QuestionID is returned after creation. [#594](https://github.com/bounswe/bounswe2023group9/pull/594)
+- 'id' added to NodeViewQuestionSerializer [#617](https://github.com/bounswe/bounswe2023group9/pull/617)
+- orcid introduced. [#626](https://github.com/bounswe/bounswe2023group9/pull/626)
+- User can add SM Tag [#627](https://github.com/bounswe/bounswe2023group9/pull/627)
+
 * The individual milestone report must include your personal contributions through the project. Provide this information in a manner that is consistent with software engineering concepts and references to your work. Such work includes all activities related to the development of software as well as the management of the development process.
  
  #### While preparing your individual report, provide the necessary hyperlinks and references to your work on GitHub.
