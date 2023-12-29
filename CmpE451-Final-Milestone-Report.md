@@ -43,9 +43,6 @@ After each milestone, we gave a week break to the project. As a result we lost 2
 
 In addition, we spent most of the lab sessions discussing the requirements and general features of the application. We believe those discussions were productive, but because of those long discussions we usually had little to no time to discuss API development between the front-end and back-end teams. This caused a lot of confusion and error during the development process.
 
-
-
-
 ### Software Requirements Status
 
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
@@ -134,19 +131,13 @@ In addition, we spent most of the lab sessions discussing the requirements and g
 |2.3.1 |The system shall comply with the rules defined by GDPR and KVKK. | Completed | |
 |2.4.1 |User passwords shall be stored as hashed in the database. | Completed | |
 
-
-
-## Progress based on teamwork:
+## Progress Based on Teamwork
 
 We first designed the login and signup pages and implemented the necessary API for them. Then, we started working on the general structure of the pages. After we selected a suitable design for it, we started implementing the home page. We added a search bar to search contributors and theorems, and we added a list view to list what was pulled from the database depending on the search filters. We also completed the general layout of the profile page. After the first milestone, We started working on the relations page, also known as 'graph' page. In this page, a user can see the references and citations of a theorem in a single page. After it was completed, the workspace page was our main concern. Since the most of the features related to our platform were about the workspace page, we spent several weeks working on the workspace page. some of the features are creating entries, rendering katex, sending collaboration request, referencing other theorems, sending to review, and accepting/rejecting review requests. In the last weeks before the final milestone, we added annotations and semantic tags. Finally, the platform was adjusted for the use cases of an admin.
 
 ### Hakan Emre Aktas
 
 As a member of the backend team, I have implemented several API endpoints with their tests and documentation. I tried to be as active as possible in the discussions we had during the weekly meetings on implementation, requirements, and design. I also maintained the database and made sure all the changes made in the implementation were reflected in the database. Furthermore, I was responsible for the DevOps of both the front-end and the back-end of the application.
-
-
-
-A Summary of work performed by each team member (in tabular format) Status of the requirements:
 
 | Name | Work |
 | --------| ------------ | 
@@ -163,9 +154,6 @@ A Summary of work performed by each team member (in tabular format) Status of th
 | [Bengisu Kübra Takkin](https://github.com/bounswe/bounswe2022group3/wiki/Bengisu-Takkin) | | 
 
 
-
-
- Provide progress according to requirements, being either not started, in progress, or completed
 ### API Endpoints
 
 [API Documentation](http://13.51.55.11:8000/api/docs/)
