@@ -353,7 +353,6 @@ Ran 69 tests in 341.458s
 OK
 Destroying test database for alias 'default' ('test_postgres')...
 ```
-### Individual Milestone Report
 
 # Individual Contribution Reports
 
@@ -433,7 +432,8 @@ I collaborated with Ömer Şükrü on the reorganization of the project plan.
 * [New Features in Workspace](https://github.com/bounswe/bounswe2023group9/issues/566)
 
 **Management-related significant issues:**
-*
+* [Executive Summary](https://github.com/bounswe/bounswe2023group9/issues/733)
+* [Management](https://github.com/bounswe/bounswe2023group9/issues/734)
 
 **Pull requests:**
 
