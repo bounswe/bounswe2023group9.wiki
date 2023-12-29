@@ -135,7 +135,9 @@ We also think that it was not a good idea to start explaining the platform start
 
 Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons:
 
-After each milestone, we gave a week break to the project. As a result we lost 2 weeks in total. We could have spend this time solving the bugs we encountered up to that time. In addition, weekly tasks were usually completed in a hurry on Sunday and Monday evenings, which resulted in poor works. The weekly tasks could have been completed in a much more controlled way. As discussed above, the task of connecting the frontend to the backend could have been done cumulatively from the beginning of the project. 
+After each milestone, we gave a week break to the project. As a result we lost 2 weeks in total. We could have spend this time solving the bugs we encountered up to that time. In addition, weekly tasks were usually completed in a hurry on Sunday and Monday evenings, which resulted in poor works. The weekly tasks could have been completed in a much more controlled way. As discussed above, the task of connecting the front end to the back end could have been done cumulatively from the beginning of the project. 
+
+In addition, we spent most of the lab sessions discussing the requirements and general features of the application. We believe those discussions were productive, but because of those long discussions we usually had little to no time to discuss API development between the front-end and back-end teams. This caused a lot of confusion and error during the development process.
 
 Progress based on teamwork:
 
