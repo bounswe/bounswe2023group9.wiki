@@ -3,15 +3,13 @@ Cmpe451 2023 - Final Project Deliverables
 ### Maximum of 5 minutes video of your system being used with a good scenario. Must include both web and mobile UIs. This can be a simple screencast or a video on youtube or vimeo.
 
 
-
 ### Executive summary
-Provide a summary of your project status in terms of requirements. Create a table for the status of all deliverables:
 
 All types of users (guests, basic users, contributors, reviewers, admin) are implemented. A non-authorized user (guest) can search for theorems in our platform. In order to ask question, add annotation, and get notified via email, the guest must signup, login, and become a basic user. All these pages ready to use. We care our users' privacy and security. Therefore, a guest must have a strong password which meets our password criteria and accept our privacy policy to become a member of our platform. Otherwise, the guest cannot signup. 
 
 Once the guest becomes a basic user, he/she can ask questions about theorems and get notified via email. A basic user can become a contributor by entering his/her ORCID ID. 
 
-Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems.He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. He/she can edit existing entries. Entries can be labeled as claim or proof. In addition, entries can be labeled as disproof if the workspace created from another node. A workspace can have exactly one claim (theorem) and multiple proofs. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. 
+Once he/she becomes a contributor, the workspace page is open to him/her. In the workspace page, a contributor can create totally new workspaces and create a workspace on top of other theorems. He/she can can create entries, which are basically individual small bits of knowledge, and label them as theorem or proof. He/she can edit existing entries. Entries can be labeled as claim or proof. In addition, entries can be labeled as disproof if the workspace created from another node. A workspace can have exactly one claim (theorem) and multiple proofs. We have Katex renderer in our workspace page and a write-preview feature which similar to the one in the GitHub. 
 
 A contributor can send collaboration requests to other contributors in order to work on the same project together. He/she also can refer to other theorems in his/her workspaces. Contributors can accept or reject collaboration requests. Before responding the request, contributors can see a read-only version of the workspace. Contributors are able to add semantic tags to their workspaces to categorize them.  
 
@@ -19,9 +17,7 @@ After everything is done, a contributor can finalize his/her workspace and send 
 
 Reviewers can see the list of workspaces that they already accepted to review and they have been requested to be review. Reviewer can see the workspaces they have been requested to be review before accepting the request. If a reviewer accept a review request, he/she can add their comment on the workspace and approve or reject the work. Reviewers can't see the contributors of the workspaces that they are assigned as reviewer. If randomly selected two reviewers approve the work, a node with the content of the workspace is created and published.
 
-
-
-
+Another type of user is admin. An Admin can hide questions and theorems if he/she finds it inappropriate. The admin also can ban users. Finally, the reviewers are selected by admin. If the admin finds a reviewer inadequate, he/she can unrank a reviewer to contributor. 
 
 ### Final release notes
 
@@ -41,8 +37,6 @@ Our final demo was not as good as we expected. Some bugs that hadn't been handle
 
 We also think that it was not a good idea to start explaining the platform starting from the admin features. Instead, we should have made a brief introduction to our platform. Our main product customer was familiar to our platform; therefore, we didn't think it was necessary to explain what a workspace, an entry is etc. However, there were some people in the audience who had no idea about our platform. As a result, they didn't understand some concepts and the purpose of our scientific collaboration platform in the beginning of the demo. 
 
-
-
 ### What could have done differently?
 
 After each milestone, we gave a week break to the project. As a result we lost 2 weeks in total. We could have spend this time solving the bugs we encountered up to that time. In addition, weekly tasks were usually completed in a hurry on Sunday and Monday evenings, which resulted in poor works. The weekly tasks could have been completed in a much more controlled way. As discussed above, the task of connecting the front end to the back end could have been done cumulatively from the beginning of the project. 
@@ -53,7 +47,6 @@ In addition, we spent most of the lab sessions discussing the requirements and g
 
 
 ### Software Requirements Status
-
 
 | ID   | Name                                                                                                      | Status       | Notes                                                  |
 | ---- | --------------------------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------ |
@@ -185,7 +178,7 @@ We were notified about image annotations in the last week before the final miles
 ### Scenarios
 Provide an extensive scenario that encompasses all core functionalities of your project.
 Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
-### Use and Maintanence
+### Use and Maintenance
 Assure that the user and system manuals are correct by installing the application on alternative computers and mobile devices.
 ### Project Artifacts
      
@@ -435,14 +428,14 @@ Destroying test database for alias 'default' ('test_postgres')...
 
 
 **Unit Tests**
-I have written the relevant unit tests when I have implemented the functionality. Therefore the unit tests written by me are included in my pull requests. There are not seperate pull requests for unit tests.
+I have written the relevant unit tests when I have implemented the functionality. Therefore the unit tests written by me are included in my pull requests. There are not separate pull requests for unit tests.
 
 **Additional information:** 
 I collaborated with Ömer Şükrü on the reorganization of the project plan.
 
 ## Member: Ali Mert Geben
 
-**Responsibilities:** I was a part of the backend subgroup. My main responsibilities revolved around implementing new functions according to our discussions in the group meetings. Since most of the models and API functions were implemented before this milestone, my main responsibilities were addressing bugs and implementing new functionalites to the application.
+**Responsibilities:** I was a part of the backend subgroup. My main responsibilities revolved around implementing new functions according to our discussions in the group meetings. Since most of the models and API functions were implemented before this milestone, my main responsibilities were addressing bugs and implementing new functionalities to the application.
 
 **Main contributions:** My primary responsibility involved the successful implementation of an email notification system in order to meet our specific requirements. To achieve this, I researched integrating SMTP functionality using Django. Additionally, I created an email address, "collabscienceplatform@gmail.com," to send dispatch of emails to users. I used app password to maintain security.
 
