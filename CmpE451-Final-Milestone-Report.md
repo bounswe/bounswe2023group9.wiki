@@ -10,14 +10,29 @@ All types of users (guests, basic users, contributors, reviewers, admin) are imp
 
 ### Final release notes
 ### Management
-Describe any changes your team has executed based on experiences from previous milestones to improve your development process
-Describe the impact of any changes, be specific.
+Describe any changes your team has executed based on experiences from previous milestones to improve your development process:
+
+1. We connected the frontend to backend cumulatively.
+2. The frontend and backend teams worked more collaboratively. 
+
+Describe the impact of any changes, be specific:
+
+1. In the last milestone we couldn't present the workspace page because the task of connecting the frontend to backend was left to the last day. Unfortunately, the task couldn't be completed due of the lack of some features in the frontend, such as not providing ids of references in the add reference pop up, and many conflicts in the git. In this milestone, we cumulatively connected the frontend to backend instead of leaving it to the last day. 
+
+2. The frontend and the backend team have usually worked separately up to the second milestone. In the last couple of weeks, This was not the case. We worked more interactively and solved the bugs and errors more quickly. As a result, our progress was much faster. 
+
+
 Provide reflections related to your Final Milestone Demo including
 lessons learned
 Describe what could be have been done differently in the earlier stages of your project for a better outcome. Explain your reasons.
 Progress based on teamwork
 A Summary of work performed by each team member (in tabular format) Status of the requirements
     
+
+
+
+
+
  Provide progress according to requirements, being either not started, in progress, or completed
 ### API Endpoints
 The API documentation Link to the API
