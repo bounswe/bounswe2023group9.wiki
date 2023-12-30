@@ -319,11 +319,23 @@ We were notified about image annotations in the last week before the final miles
 
 ### Scenarios
 Scenario - 1:
-A student called Bengisu works on a new approach on Bubble Sort with her friend Leyla. They decided to use the collaborative science platform. Bengisu sign-ups to platform and enters her ORCID. The she search for bubble sort in the platform. She find the node then creates a new workspace to add a new claim to this node. After adding their work, they send the workspace to review. 
+A student called Bengisu works on a new approach on Bubble Sort with her friend Leyla. They decided to use the collaborative science platform. Leyla already a contributor in the platform.
+- Bengisu sign-ups to platform 
+- She first explores the home page as a newcomer. 
+- Then she searchs the bubble sort in the search bar and finds node, views node details.
+- She checks nodes related to bubble sort.
+- She decides to add their work to bubble sort node so she enters her ORCID to become a contributor in the platform.
+- She creates a new workspace from bubble sort and add their new claim and proof to this workspace. 
+- After adding their work, she sends a collabration request to Leyla and then sends the workspace to review. 
+- The workspace is reviewed and accepted by the reviewers in the platform (which are Alper and Tunga).
 
 Scenario - 2:
-Cem Say realizes that he is being imitated by someone else in the platform and reports this user to platform admin.
-Admin checks the situation and then bans this user.
+Cem Say, a contributor in the platform realizes that he is being imitated by someone else in the platform and reports this user to platform admin.
+- Admin examines the situation and decides that the report is valid. Then admin bans this user.
+
+Scenario - 3:
+Two Cem Say's students enter to the platform in both mobile and web to view their teachers work. 
+- After they search and find the nodes writed by their teacher, they make use of relations part in the website to see citations and references of their teacher's nodes. 
 
 # Project Artifacts
      
