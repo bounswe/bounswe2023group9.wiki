@@ -325,9 +325,6 @@ Scenario - 2:
 Cem Say realizes that he is being imitated by someone else in the platform and reports this user to platform admin.
 Admin checks the situation and then bans this user.
 
-
-### Use and Maintenance
-Assure that the user and system manuals are correct by installing the application on alternative computers and mobile devices.
 # Project Artifacts
      
  ## Manuals
