@@ -341,7 +341,7 @@ Two Cem Say's students enter to the platform in both mobile and web to view thei
      
  ## Manuals
 
-### User Manual : [pdf link](https://github.com/bounswe/bounswe2023group9/files/13798770/UserManual.pdf)
+### User Manual : [download pdf](https://github.com/bounswe/bounswe2023group9/files/13798770/UserManual.pdf)
 
 
 ### Run Back End 
