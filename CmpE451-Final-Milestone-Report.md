@@ -1,4 +1,4 @@
-## Cmpe451 2023 - Final Project Deliverables
+# Cmpe451 2023 - Final Project Deliverables
 
 ### Video: [video link](https://drive.google.com/drive/folders/19cJjTXpYUrv4onLyVnvAxpwDbQdP1dSB?usp=drive_link)
 
